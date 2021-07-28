@@ -23,7 +23,7 @@ Event Page |  Date
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to sponsor a code sprint.
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a code sprint.
-* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for funding to assist to a code sprint.
+* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for funding to attend a code sprint.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
