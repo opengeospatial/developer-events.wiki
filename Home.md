@@ -1,0 +1,177 @@
+Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
+
+## Archived wiki
+The old, now read-only, QGIS wiki can be found at 
+https://issues.qgis.org/projects/qgis/wiki/index
+
+## QGIS Grant Programme Calls
+
+Call # | Value | Date | Application Form | Call for proposals | Results
+------- | ----- | ---- | --------------- | ------------------ | ------------------
+6 | 25,000 EUR | April 2021 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLScU2vCTBaRXoA3UxnGXaVTz8stGbkNOspITIfMMijZJ3tP0VA) | [Blog post](https://blog.qgis.org/2021/02/21/qgis-grants-6-call-for-grant-proposals-2021/) | [Blog post](https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/)
+5 | 40,000 EUR | April 2020 | [Form closed](https://forms.gle/SpyyEStwqtorzB4D9) | [Blog post](http://blog.qgis.org/2020/04/26/qgis-grants-5-call-for-grant-proposals-2020/) | [Results](http://blog.qgis.org/2020/07/10/qgis-grant-programme-2020-results/)
+4 | 20,000 EUR | May 2019 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSfXlSTr8l-ndUyLLv6BMqJYq7Ev7bJPipQw2o2UUZuqm9S3bg/closedform) | [Blog post](http://blog.qgis.org/2019/05/06/qgis-grants-4-call-for-grant-proposals-2019/) | [Results](http://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/)
+3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Results](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
+2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
+1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
+
+## Events
+Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
+[subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
+
+### QGIS Open Day
+
+On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
+
+
+Event Page |  Date
+---------- |  ----
+[July-2021](QOD-July-2021) | 30.07.2021
+[June-2021](QOD-June-2021) | 25.06.2021
+[May-2021](QHF-May-2021) |  28.05.2021
+[April-2021](QHF-April-2021) |  30.04.2021
+[March-2021](QHF-March-2021) |  26.03.2021
+[February-2021](QHF-February-2021) | 26.02.2021
+[January-2021](QHF-January-2021) | 29.01.2021
+[December-2020](QHF-December-2020) | 23.12.2020
+[November-2020](QHF-November-2020) | 27.11.2020
+[October-2020](QHF-October-2020) | 30.10.2020
+[September-2020](QHF-September-2020) | 25.09.2020
+[August-2020](QHF-August-2020) | 28.08.2020
+
+### QGIS Hackfests
+
+Older event wiki pages have been removed.
+
+* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
+* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
+
+
+Hackfest # | Venue | Date | Page
+---------- | ----- | ---- | -----
+25 | Switzerland - to be confirmed | spring 2021 | 
+24 | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
+23 | ~'s-Hertogenbosch~| ~(12)-13-14-15 March 2020~ | ~['s-Hertogenbosch 2020](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch)~
+22 | Bucharest | 2019 in parallel to 2019.FOSS4g.org| [Bucharest 2019](https://github.com/qgis/QGIS/wiki/23rd-Contributors-Meeting-in-Bucharest)
+21 | A Coruña | March 2019 | [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain) - wiki for the [UserConf](https://github.com/qgises/user_conf_2019_homepage/wiki/International-QGIS-User-Conference-in-A-Coru%C3%B1a,-Spain---March-4th-6th-2019)
+20 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
+19 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/20th-Developer-Meeting-in-Madeira,-February-2018)
+18 | Nødebo 2 |2-11 August 2017| [Nødebo 2017](19th-QGIS-Developer-Meeting-and-3rd-User-conference-in-Nødebo,-August-2-11-2017)
+17 | Essen 3 | 29 April - May 1 2017 | [Essen 2017](QGIS-Developer-Meeting---Essen-April-2017)
+16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+15 |  Girona  | 2016 |
+14 |  Las Palmas  | 2015 |
+13 | Nødebo | 2015 |
+12 | Essen 2 | 2014 |
+11 | Vienna 2 | 2014 |
+10 | Brighton | 2013 |
+9 | Valmiera | 2013 |
+8 | Essen | 2012 |
+7 | Lyon | 2012 |
+6 | Zürich | 2011 |
+5 | Lisboa | 2011 |
+4 | Wrocław | 2010 |
+3 | Pisa | 2010 |
+2 | Vienna  | 5-8 Nov 2009 |
+1 | Hannover | 19-22 March 2009 |
+0 | Karlsruhe |  |
+
+
+### Auxillary QGIS Hackfests
+Auxillary Hackfest # | Venue | Date | Page
+---------- | ----- | ---- | -----
+2 | Noosa (AU) | ~11 May 2017 | [Noosa 2017](https://nyalldawson.net/2017/05/the-inaugural-qgis-australia-hackfest-noosa-2017/)
+1 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
+
+
+## PSC Meetings
+Every first Tuesday of the month, the PSC meets on https://meet.jit.si/QGIS-PSC
+
+PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
+[subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
+
+This is a list of QGIS PSC meeting minutes, available for public reference:
+
+**2021**
+* [May 2021](https://docs.google.com/document/d/1l9KButT5FKVvQa17fG7N6N87mu7GlA3ZVJvEupmXgSU/edit?usp=sharing)
+* [April 2021](https://docs.google.com/document/d/1KlUCEuVH6IJm4AOfji-xWKRW6-fZtdNqqX1NFFoR_4A/edit?usp=sharing)
+* [March 2021](https://docs.google.com/document/d/1IMMyrtls8MRl6BOrQUns3-BeVzot0PienEHT_pcv7xM/edit?usp=sharing)
+* [February 2021](https://docs.google.com/document/d/1vlCaaI-X_rnqkVNNYJGyXWVMnl8Hgz1-6kWkHtwxWv4/edit?usp=sharing)
+* [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing) PDF: [January 2021.pdf](https://github.com/qgis/PSC/files/5867275/QGIS-PSC-Meeting-05-January-2021.pdf)
+
+**2020**
+
+* [December 2020](https://docs.google.com/document/d/1me5Mq0bdrkBY2eGA0dKCcquBTvLXN60x-YuIZTc7O1k/edit?usp=sharing) PDF: [December 2020.pdf](https://github.com/qgis/PSC/files/5867078/QGIS-PSC-Meeting-08-December-2020.pdf)
+* [November 2020](https://docs.google.com/document/d/1593CZz8cyRkoZ_a5g8Pn_HRacNFEjwOGnK6fVR4GtJU/edit?usp=sharing) PDF: [November 2020.pdf](https://github.com/qgis/PSC/files/5867089/QGIS-PSC-Meeting-03-November-2020.pdf)
+* [October 2020](https://docs.google.com/document/d/18IZ5yOwQma1WRh8FREb5vWaIUGuYwJ0Thqa7hK-pATA/edit?usp=sharing) PDF: [October 2020.pdf](https://github.com/qgis/PSC/files/5867169/QGIS-PSC-Meeting-06-October-2020.pdf)
+* [September 2020](https://docs.google.com/document/d/1Im-Z83byy1Wz93yd_v91TtkMxhMnsaHUkXwXXDpP924/edit?usp=sharing) PDF: [September 2020.pdf](https://github.com/qgis/PSC/files/5867171/QGIS-PSC-Meeting-01-September-2020.pdf)
+* [August 2020](https://docs.google.com/document/d/15ayCexymb8WRZdGbQCkIFkYs06UyPO05tbd6za7VPNY/edit?usp=sharing) PDF: [August 2020.pdf](https://github.com/qgis/PSC/files/5867179/QGIS-PSC-Meeting-04-August-2020.pdf)
+* [July 2020](https://docs.google.com/document/d/1sXZ8KVPcsOQ5GIywRzki2o3uNlECAImgMlT9XJdslSs/edit?usp=sharing) PDF: [July 2020.pdf](https://github.com/qgis/PSC/files/5867188/QGIS-PSC-Meeting-07-July-2020.pdf)
+* [June 2020](https://docs.google.com/document/d/1nQYoDpPcNUTvqWFMii-G14OS6L7zy9E0pvp_5ILHhQ8/edit?usp=sharing) PDF: [June 2020.pdf](https://github.com/qgis/PSC/files/5867196/QGIS-PSC-Meeting-02-June-2020.pdf)
+* [May 2020 part 2](https://docs.google.com/document/d/1W6v-1o9yrK2Ac4zvOJAgP35IYVwp1exxfe5VayXi8wA/edit?usp=sharing) PDF: [May 2020 part 2.pdf](https://github.com/qgis/PSC/files/5867231/QGIS-PSC-Meeting-12-May-2020.part.2.pdf)
+* [May 2020](https://docs.google.com/document/d/1wgV7oXBJz3zb4eat1532hsb3D38XY87sM9KkkR79tZU/edit?usp=sharing) PDF: [May 2020.pdf](https://github.com/qgis/PSC/files/5867215/QGIS-PSC-Meeting-5-May-2020.pdf)
+* [April 2020](https://docs.google.com/document/d/1tUbsKOTmj8IJRctlKsx4cktr3_9A52oTRf9DdpydlMg/edit?usp=sharing) PDF: [April 2020.pdf](https://github.com/qgis/PSC/files/5867221/QGIS-PSC-Meeting-7-April-2020.pdf)
+* [March 2020 part 2](https://docs.google.com/document/d/1jINPb0dQuW2Jqazuux2a_87PjEaO8OSgc8zGb5zCGGE/edit?usp=sharing) PDF: [March 2020 part 2.pdf](https://github.com/qgis/PSC/files/5867226/QGIS-PSC-Meeting-17-March-2020.part.2.pdf)
+* [March 2020](https://docs.google.com/document/d/1DtjeRUoq9AMu6urKKuGEuCGc94rKn-y2LK5xMkMgfr4/edit?usp=sharing) PDF: [March 2020.pdf](https://github.com/qgis/PSC/files/5867249/QGIS-PSC-Meeting-3-March-2020.pdf)
+* [February 2020](https://docs.google.com/document/d/12c9nfVm3hdNx-DQNP8_jq66anpNX8uAW-YIxCtqxJsY/edit?usp=sharing) PDF: [February 2020.pdf](https://github.com/qgis/PSC/files/5867254/QGIS-PSC-Meeting-4-February-2020.pdf)
+* [January 2020](https://docs.google.com/document/d/1Mvto14JCKmPGk4rouL5bmFykxeBzy86k8WS1FQmyndw/edit?usp=sharing) PDF: [January 2020.pdf](https://github.com/qgis/PSC/files/5867256/QGIS-PSC-Meeting-7-January-2020.pdf)
+
+**2019**
+
+* [December 2019](https://docs.google.com/document/d/1mUH4Paoy7-_0lnRPATidlQ_QlmsL7U0gfI5GwLvyhnM/edit?usp=sharing) PDF: [December 2019.pdf](https://github.com/qgis/PSC/files/5866707/QGIS-PSC-Meeting-3-December-2019.pdf)
+* [November 2019](https://docs.google.com/document/d/1fsSHA1N0KK7enNpXRW3FJ26qa0SY0RHRoOj8_XSMHV8/edit?usp=sharing) PDF:[November 2019.pdf](https://github.com/qgis/PSC/files/5866721/QGIS-PSC-Meeting-19-November-2019.pdf)
+* [October 2019](https://docs.google.com/document/d/1qeXinguVrNTuRucdqm86Fcunks3UHpEtRi-rO73Dc7o/edit?usp=sharing) PDF: [October 2019.pdf](https://github.com/qgis/PSC/files/5866733/QGIS-PSC-Meeting-14-October-2019.pdf)
+* [September 2019](https://docs.google.com/document/d/1fecwgBHJ1VOGMpyf5QclIxmLJklvsc5a7Do_qKaWIos/edit?usp=sharing) PDF: [September 2019.pdf](https://github.com/qgis/PSC/files/5866743/QGIS-PSC-Meeting-26-August-2019.pdf)
+* [August 2019](https://docs.google.com/document/d/1WY2S9IcIwYNUT_kzTrtYbe9ydR4hD35MEvZ75CT7Yg8/edit?usp=sharing) PDF: [August 2019.pdf](https://github.com/qgis/PSC/files/5866775/QGIS-PSC-Meeting-29-July-2019.pdf)
+* [July 2019](https://docs.google.com/document/d/1gvJVA6FzZhak2W449SdhXVYRXCIv4a2XRjr6MPCdUvw/edit?usp=sharing) 
+* [June 2019](https://docs.google.com/document/d/1pUGN5FfUQladPRH2OLPGDjTE6UVtlAvVqZcKn7xIgtM/edit?usp=sharing) PDF: [June 2019.pdf](https://github.com/qgis/PSC/files/5866793/QGIS-PSC-Meeting-10-June-2019.pdf)
+* [May 2019](https://docs.google.com/document/d/1p5bZ5UCClw9gNX-ecbItIpu4Kk_PRDgU7xUvmlpeiU4/edit?usp=sharing) PDF: [May 2019.pdf](https://github.com/qgis/PSC/files/5866801/QGIS-PSC-Meeting-06-May-2019.pdf)
+* [April 2019](https://docs.google.com/document/d/10oZxr18jvMcnwSlJZQz1wnTU-5lsKGQrYatDQIjU9XE/edit?usp=sharing) PDF: [April 2019.pdf](https://github.com/qgis/PSC/files/5866819/QGIS-PSC-Meeting-08-April-2019.pdf)
+* [March 2019](https://docs.google.com/document/d/11rjKqsg4-JqmoGKS8vf_Rb3z3287KkEU4w_C2mwyihQ/edit?usp=sharing) PDF: [March 2019.pdf](https://github.com/qgis/PSC/files/5866839/QGIS-PSC-Meeting-08-March-2019.pdf)
+* [February 2019](https://docs.google.com/document/d/1whnCeVwlWH9vtgDXOrSCrDt-7U4Tx9brVLP-PYCuBXg/edit?usp=sharing) PDF: [February 2019.pdf](https://github.com/qgis/PSC/files/5866929/QGIS-PSC-Meeting-04-February-2019.pdf)
+* [January 2019](https://docs.google.com/document/d/1EghTqv5XtNkSUXPAsTPg7RTRcY_bq_8cmIuHZzMwXIQ/edit?usp=sharing) PDF: [January 2019.pdf](https://github.com/qgis/PSC/files/5866941/QGIS-PSC-Meeting-07-January-2019.pdf)
+
+**2018**
+
+* [December 2018](https://docs.google.com/document/d/1TeVmd8W-vJ0NxKmrFybcAV4Sxci50WbNGyZhM5F4bZc/edit?usp=sharing) PDF: [December 2018.pdf](https://github.com/qgis/PSC/files/5866330/QGIS-PSC-Meeting-03-December-2018.pdf)
+* [November 2018](https://docs.google.com/document/d/1XiIQ3Ep-ZGhbc73LA3-eQZteqJ6TfTIBqot48G2VmV0/edit?usp=sharing) PDF: [November 2018.pdf](https://github.com/qgis/PSC/files/5866343/QGIS-PSC-Meeting-05-November-2018.pdf)
+* [October 2018](https://docs.google.com/document/d/17Lnlx5O9ExwDN5pHx7aOdq9Wl1JYln6p2KFVOcKWioo/edit?usp=sharing) PDF: [October 2018.pdf](https://github.com/qgis/PSC/files/5866361/QGIS-PSC-Meeting-01-October-2018.pdf)
+* [September 2018](https://docs.google.com/document/d/1wcx1ioYj9kEHQKoNPO95acJPrabkZbeTaOj0GNQ4zI8/edit?usp=sharing) PDF: [September 2018.pdf](https://github.com/qgis/PSC/files/5866365/QGIS-PSC-Meeting-10-September-2018.pdf)
+* [August 2018](https://docs.google.com/document/d/1P6-3SP_EYHlgo3kvPJQ_sXoFvF6jA91LUiJ45AY6Tfs/edit?usp=sharing) PDF: [August 2018.pdf](https://github.com/qgis/PSC/files/5866372/QGIS-PSC-Meeting-06-August-2018.pdf)
+* [July 2018](https://docs.google.com/document/d/1ctX0Dxaiqdu8z2Dmwuv3IVQk9r4dhHnbzmfqxKMe_aw/edit?usp=sharing) PDF: [July 2018.pdf](https://github.com/qgis/PSC/files/5866380/QGIS-PSC-Meeting-02-July-2018.pdf)
+* [June 2018](https://docs.google.com/document/d/1JqvlJRuTKj9q-JETEz6k3tpUzCaZAlrWHB9pyckF_SQ/edit?usp=sharing) PDF: [June 2018.pdf](https://github.com/qgis/PSC/files/5866388/QGIS-PSC-Meeting-06-June-2018.pdf)
+* [May 2018](https://docs.google.com/document/d/1gdIzwOlzRhy9UHFk_u7LR24j9ZtxTYcOXbhWIgHJs-0/edit?usp=sharing) PDF: [May 2018.pdf](https://github.com/qgis/PSC/files/5866406/QGIS-PSC-Meeting-05-May-2018.pdf)
+* [April 2018](https://docs.google.com/document/d/1YlQhHUkR0Bo9fzhJUFeHI7Prok5NiytRcFhxRaSgWS0/edit?usp=sharing) PDF: [April 2018.pdf](https://github.com/qgis/PSC/files/5866413/QGIS-PSC-Meeting-April-2018.pdf)
+* [March 2018](https://docs.google.com/document/d/1eU9BV0Ij5sBkxr_oqAkZZtuJQ0BjfXBoGNkNRJ2mUf0/edit?usp=sharing) PDF: [March 2018.pdf](https://github.com/qgis/PSC/files/5866419/QGIS-PSC-Meeting-March-2018.pdf)
+* [February 2018](https://docs.google.com/document/d/199eU5MnL6gNGMJXtChAq2T4_hjtknTGjpYKtYkja4xQ/edit?usp=sharing) PDF: [February 2018.pdf](https://github.com/qgis/PSC/files/5866427/QGIS-PSC-Meeting-02-February-2018.pdf)
+* [January 2018](https://drive.google.com/open?id=1dwSy6FDq-uzV4OTpGIiLMzBu9FxiyMnpAPQjwwHyn2k) PDF: [January 2018.pdf](https://github.com/qgis/PSC/files/5866437/QGIS-PSC-Meeting-01-January-2018.pdf)
+
+**2017**
+
+* [December 2017](https://docs.google.com/document/d/17y78TQUwnml-VVskW1Mg7hvgssmN_6STMZBAuFqY4y0/edit?usp=sharing) PDF: [December 2017.pdf](https://github.com/qgis/PSC/files/5855273/QGIS-PSC-Meeting-December-2017.pdf)
+* [November 2017](https://docs.google.com/document/d/1bUCDUBywqVgu6EqfBwIVoD_HgH7T1LogcFmyHiw1LiI/edit?usp=sharing) PDF: [November 2017.pdf](https://github.com/qgis/PSC/files/5855277/QGIS-PSC-Meeting-November-2017.pdf)
+* [October 2017](https://docs.google.com/document/d/11mLpmyr9mueDv1NgsDLCrD68I9_3WU26pZoCNYUiTbw/edit?usp=sharing) PDF: [October 2017.pdf](https://github.com/qgis/PSC/files/5855281/QGIS-PSC-Meeting-October-2017.pdf)
+* [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing) PDF: [September 2017.pdf](https://github.com/qgis/PSC/files/5855290/20170904-QGIS-PSC-Meeting-September-2017.pdf)
+* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing)
+* [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing) PDF: [July 2017.pdf](https://github.com/qgis/PSC/files/5855305/QGIS-PSC-Meeting-July-2017.pdf)
+* [June 2017](https://docs.google.com/document/d/1s4mTD532sXNDh71mv6y0BQQLwyWKJR-EHO2oLHLY8zw/edit?usp=sharing) PDF: [June 2017.pdf](https://github.com/qgis/PSC/files/5855316/QGIS-PSC-Meeting-June-2017.pdf)
+* [May 2017](https://docs.google.com/document/d/1ue2qhejZIQc-51cLG0k8MHgWP8xW7AeelxfhJZb_zNU/edit?usp=sharing) PDF: [May 2017.pdf](https://github.com/qgis/PSC/files/5855329/QGIS-PSC-Meeting-May-2017.pdf)
+* [April 2017](https://docs.google.com/document/d/1rmzpn5WqNMr48drpPMh-NWtjKXnTgdrrMU36UVt2C5w/edit?usp=sharing) PDF: [April 2017.pdf](https://github.com/qgis/PSC/files/5855338/20170405-QGIS-PSC-Meeting-April-2017.pdf)
+* [March 2017](https://docs.google.com/document/d/17rQ1bmnJaTCHxWIumphgiZ0jdBDw-0UBlgRG_rxCe8k/edit?usp=sharing) PDF: [March 2017.pdf](https://github.com/qgis/PSC/files/5866304/QGIS-PSC-Meeting-March-2017.pdf)
+* [February 2017](https://docs.google.com/document/d/1J-4smr-o_xQUoOUvLI1O-ge3sBczElthGwvSZiKU5ZY/edit?usp=sharing) 
+* [January 2017](https://docs.google.com/document/d/1OXlR0QBWQRAUYX0g7s72jZ_9hSU_S33FYoN1Iy3-wwE/edit?usp=sharing) PDF: [January 2017.pdf](https://github.com/qgis/PSC/files/5866317/QGIS-PSC-Meeting-January-2017.pdf)
+
+**2016**
+
+* [December 2016](https://docs.google.com/document/d/1dIEpigSPHH--agbMiBqbRpqTDbmlrNCXUTQkd5Qgxts/edit?usp=sharing) PDF: [December 2016.pdf](https://github.com/qgis/PSC/files/5855032/QGIS-PSC-Meeting-December2016.pdf)
+* [November 2016](https://docs.google.com/document/d/1STc6beUTtUjA6h_krobsS6F-jFbGVvTGGnGPmGMRtEA/edit?usp=sharing) PDF: [November 2016.pdf](https://github.com/qgis/PSC/files/5855042/QGIS-PSC-Meeting-November2016.pdf)
+* [October 2016](https://docs.google.com/document/d/1iGxx7N587CxGiXGlVlvrBFW7tVXltY4XXbVogWYJbsg/edit?usp=sharing) 
+* [September 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [September 2016.pdf](https://github.com/qgis/PSC/files/6018393/QGIS-PSC-Meeting-September2016.pdf)
+* [August 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [August 2016.pdf](https://github.com/qgis/PSC/files/5855107/QGIS-PSC-Meeting-August2016.pdf)
+* [July 2016](https://docs.google.com/document/d/1yY8uL4Bw9J5lQHmPOWbMzO4jb5Z9lB4XHp1eWM-c46M/edit?usp=sharing) PDF: [July 2016.pdf](https://github.com/qgis/PSC/files/5855127/QGIS-PSC-Meeting-July2016.pdf)
+* [June 2016](https://docs.google.com/document/d/19w6A4YQTiM5DRpJiiPRRQx0EJKWKxyBh6az_XYVo1qk/edit?usp=sharing) PDF: [June 2016.pdf](https://github.com/qgis/PSC/files/5855133/QGIS-PSC-Meeting-June2016.pdf)
+* [May 2016](https://docs.google.com/document/d/1jhQJ-Wo-9GRNrMau4e1znnbNT_JA-ChC8DFUVVE41wM/edit?usp=sharing) PDF: [May 2016.pdf](https://github.com/qgis/PSC/files/5855141/QGIS-PSC-Meeting-May2016.pdf)
+* [April 2016](https://docs.google.com/document/d/1JEGGXsvj72gZ72PiM6E0KhpUwWbLMCzdUJ4cHFZywjk/edit?usp=sharing) PDF: [April 2016.pdf](https://github.com/qgis/PSC/files/5855150/QGIS-PSC-Meeting-April2016.pdf)
+* [March 2016](https://docs.google.com/document/d/1arzcgoU0NErm8yiqDvCeasFUdr9zt-8JUx15f3ivTdw/edit?usp=sharing) PDF: [March 2016.pdf](https://github.com/qgis/PSC/files/5855157/QGIS-PSC-Meeting-March2016.pdf)
+* [February 2016](https://docs.google.com/document/d/15Wulk-d2gOhQixqFZxyfopTuwGXn9EOtG2-gLigV-4c/edit?usp=sharing) PDF: [February 2016.pdf](https://github.com/qgis/PSC/files/5855169/QGIS-PSC-Meeting-February2016.pdf)
+* [January 2016](https://docs.google.com/document/d/1MZQ7CXOBMOuuQVi46TPzueL0LuYTTi4cLFcwN5FA2EE/edit?usp=sharing) PDF: [January 2016.pdf](https://github.com/qgis/PSC/files/5855183/QGIS-PSC-Meeting-January2016.pdf)
