@@ -11,7 +11,7 @@ Code Sprint # | Venue | Date | Page
 25 | Switzerland - to be confirmed | spring 2021 | 
 24 | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
 19 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/20th-Developer-Meeting-in-Madeira,-February-2018)
-0 | Virtual | TBD| [Sample Sprint](https://github.com/doublebyte1/events-page/wiki/sample-sprint,TBD)
+0 | Virtual | TBD| [Sample Sprint](https://github.com/doublebyte1/events-page/wiki/sample-sprint)
 
 ### Developer Workshops
 
