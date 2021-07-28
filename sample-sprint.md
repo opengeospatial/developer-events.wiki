@@ -12,9 +12,9 @@ The code sprint will be held on EDT timezone. You can check [here](https://www.t
 
 ## Organizers:
 
-Sara Isabel Correia Freitas, sarafreitas@gov-madeira.pt
+Joana Simoes, [mailto](mailto:jsimoes@ogc.org)
 
-Duarte Costa, duarte.costa@madeira.gov.pt
+Gobe Hobona, [mailto](mailto:ghobona@ogc.org)
 
 Giovanni Manghi, giovanni.manghi@naturalgis.pt (mobile phone +351967058216, in Funchal from Sunday 18th)
 
