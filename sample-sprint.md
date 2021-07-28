@@ -38,45 +38,9 @@ Please register bellow. Also remember to add e-mail.
 
 | # | Name| Country | Affiliation | 1st timer? | Sprint goal |  Github handle | Discord Handle |Email | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **1** | Joana Simoes | Spain | OGC | No | Promote OGC API features spec | @doublebyte1 | @doublebyte#8420 | [✉️](mailto:jsimoes@ogc.org) |  |
+| **1** | Joana Simoes | Spain | OGC | No | Promote OGC API features spec | @doublebyte1 | @doublebyte#8420 | [✉️](mailto:jsimoes@ogc.org) | None |
+| **2** | TBD | TBD | TBD | TBD | TBD | TBD| TBD | TBD | TBD |
 
-
-| # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** | ~~Tim Sutton~~ | ~~**Trip Cancelled**~~| ~~**Trip Cancelled**~~  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
-| **2** | Giovanni Manghi | 18| 14:15 |24| 17:10 | Double room Hotel Four Views Monumental. Already booked, share with Nelson Silva| PT | - |  | giovanni.manghi@naturalgis.pt|
-| **3** | Jorge Gustavo Rocha | 19 | 12:25 (Flight TO3452) | 25 | 16:25 (Flight TO3459) | Single (booked) | PT | I can share |  | jgr@geomaster.pt |
-| **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
-| **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
-| **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Share with Carlos Lopez Quintanilla |  | luipir@gmail.com |
-| **7** | Matteo Ghetta | 21 | ~17 | 25 | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
-| **8** | Régis HaubourG | 21 | 19:30 | 26 | 4:00 AM | Room | FR/EN | Share with Tudor |  | regis.haubourg@oslandia.com |
-| **9** | Richard Duivenvoorde | 19 | 16:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
-| **10** | Raymond Nijssen | 19 | 16:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
-| **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
-| **12** | Stéphane Brunner | 20 | 12:00 | 25 | 11:00 | - | CH |  |  | stephane.brunner@camptocamp.com |
-| **13** | David Signer | 20 | 12:00 | 3.3 (holiday from 25th) | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
-| **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
-| **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor dot barascu at qtibia dot ro |
-| **16** | Arnaud Morvan | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
-| **17** | Julien Waddle | 20 | ~~**Trip Cancelled**~~ | 25 | ~~**Trip Cancelled**~~ | Room | FR | I can share |  | julien.waddle@camptocamp.com |
-| **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
-| **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
-| **20** | Paolo Cavallini | 21 | ~17 | 25 | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
-| **21** | Anders Barfod | 23 | 12:00 | 25 | 19:00 | Airbnb already booked | DK |  |  | andb@balk.dk |
-| **22** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
-| **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
-| **24** | Jesper Cairo Westergaard | 20th (arrival after holidays before) | Noon'ish | 27th | Air ETD is 1055h | single room already booked at Four Views Monumental | DK | - | - | jcw@plen.ku.dk|
-| **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Booked and paid room at Hotel Four Views Monumental | PT | Single   | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
-| **26** | Hugo Mercier| 20 | 15:50 | 24 | 10:00 | Single room (booking in progress) | FR |  |  | hugo dot mercier at oslandia dot com|
-| **27** | Vincent Picavet| 20 | 23:55 | 23 | evening | Booked at 4 views | FR |  |  | vincent dot picavet at oslandia dot com |
-| **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
-| **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
-| **30** | Rosa Aguilar| 20 | 18:40 | 25 | 10:30 | room (booked) at Hotel Four Views Monumental  | NL|  |  | rosamaguilar at gmail dot com|
-| **31** | Arie Akum| 20 | 18:40| 25 | 10:30| room | IL |  |  | a_arie2 at yahoo dot com|
-| **32** | Madalena Gonçalves| - | - | - | - | - | PT |  |  | madalena.goncalves@madeira.gov.pt|
-| **33** | Bruno Cunha| - | -| - | -| - | PT |  |  | bruno.cunha@madeira.gov.pt|
-| **34** | Sara Isabel Correia Freitas| - | -| - | -| - | PT |  |  | sarafreitas@gov-madeira.pt|
 
 ## Mentor streams and discussion topics
 
