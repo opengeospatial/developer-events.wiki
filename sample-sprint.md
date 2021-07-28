@@ -42,9 +42,9 @@ Please register bellow. Also remember to add e-mail.
 | **2** | TBD | TBD | TBD | TBD | TBD | TBD| TBD | TBD | TBD |
 
 
-|   |   |   |   |   |   |   |   |   |   |
+| #  | Name  | Country  | Affiliation  |  1st timer?  | Sprint Goal  | Github  | Discord  | Email  | Notes  |
 |---|---|---|---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |   |   |   |
+| **1**   |  Joana Simoes | Spain  |  OGC |  No | Promote spec  | @doublebyte1  | @doublebyte#8420  |  [✉️](mailto:jsimoes@ogc.org) | None  |
 
 ## Mentor streams and discussion topics
 
