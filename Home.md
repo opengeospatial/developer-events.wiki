@@ -6,11 +6,12 @@ The primary intent of this wiki is to organise code sprints, developer workshops
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a code sprint.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for funding to attend a code sprint.
 
-Hackfest # | Venue | Date | Page
+Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 25 | Switzerland - to be confirmed | spring 2021 | 
 24 | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
 19 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/20th-Developer-Meeting-in-Madeira,-February-2018)
+0 | Virtual | TBD| [Sample](https://github.com/qgis/QGIS/wiki/20th-Developer-Meeting-in-Madeira,-February-2018)
 
 ### Developer Workshops
 
