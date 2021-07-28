@@ -10,9 +10,9 @@ The meeting will take place in the [OGC discord server](https://discord.gg/xRCM9
 
 The code sprint will be held on EDT timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=14&month=7&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
 
-## Organizers:
+## Organizers: &#10036;
 
-Joana Simoes, [mailto](mailto:jsimoes@ogc.org), discord: @doublebyte#8420, telegram: @doublebyte1
+Joana Simoes, [mailto](mailto:jsimoes@ogc.org), discord: @doublebyte#8420
 
 Gobe Hobona, [mailto](mailto:ghobona@ogc.org)
 
