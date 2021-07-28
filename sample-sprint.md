@@ -33,9 +33,11 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 ## Register
 
-!!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
+Please register bellow. Also remember to add e-mail.
 
-There are **35** places available.
+
+| # | Name| Country | Affiliation | 1st timer? | Sprint goal |  Github handle | Discord Handle |Email | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
