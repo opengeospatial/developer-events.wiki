@@ -4,7 +4,7 @@
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will take place in the [OGC discord server](https://discord.gg/xRCM9yjB).
+The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/xRCM9yjB).
 
 ## Timezone
 
@@ -18,59 +18,10 @@ Gobe Hobona, [✉️](mailto:ghobona@ogc.org)
 
 ## Sponsors
 
-* QGIS.ORG
-* Secretaria Regional do Ambiente e Recursos Naturais - DROTA
-* Instituto das Florestas e Conservação da Natureza
-* NaturalGIS.pt
-* OSGeo Portuguese local chapter
+* EarthPulse
 
-<img src="http://www.naturalgis.pt/images/Logo_IFCN_Final_3corDegrade.png" width="300">
- <br><br>
-<img src="http://www.naturalgis.pt/images/logo%20drota%20cores.png" width="300">
- <br><br>
-<img src="http://www.naturalgis.pt/images/naturalgis.png">
- <br><br>
-<img src="http://osgeopt.pt/images/logo_osgeo_pt.png" width="100">
+<img src="https://earthpulse.es/logo.png" width="300">
 
-## Accommodation
-
-The developer meeting venue is inside the [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-views-monumental/sobre-o-hotel/) in Lido, close to supermarket and take away. It is close to Funchal city center- actually many people reach Funchal by foot, but plenty of public transportation and taxi service there.
-
-Please take notice of the prices for accommodation at Hotel Four Views Monumental:
-
-- Single with breakfast = 58€/day (x 5 days = 290€)
-- Double with breakfast = 63€/dia (x 5 days = 315€ / 2 = 157,5€)
-
-These prices were negotiated for this event, so if you want to stay at the hotel send your reservation to Mrs. Graça Franco through the email graca.franco@fourviewshotels.com referring the event *QGIS meeting Madeira February 2018*, so that you can have this prices, otherwise it will be more expensive.
-
-[From Madeira Airport to Hotel Four Views Monumental](https://goo.gl/maps/VsyLexHAZBp)
-
-
-## Other hotels
-
-[Other Hotels: booking.com](https://www.booking.com/searchresults.en-gb.html?aid=376389&label=Hoteis-0kTaupyJHdsCSjDyYwvcNwS193345974688%3Apl%3Ata%3Ap1%3Ap21.623.000%3Aac%3Aap1t1%3Aneg%3Afi%3Atikwd-65526620%3Alp1011723%3Ali%3Adec%3Adm&lang=en-gb&sid=029dd05c8ad4547e87012eda8b0d95e5&sb=1&src=searchresults&src_elem=sb&error_url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.en-gb.html%3Faid%3D376389%3Blabel%3DHoteis-0kTaupyJHdsCSjDyYwvcNwS193345974688%253Apl%253Ata%253Ap1%253Ap21.623.000%253Aac%253Aap1t1%253Aneg%253Afi%253Atikwd-65526620%253Alp1011723%253Ali%253Adec%253Adm%3Bsid%3D029dd05c8ad4547e87012eda8b0d95e5%3Bcheckin_month%3D2%3Bcheckin_monthday%3D21%3Bcheckin_year%3D2018%3Bcheckout_month%3D2%3Bcheckout_monthday%3D25%3Bcheckout_year%3D2018%3Bclass_interval%3D1%3Bdest_id%3D-2166199%3Bdest_type%3Dcity%3Bfrom_sf%3D1%3Bgenius_rate%3D1%3Bgroup_adults%3D1%3Bgroup_children%3D0%3Blabel_click%3Dundef%3Bno_rooms%3D1%3Boffset%3D0%3Braw_dest_type%3Dcity%3Broom1%3DA%3Bsb_price_type%3Dtotal%3Bsearch_selected%3D1%3Bsrc%3Dindex%3Bsrc_elem%3Dsb%3Bss%3DFunchal%252C%2520Ilha%2520da%2520Madeira%252C%2520Portugal%3Bss_raw%3Dfunchal%3Bssb%3Dempty%3Bssne_untouched%3DAngra%2520do%2520Hero%25C3%25ADsmo%26%3B&ss=Funchal&ssne=Funchal&ssne_untouched=Funchal&city=-2166199&checkin_monthday=21&checkin_month=2&checkin_year=2018&checkout_monthday=25&checkout_month=2&checkout_year=2018&group_adults=1&group_children=0&no_rooms=1&genius_rate=1&sb_travel_purpose=business&from_sf=1#map_closed)
-
-[Other Hotels: Google Maps](https://www.google.pt/maps/search/hotels+funchal/@32.6436808,-16.9319408,15z/data=!4m5!2m4!5m3!5m2!1s2018-02-21!2i4?hl=en-EN)
-
-## Dining
-
-* 21st 19:00, dinner at the Hotel offered by the Madeira regional government
-* 22nd, 19:30 dinner at "cá te espero" restaurant offered by QGIS project. The restaurant is 5 minutes away (by foot) from the "four views monumental". See: https://goo.gl/maps/EVRnA1VkaN72
-* 23rd 19:00, dinner at the Hotel offered by the Madeira regional government
-* 24th, 19:30 dinner at a restaurant offered by QGIS project. The restaurant ("Casa Italia") is 2 minutes away (by foot) from the "four views monumental". See: https://goo.gl/maps/whqGyDqRP1s Meet at 19:20 at the hotel lobby. Jorge Gustavo Rocha will lead the "mission".
-
-## Lunches
-
-The participants are expected to take care for their own lunches. There are several options nearby the hotel: https://goo.gl/maps/wKxbonDdXAJ2
-
-
-## Transportation. How to arrive
- 
-### By air
-
-Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/home). IATA code: FNC
-
-[Public transportation](https://www.ana.pt/en/fnc/access-parking/getting-to-and-from-the-airport/public-transportation) to/from the airport is available.
 
 ## Topics 
 
