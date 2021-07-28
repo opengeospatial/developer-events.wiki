@@ -1,12 +1,10 @@
-# 20th Developer Meeting in Madeira, February 2018
+# 10th OGC API Code Sprint, November 2021
 
 ## Period and location
 
-The developer meeting will take place from 21 to 25 of February, 2018.
+The code sprint will take place from X to X of November, 2021.
 
-The 21st of February the meeting room will be available **from 14:30**
-
-the 25th of February the meeting room will be available **until 12:00**
+The meeting will take place in the [OGC discord server](https://discord.gg/xRCM9yjB)
 
 ## Timezone
 
