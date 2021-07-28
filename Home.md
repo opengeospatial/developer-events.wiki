@@ -1,4 +1,4 @@
-The primary intent of this wiki is to organise our regular code sprints, developer workshops, outreach days and other regular OGC events. If in doubt as to whether something is appropriate for the wiki, please contact someone from OGC. 
+The primary intent of this wiki is to organise our regular outreach days, code sprints and developer workshops and other regular OGC events. If in doubt as to whether something is appropriate for the wiki, please contact someone from OGC. 
 
 ### Outreach Days
 
