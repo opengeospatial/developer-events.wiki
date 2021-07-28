@@ -16,18 +16,6 @@ Joana Simoes, [✉️](mailto:jsimoes@ogc.org), discord: @doublebyte#8420
 
 Gobe Hobona, [✉️](mailto:ghobona@ogc.org)
 
-## Contact
-
-Lene Fischer lfi@ign.ku.dk
-
-## Venue
-
-The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-views-monumental/sobre-o-hotel/) in [Lido](http://www.openstreetmap.org/#map=16/32.6381/-16.9325), Madeira (same venue as the hotel below).
-
-## Forecast
-
-The forecast for the days of the developer meeting is **RAIN**.
-
 ## Sponsors
 
 * QGIS.ORG
