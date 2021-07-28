@@ -1,13 +1,8 @@
 The primary intent of this wiki is to organise our regular code sprints, developer workshops, outreach days and other regular OGC events. If in doubt as to whether something is appropriate for the wiki, please contact someone from OGC. 
 
-## Events
-Regular events throughout the year can be found on the OGC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
-[subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
-
 ### Outreach Days
 
 On the last Thursday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome OGC community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
-
 
 Event Page |  Date
 ---------- |  ----
@@ -58,6 +53,11 @@ Hackfest # | Venue | Date | Page
 2 | Vienna  | 5-8 Nov 2009 |
 1 | Hannover | 19-22 March 2009 |
 0 | Karlsruhe |  |
+
+### Developer Workshops # | Venue | Date | Page
+---------- | ----- | ---- | -----
+2 | Noosa (AU) | ~11 May 2017 | [Noosa 2017](https://nyalldawson.net/2017/05/the-inaugural-qgis-australia-hackfest-noosa-2017/)
+
 
 ### Auxillary QGIS Hackfests
 Auxillary Hackfest # | Venue | Date | Page
