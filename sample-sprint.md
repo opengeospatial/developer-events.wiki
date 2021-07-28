@@ -42,6 +42,10 @@ Please register bellow. Also remember to add e-mail.
 | **2** | TBD | TBD | TBD | TBD | TBD | TBD| TBD | TBD | TBD |
 
 
+|   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |   |
+
 ## Mentor streams and discussion topics
 
 Here following a list of important topics for discussion and introductory topics.
