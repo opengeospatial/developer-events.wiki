@@ -1,12 +1,12 @@
 The primary intent of this wiki is to organise our regular code sprints, developer workshops, outreach days and other regular OGC events. If in doubt as to whether something is appropriate for the wiki, please contact someone from OGC. 
 
 ## Events
-Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
+Regular events throughout the year can be found on the OGC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
-### QGIS Open Day
+### OGC Open Day
 
-On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
+On the last Thursday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome OGC community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
 
 
 Event Page |  Date
@@ -24,10 +24,11 @@ Event Page |  Date
 [September-2020](QHF-September-2020) | 25.09.2020
 [August-2020](QHF-August-2020) | 28.08.2020
 
-### QGIS Hackfests
+### OGC Code Sprints
 
-* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
-* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
+* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to sponsor a code sprint.
+* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a code sprint.
+* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for funding to assist to a code sprint.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
