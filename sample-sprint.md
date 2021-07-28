@@ -12,9 +12,9 @@ The code sprint will be held on EDT timezone. You can check [here](https://www.t
 
 ## Organizers:
 
-Joana Simoes, [mailto](mailto:jsimoes@ogc.org), discord: @doublebyte#8420
+Joana Simoes, [:email:](mailto:jsimoes@ogc.org), discord: @doublebyte#8420
 
-Gobe Hobona, [mailto](mailto:ghobona@ogc.org)
+Gobe Hobona, [:email:](mailto:ghobona@ogc.org)
 
 ## Contact
 
