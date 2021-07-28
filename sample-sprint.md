@@ -4,11 +4,11 @@
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will take place in the [OGC discord server](https://discord.gg/xRCM9yjB)
+The meeting will take place in the [OGC discord server](https://discord.gg/xRCM9yjB).
 
 ## Timezone
 
-Mainland Portugal and Madeira Archipelago are in the UTC +0 timezone.
+The code sprint will be held on EDT timezone. You can check here the [world clock](https://www.timeanddate.com/worldclock/meetingtime.html?day=14&month=7&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) correspondences.
 
 ## Organizers:
 
