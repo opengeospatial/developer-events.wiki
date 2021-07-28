@@ -37,7 +37,9 @@ Please register bellow. Also remember to add e-mail.
 
 
 | # | Name| Country | Affiliation | 1st timer? | Sprint goal |  Github handle | Discord Handle |Email | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **1** | Joana Simoes | Spain | OGC | No | Promote OGC API features spec | @doublebyte1 | @doublebyte#8420 | [✉️](mailto:jsimoes@ogc.org) |  |
+
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
