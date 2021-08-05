@@ -1,5 +1,7 @@
 # 10th OGC API Code Sprint, November 2021
 
+This sprint will focus on the [OGC API features](https://doublebyte.net/features/) spec.
+
 ## Period and location
 
 The code sprint will take place from X to X of November, 2021.
@@ -61,7 +63,61 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Joana Simoes | jsimoes@ogc.org |
+| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+
+GoToMeeting room: 
+
+Join from Windows, Mac, iOS or Android: https://global.gotomeeting.com/join/XXXXX   
+
+GoToMeeting client download: https://www.goto.com/download
+
+TBD: link to recording on YouTube
+<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
+
+### Load feature data into your frontend application
+
+This stream will walk you through the process of bootstrapping a simple frontend application using React.js, and grabbing some data from a features API server. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. At the end of this session, you should have a frontend application which displays remote feature data.
+
+Technologies: JavaScript, React, cURL, Postman, GDAL.
+
+Requirements: Basic familiarity with JavaScript and fronted frameworks.
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+
+GoToMeeting room: 
+
+Join from Windows, Mac, iOS or Android: https://global.gotomeeting.com/join/XXXXX   
+
+GoToMeeting client download: https://www.goto.com/download
+
+TBD: link to recording on YouTube
+<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
+
+### Accessing OGC API Features Data without writing one line of code
+
+Many data providers publish their data as OGC API Features, and hopefully many more will be added in the future. If you want to access these data sources, but you do not necessarily want to write code, this stream is for you. We will show you how you can use freely available tools, in order to get hold of this data. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. 
+
+Technologies: QGIS, GDAL.
+
+Requirements: Some familiarity with QGIS would be helpful, although not mandatory. You can download a version for your platform on [this](https://www.qgis.org/en/site/) link
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
 GoToMeeting room: 
 
@@ -73,38 +129,6 @@ TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
 
-
-## Individual Preparation 
-
-* Bring your own computer (and power supply!). In Portugal, the power sockets are the same as almost all European countries, called [type F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/), [Schuko](https://en.wikipedia.org/wiki/Schuko) or [CEE 7/3](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F3_socket_and_CEE_7.2F4_plug_.28German_.22Schuko.22.3B_Type_F.29) socket.
-* Bring your walking shoes/bike/swimming suit/paddle board
-
-## Run/Walk/Bike/Swim/Paddle
-
 ## FAQ 
 
-* Contact Lene Fischer lfi@ign.ku.dk
-
-## About the area
-
-Official Madeira tourism web site: http://www.visitmadeira.pt/en-gb/homepage?areaid=16
-
-The island of Madeira has a surface area of 459 square miles (741 km2), (35 miles long and 13 miles wide).
-
-Thanks to their excellent geographical location and mountainous relief, these islands have surprisingly balmy weather, with moderate humidity and pleasant average temperatures of 25ºC in the summer and 17ºC in the winter.
-The sea temperature is also very mild, thanks to the influence of the warm Gulf Stream, averaging 22ºC in the summer and 18ºC in the winter.
-
-The archipelago is located in the African Plate in the Atlantic Ocean between latitude 30 ° and 33 °N, basically at the same latitude as Casablanca, 978 km southwest of Lisbon, about 700 km west of the African coast, and 450 km north of the Canary Islands.
-
-This archipelago is formed by the Madeira Island with an area of 740.7 km², Porto Santo with 42.5 km², the Desertas Islands with a total of 14.2 km² comprising the three uninhabited islands, and by the Selvagens Islands whose set of 3 islands and sixteen uninhabited islets make up an area of 3.6 km². Of the eight islands, only the two largest (Madeira and Porto Santo) are inhabited and can be accessed via the Madeira Airport in Funchal and Porto Santo Airport.
-
-Funchal, the capital city of Madeira, has access by sea, through a port with a modern station that stands out on the national scene, with regard to cruising. More than half a million passengers disembark here per year. The remaining islands are nature reserves.
-For hundreds of years, Funchal was the only city of the Autonomous Region of Madeira, until 5 other cities gained this status between the end of the twentieth century and the beginning of the next century: Câmara de Lobos, Caniço, Machico, Santana and Vila Baleira.
-
-The island of Madeira has a very rugged terrain, with the highest point being Pico Ruivo (1,862 m), the Pico das Torres (1,851 m) and Pico do Arieiro (1,818 m), respectively the third, fourth and fifth highest points of Portugal. The northern coast is dominated by high cliffs and in the western part of the island you find a plateau region, the Paul da Serra with altitudes between 1,300 and 1,500 m.
-
-Top 10 places to visit: http://www.visitmadeira.pt/en-gb/madeira/10-top-reasons-to-visit-madeira
-
-Nature: http://www.visitmadeira.pt/en-gb/madeira/nature
-
-What to do: http://www.visitmadeira.pt/en-gb/what-to-do/activities
+* Contact Joana Simoes [✉️](mailto:jsimoes@ogc.org)
