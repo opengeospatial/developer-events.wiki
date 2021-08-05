@@ -22,7 +22,6 @@ Gobe Hobona, [✉️](mailto:ghobona@ogc.org)
 
 <img src="https://earthpulse.es/logo.png" width="300">
 
-
 ## Topics 
 
 [See below](#mentor-streams-and-discussion-topics)
@@ -34,7 +33,6 @@ Use this [form]() to apply for funding support (conditions will apply).
 ## Register
 
 Please register bellow. Also remember to add e-mail.
-
 
 | # | Name| Country | Affiliation | 1st timer? | Sprint goal |  Github handle | Discord Handle |Email | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -63,13 +61,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
-| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
-| 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
-| 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
-| 5 | Nelson Silva | nelson.jgs@gmail.com |
-| 6 | Mario Baranzini | mario@opengis.ch |
-| 7 | Mie Winstrup (participating remotely) | mie@septima.dk |
+| 1 | Joana Simoes | jsimoes@ogc.org |
 
 Zoom room for remote participants: 
 
@@ -77,8 +69,8 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 
 Zoom client download: https://zoom.us/download
 
-
-[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)
+TBD: link to recording on YouTube
+<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
 
 ### The QGIS organization and how to become part of it
