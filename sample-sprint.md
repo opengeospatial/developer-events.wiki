@@ -101,7 +101,7 @@ GoToMeeting client download: https://www.goto.com/download
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
-### Accessing OGC API Features Data without writing one line of code
+### Accessing OGC API Features Data, without writing one line of code
 
 Many data providers publish their data as OGC API Features, and hopefully many more will be added in the future. If you want to access these data sources, but you do not necessarily want to write code, this stream is for you. We will show you how you can use freely available tools, in order to get hold of this data. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. 
 
