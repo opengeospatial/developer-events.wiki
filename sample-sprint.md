@@ -52,13 +52,12 @@ If you are coming to a OGC Code Sprint for the first time, you may be a little l
 This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. If you do not have your own vector data, you can use a sample dataset provided during the session. At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client. 
 
 Technologies: Docker, Pygeoapi, cURL, Postman, GDAL.
-Requirements: You can 
 
-documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+Requirements: Basic knowledge about web APIs and Docker.
 
-**Stream leader:** Yves Jacolin(?), Alexandre Neto (participating remotely)
+**Stream leader:** Joana Simoes
 
-**Proposed schedule:** 21/02 16:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Making+your+first+Pull*Request+to+QGIS+Documentation&iso=20180221T1600
+**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Making+your+first+Pull*Request+to+QGIS+Documentation&iso=20180221T1600
 
 **Participants:** 
 
