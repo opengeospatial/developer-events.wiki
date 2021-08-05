@@ -29,7 +29,7 @@ Gobe Hobona, [✉️](mailto:ghobona@ogc.org)
 
 ## Participation
 
-You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
+Use this [form]() to apply for funding support (conditions will apply).
 
 ## Register
 
@@ -45,12 +45,16 @@ Please register bellow. Also remember to add e-mail.
 
 Here following a list of important topics for discussion and introductory topics.
 
-If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+If you are coming to a OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
+### Share your Data with OGC API Features
 
-### Making your first Pull Request to QGIS Documentation
+This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. If you do not have your own vector data, you can use a sample dataset provided during the session. At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client. 
 
-This is a mentored walk through of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+Technologies: Docker, Pygeoapi, cURL, Postman, GDAL.
+Requirements: You can 
+
+documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 **Stream leader:** Yves Jacolin(?), Alexandre Neto (participating remotely)
 
