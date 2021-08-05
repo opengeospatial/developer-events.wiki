@@ -128,6 +128,32 @@ GoToMeeting client download: https://www.goto.com/download
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
+### Using OGC API Features within STAC
+
+TBD
+
+Technologies: TBD
+
+Requirements: TBD
+
+**Stream leader:** TBD
+
+**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+
+GoToMeeting room: 
+
+Join from Windows, Mac, iOS or Android: https://global.gotomeeting.com/join/XXXXX   
+
+GoToMeeting client download: https://www.goto.com/download
+
+TBD: link to recording on YouTube
+<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
 ## FAQ 
 
