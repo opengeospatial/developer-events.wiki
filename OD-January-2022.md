@@ -11,7 +11,7 @@ Virtual events will be taking place on online on Discord, and many events will b
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
 
-**QGISOpenDay 26th February 2021**
+**OGC Outreach Day 27th January 2022**
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
