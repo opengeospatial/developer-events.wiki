@@ -12,6 +12,8 @@ Code Sprint # | Venue | Date | Page
 
 ### Developer Workshops
 
+Developer Workshops are held during OGC member meetings. Their goal is to provide developers with exposure to the draft OGC standards, as well as to share productivity advice about implementing the standards.
+
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 0 | Virtual | X December 2021 | [Sample Developer Workshop](https://github.com/doublebyte1/events-page/wiki/sample-dev-workshop)
