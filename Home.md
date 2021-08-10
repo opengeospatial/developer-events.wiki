@@ -12,7 +12,7 @@ Code Sprint # | Venue | Date | Page
 
 ### Developer Workshops
 
-Developer Workshops are held during OGC member meetings. They focus on a few selected standards and provide an overview of the specification, as well as practical demonstrations. They are a good opportunity for getting deeper into the specs, from a "hands-on" approach.
+Developer Workshops are held during OGC member meetings. They focus on a few selected standards and provide an overview of the specification, as well as practical demonstrations. They are a good opportunity for getting deeper into the specs, from a "hands-on" stand point.
 
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
