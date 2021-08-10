@@ -24,122 +24,69 @@ No | Name | Time | Coordinator | Language
 No | Name | Role | Contact
 ---|------|------|-------
 1 | Joana Simoes | Session planning and speaker coordination | Contact Joana via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>@doublebyte#8420</ins> 
-2 | TBD | Publishing platform and workflows | Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>@doublebyte#8420</ins>
+2 | TBD | Publishing platform and workflows | Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
 3 | TBD | Event promotion - via mailing lists | Contact X via [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
 4 | TBD | Social Media |Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
 
 
 # Presentations
 
-## QGIS for dummies, our experiences with QGIS as Kartoza Interns
+## Integrating features data into your data analysis workflow
 
-**Time:** 26 February 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
-
-**Duration:** 1 hour
-
-**Venue:** [Youtube Live Stream Link](https://www.youtube.com/watch?v=vaW7ZrQnTOM&t)
-
-**Presenter:** Kartoza interns
-
-**Host:** Kartoza interns
-
-Relative newcomers to QGIS talk about their experiences and challenges as interns at a geospatial company. 
-
-## From QGIS newcomer to QGIS documenter
-
-**Time:** 26 February 2021 [09h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 27<sub>th</sub> January 2022 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/ckrAg6azip8 "Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
-**Presenter:** Rosa Aguilar
+**Presenter:** Joana Simoes
 
-**Host:** Kartoza interns
+**Host:** Joana Simoes
 
-Rosa Aguilar will talk about her journey from newcomer, translator, and later documenter. She will also share the fantastic experience of belonging to the vibrant QGIS community.  
+This talk will show you how-to pull geographical data from an OGC API features server into your jupyter notebook, using OWSLib. After that, you can integrate it into a pandas data frame and "the world is your oyster".
 
-## Open Education for QGIS
+## Contributing to the documentation of OGC API Tiles
 
-**Time:** 26 February 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation "click this link to find out the time in your local time zone").
+**Time:** 27<sub>th</sub> February 2021 [10h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
+**Duration:** 30 minutes
+
+**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+
+**Presenter:** Gobe Hobona
+
+**Host:** Joana Simoes
+
+Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification](https://swagger.io/specification/) and how you could start contributing to the documentation today.
+
+## My experience with OGC standards at the CPRM
+
+**Time:** 27<sub>th</sub> February 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 **Duration:** 1 hour
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/fxf7ydKigeY "Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
-**Presenter:** Hans van der Kwast
+**Presenter:** Carlos Mota
 
-**Host:** Kartoza interns
+**Host:** Joana Simoes
 
-Do you want to learn QGIS, but you don't know where to start? In a previous session, you've already learned about the QGIS documentation. In this session, Hans will guide you through available open educational resources (OER) for learning QGIS, such as websites and platforms with free tutorials and open courses. he'll also give an overview of useful YouTube channels worth subscribing to if you want to learn more about QGIS. And you'll have a chance to meet contributors to the [GIS OpenCourseWare platform](http://www.gisopencourseware.org)!
-
-Here are the links to the complete motivation videos shown in the session:
-
-[Verónica Totolhua](https://youtu.be/lOpFrAblyHc)
-
-[Hermínio Sabino](https://youtu.be/siNcd4n4LPE)
-
-[Walid Moulahoum](https://youtu.be/sYXxbH0iXTA)
-
-
-## Data Visualization in QGIS 
-
-**Time:** 26 February 2021 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis "click this link to find out the time in your local time zone")
-
-**Duration:** 1 hour
-
-**Venue:** [Youtube Live Stream Link](https://youtu.be/AH0sJYQpYsw "Click Here and Set the Reminder ON to be notified before the livestream") 
-
-**Presenter:** Azile Mdleleni
-
-**Host:** Kartoza interns
-
-With so much data at our disposal these days, it is important to visualise it in a way that is accessible. Azile will walk you through some data visualisation tools and aids available in QGIS. This will range from customising vector tiles to creating 3D models.
-
-## From Hackathon to QGIS Plugin
-
-**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=QGISOpenDay-Plugin "click this link to find out the time in your local time zone").
-
-**Duration:** 1 hour
-
-**Venue:** [Youtube Live Stream Link](https://youtu.be/Dqd_o01x1t0 "Click Here and Set the Reminder ON to be notified before the livestream")
-
-**Presenter:** Natalia Cárdenas Niño
-
-**Host:** Kartoza interns
-
-Natalia Cárdenas Niño participated in the [WaPOR Hackathon "From Database to Application"](https://www.waterproductivity.org/) in November 2020. She worked with her amazing team on an idea to develop the WAPlugin. The WAPlugin will give easy access to open data from the [FAO WaPOR database](https://wapor.apps.fao.org/) from QGIS and can be used to calculate water accounting and water productivity indicators. The team was one of the winning teams and is currently continuing the development of the plugin. Natalia will give an inspiring presentation about her journey from hackathon to QGIS plugin. After the presentation, there will be a panel discussion with the team.
-
-## A geological map workflow in QGIS
-
-**Time:** 26 February 2021 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=13&min=30&sec=0&msg=AgeologicalmapworkflowinQGIS "click this link to find out the time in your local time zone").
-
-**Duration:** 1 hour
-
-**Venue:** [Youtube Live Stream Link](https://youtu.be/FpDrm985Tn8 "Click Here and Set the Reminder ON to be notified before the livestream")
-
-**Presenter:** Chris Lambert
-
-**Host:** Kartoza interns
-
-Chris Lambert has been developing a workflow for drawing geological maps. The workflow involves drawing a structural framework from satellite data which is then turned into polygons and manipulated further to add attributes. The method is used to easily replace drawing polygons with an easily editable line network and return a polygon layer with no slithers or overlaps. 
+Carlos Mota will share his experience in adopting OGC standards at the [Geological Service of Brazil (CPRM)](http://www.cprm.gov.br/) and share what their roadmap is for the upcoming year.
 
 # Adding more events
 
-You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the #outreach-day room, plan your next steps to take OGC further down the road to wide adoption and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with OGC specs.
 
-We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The OGC outreach day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the outreach day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
 
-
-# QGIS Open Day Promotion Materials
+# OGC Outreach Day Promotion Materials
 
 You can spread the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
 
-**About QGIS Open Day**
+**About OGC Outreach Day**
 
-Dear QGIS Users
+Dear OGC Users
 
-On Friday, 26 February 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+On Thursday, the 27<sub>th</sub> of January 2022 we will be holding our first monthly OGC Outreach Day! What is an OGC Outreach Day you may be wondering to yourself? It is pretty much like a community meetup, online. The event is organised on a principle of self-organisation and community participation.
 
 **Programme**
 
