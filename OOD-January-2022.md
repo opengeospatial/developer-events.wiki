@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
 **Presenter:** Joana Simoes
 
@@ -51,7 +51,7 @@ This talk will show you how-to pull geographical data from an OGC API features s
 
 **Duration:** 30 minutes
 
-**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
 **Presenter:** Gobe Hobona
 
@@ -64,7 +64,7 @@ Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification
 **Time:** 27<sub>th</sub> February 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 **Duration:** 1 hour
 
-**Venue:** [#outreach-days channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
 **Presenter:** Carlos Mota
 
@@ -74,7 +74,7 @@ Carlos Mota will share his experience in adopting OGC standards at the [Geologic
 
 # Adding more events
 
-You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the #outreach-day room, plan your next steps to take OGC further down the road to wide adoption and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with OGC specs.
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the #outreach room, plan your next steps to take OGC further down the road to wider adoption and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with OGC specs.
 
 We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The OGC outreach day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the outreach day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
 
@@ -86,22 +86,22 @@ You can spread the word! We have prepared the following materials so that you ma
 
 Dear OGC Users
 
-On Thursday, the 27<sub>th</sub> of January 2022 we will be holding our first monthly OGC Outreach Day! What is an OGC Outreach Day you may be wondering to yourself? It is pretty much like a community meetup, online. The event is organised on a principle of self-organisation and community participation.
+On Thursday, the 27<sup>th</sup> of January 2022 we will be holding our first monthly OGC Outreach Day! What is an OGC Outreach Day you may be wondering to yourself? It is pretty much like a community meetup about OGC standards. Anyone can share their stories, thoughts or general recommendations: the event is organised on a principle of self-organisation and community participation.
 
 **Programme**
 
-* QGIS PLUGGED IN (*the open day for young mappers and newcomers*)
+* OGC PLUGGED IN (*the outreach day for newcomers*)
 
 **Where to watch**
 
-Please see the event wiki page at [QHF-February-2021 Wiki](https://github.com/qgis/QGIS/wiki/QHF-February-2021) for all the details of times and links for participation.
+Please see the event wiki page at [OOD January 2022 Wiki](https://github.com/doublebyte1/events-page/wiki/OOD-January-2022/) for all the details of times and links for participation.
 
 
 # Recordings
 
-Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catchup viewing. Be sure to check back here for updates!
+Many of the events may be recorded and made available to users who couldn't make the live events. Be sure to check back here for updates!
 
-* Event: View on Demand *Click on the Youtube links above(in case you missed a live session) to rewatch the livestreams' session*
+* Event: View on Demand *Click on the Youtube links above(in case you missed a live session) to rewatch the recorded session*
 
 
 # Code of Conduct
@@ -112,7 +112,7 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
 
-Please contact me, <ins>Zinziswa Xakayi</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
+Please contact me, <ins>Joana Simoes</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
 
 
 We look forward to seeing you there!
