@@ -12,7 +12,7 @@ Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 0 | Virtual | X November 2021| [Sample Sprint](https://github.com/doublebyte1/events-page/wiki/sample-sprint)
 
-### Developer Workshops :speech_balloon:
+### Developer Workshops :mortar_board:
 
 Developer Workshops are held during OGC member meetings. They focus on a few selected standards and provide an overview of the specification, as well as practical demonstrations. They are a good opportunity for getting deeper into the specs, from a "hands-on" stand point.
 
