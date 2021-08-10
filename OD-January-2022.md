@@ -15,22 +15,18 @@ Virtual events will be taking place on online on Discord, and many events will b
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | QGIS for dummies, our experience as Kartoza Interns | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-QGISForDummies "click this link to find out the time in your local time zone") | Kartoza interns, Kartoza interns | English
-2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=FromQGISnewcomertoQGISdocumenter "click this link to find out the time in your local time zone") | Rosa Aguilar, Kartoza interns | English
-3 | Open Education for QGIS | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation "click this link to find out the time in your local time zone") | Hans van der Kwast, Kartoza interns | English
-4 | Data Visualisation in QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-VectorTiles "click this link to find out the time in your local time zone") | Azile Mdleleni, Kartoza interns | English
-5 | From Hackathon to QGIS Plugin | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=FromHackathontoQGISPlugin "click this link to find out the time in your local time zone") | Natalia Cárdenas Niño, Kartoza interns | English
-6 | A geological map workflow in QGIS | [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=13&min=30&sec=0&msg=AgeologicalmapworkflowinQGIS "click this link to find out the time in your local time zone") | Chris Lambert | English
+1 | Integrating features data into your data analysis workflow | [10h00 EDT](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Joana Simoes, OGC | English
+2 | Contributing to the documentation of OGC API Tiles | [10h30 EDT](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Gobe Hobona, OGC | English
+3 | My experience with OGC standards at the CPRM | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Carlos Mota, CPRM | English
 
 # Organisers
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> 
-2 | Zinzi and Christopher | Publishing platform and workflows | Contact Zinzi via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> 
-3 | Nicholas | Event promotion - via mailing lists | Contact Nicholas via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Nicholas</ins>
-4 | Seabilwe | Social Media |Contact Seabilwe via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Seabilwe</ins>
-
+1 | Joana Simoes | Session planning and speaker coordination | Contact Joana via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>@doublebyte#8420</ins> 
+2 | TBD | Publishing platform and workflows | Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>@doublebyte#8420</ins>
+3 | TBD | Event promotion - via mailing lists | Contact X via [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
+4 | TBD | Social Media |Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
 
 
 # Presentations
