@@ -102,9 +102,6 @@ Please see the event wiki page at [OOD January 2022 Wiki](https://github.com/dou
 
 Many of the events may be recorded and made available to users who couldn't make the live events. Be sure to check back here for updates!
 
-* Event: View on Demand *Click on the Youtube links above(in case you missed a live session) to rewatch the recorded session*
-
-
 # Code of Conduct
 
 Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
@@ -113,7 +110,9 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
 
-Please contact me, <ins>Joana Simoes</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
+Please contact me, <ins>Joana Simoes</ins> by email [✉️](mailto:jsimoes@ogc.org) or via the [Discord Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
+
+Joana Simoes, , discord: @doublebyte#8420
 
 
 We look forward to seeing you there!
