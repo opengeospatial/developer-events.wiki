@@ -62,7 +62,8 @@ Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification
 ## My experience with OGC standards at the CPRM
 
 **Time:** 27<sup>th</sup> February 2021 [11h00 EDT](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
-**Duration:** 1 hour
+
+**Duration:** 30 minutes
 
 **Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
 
