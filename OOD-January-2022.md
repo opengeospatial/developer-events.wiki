@@ -1,6 +1,6 @@
 # OGC Outreach Day
 
-If you would like to discuss topics on our **OGCOutreachDay**, please add sections below for each discussion along with proposed time and agenda.
+If you would like to discuss topics on our **#OGCOutreachDay**, please add sections below for each discussion along with proposed time and agenda.
 
 To keep up to date with OGC Outreach Day events, please join the [OGC Discord Server](https://discord.gg/rMWRseyKQj "#announcements Channel").
 
