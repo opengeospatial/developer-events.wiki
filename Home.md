@@ -26,15 +26,4 @@ On the last Thursday of every month we hold an informal virtual meeting to hack 
 
 Event Page |  Date
 ---------- |  ----
-[July-2021](QOD-July-2021) | 30.07.2021
-[June-2021](QOD-June-2021) | 25.06.2021
-[May-2021](QHF-May-2021) |  28.05.2021
-[April-2021](QHF-April-2021) |  30.04.2021
-[March-2021](QHF-March-2021) |  26.03.2021
-[February-2021](QHF-February-2021) | 26.02.2021
-[January-2021](QHF-January-2021) | 29.01.2021
-[December-2020](QHF-December-2020) | 23.12.2020
-[November-2020](QHF-November-2020) | 27.11.2020
-[October-2020](QHF-October-2020) | 30.10.2020
-[September-2020](QHF-September-2020) | 25.09.2020
-[August-2020](QHF-August-2020) | 28.08.2020
+[January-2021](OD-January-2022) | 27.01.2022
