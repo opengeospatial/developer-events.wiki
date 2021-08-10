@@ -59,7 +59,7 @@ This talk will show you how-to pull geographical data from an OGC API features s
 
 Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification](https://swagger.io/specification/) and how you could start contributing to the documentation today.
 
-## My experience with OGC standards at the CPRM
+## My experience with OGC standards at the Geological Service of Brazil
 
 **Time:** 27<sup>th</sup> February 2021 [11h00 EDT](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
