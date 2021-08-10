@@ -70,7 +70,7 @@ Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification
 
 **Host:** Joana Simoes
 
-Carlos Mota will share his experience in adopting OGC standards at the [Geological Service of Brazil (CPRM)](http://www.cprm.gov.br/) and share what their roadmap is for the upcoming year.
+Carlos Mota will talk about his experience regarding the adoption of OGC standards at the [Geological Service of Brazil (CPRM)](http://www.cprm.gov.br/), and share what their roadmap is for the upcoming year.
 
 # Adding more events
 
