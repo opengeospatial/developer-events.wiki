@@ -17,7 +17,7 @@ No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
 1 | Integrating features data into your data analysis workflow | [10h00 EDT](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Joana Simoes, OGC | English
 2 | Contributing to the documentation of OGC API Tiles | [10h30 EDT](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Gobe Hobona, OGC | English
-3 | My experience with OGC standards at the CPRM | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Carlos Mota, CPRM | English
+3 | My experience with OGC standards at the Geological Service of Brazil | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?X "click this link to find out the time in your local time zone") | Carlos Mota, CPRM | English
 
 # Organisers
 
