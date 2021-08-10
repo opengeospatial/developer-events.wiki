@@ -26,4 +26,4 @@ On the last Thursday of every month we hold an informal virtual meeting to hack 
 
 Event Page |  Date
 ---------- |  ----
-[January-2022](OD-January-2022) | 27.01.2022
+[January-2022](OOD-January-2022) | 27.01.2022
