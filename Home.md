@@ -20,7 +20,7 @@ Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 0 | Virtual | X December 2021 | [Sample Developer Workshop](https://github.com/doublebyte1/events-page/wiki/sample-dev-workshop)
 
-### Outreach Days
+### Outreach Days :mega:
 
 On the last Thursday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome OGC community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
 
