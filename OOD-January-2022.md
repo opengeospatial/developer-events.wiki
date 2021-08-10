@@ -109,10 +109,6 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
-
-Please contact me, <ins>Joana Simoes</ins> by email [✉️](mailto:jsimoes@ogc.org) or via the [Discord Channel](https://discord.gg/xRCM9yjB "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
-
-Joana Simoes, , discord: @doublebyte#8420
-
+Please contact me, <ins>Joana Simoes</ins> by email [✉️](mailto:jsimoes@ogc.org) or via the [Discord Channel](https://discord.gg/sgRrtPq6D5 "QGIS Open Day User Channel") username <ins>@doublebyte#8420</ins> if you have any queries or need help setting up events.
 
 We look forward to seeing you there!
