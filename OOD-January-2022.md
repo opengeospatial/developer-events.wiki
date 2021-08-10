@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 ## Integrating features data into your data analysis workflow
 
-**Time:** 27<sup>th</sup> January 2022 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 27<sup>th</sup> January 2022 [10h00 EDT](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
@@ -47,7 +47,7 @@ This talk will show you how-to pull geographical data from an OGC API features s
 
 ## Contributing to the documentation of OGC API Tiles
 
-**Time:** 27<sup>th</sup> February 2021 [10h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 27<sup>th</sup> February 2021 [10h30 EDT](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
@@ -61,7 +61,7 @@ Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification
 
 ## My experience with OGC standards at the CPRM
 
-**Time:** 27<sup>th</sup> February 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 27<sup>th</sup> February 2021 [11h00 EDT](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 **Duration:** 1 hour
 
 **Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
