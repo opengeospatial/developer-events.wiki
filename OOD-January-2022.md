@@ -6,7 +6,7 @@ To keep up to date with OGC Outreach Day events, please join the [OGC Discord Se
 
 # Programme overview:
 
-Virtual events will be taking place on online on Discord. See the individual event descriptions below for an indication of where to join each event.
+Virtual talks will be taking place on online, on Discord. See the individual talk descriptions below for an indication of where to join each one.
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
