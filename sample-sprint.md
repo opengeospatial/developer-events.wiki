@@ -22,6 +22,8 @@ Day | Time | Activity | Discord channel
 2 | 16:30 - 17:30 | Daily Brief Back | V:🏛 #Main Stage
 3 | 09:00 - 10:00 | Stand-up & demos | V:🏛 #Main Stage
 3 | 12:30 - 13:00 | Issues & concerns | V:🏛 #Main Stage
+3 | 15:30 - 16:30 | Demos | V:🏛 #Main Stage
+3 | 16:30 - 17:30 | Wrap-up | V:🏛 #Main Stage
 
 ## Organizers:
 
