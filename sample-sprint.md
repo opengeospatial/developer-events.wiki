@@ -14,14 +14,14 @@ The code sprint will be held on EDT timezone. You can check [here](https://www.t
 
 Day | Time | Activity | Discord channel 
 ---|------|------|------------
-0 (pre-event) | 09:00 - 10:00 | Welcome webinar | #Main Stage
-1 | 07:00 - 08:20 | Sprint Goals | #Workshop Voice
-1 | 16:30 - 17:30 | Daily Brief Back | #Main Stage
-2 | 09:00 - 10:00 | Stand-up & demos | #Main Stage
-2 | 12:30 - 13:00 | Issues & concerns | #Main Stage
-2 | 16:30 - 17:30 | Daily Brief Back | #Main Stage
-3 | 09:00 - 10:00 | Stand-up & demos | #Main Stage
-3 | 12:30 - 13:00 | Issues & concerns | #Main Stage
+0 (pre-event) | 09:00 - 10:00 | Welcome webinar | V:🏛 #Main Stage
+1 | 07:00 - 08:20 | Sprint Goals | V:🎙 #Workshop Voice
+1 | 16:30 - 17:30 | Daily Brief Back | V:🏛 #Main Stage
+2 | 09:00 - 10:00 | Stand-up & demos | V:🏛 #Main Stage
+2 | 12:30 - 13:00 | Issues & concerns | V:🏛 #Main Stage
+2 | 16:30 - 17:30 | Daily Brief Back | V:🏛 #Main Stage
+3 | 09:00 - 10:00 | Stand-up & demos | V:🏛 #Main Stage
+3 | 12:30 - 13:00 | Issues & concerns | V:🏛 #Main Stage
 
 ## Organizers:
 
