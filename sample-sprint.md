@@ -6,11 +6,22 @@ This sprint will focus on the [OGC API features](https://doublebyte.net/features
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/rMWRseyKQj).
+The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/3uyaZZuXr3).
 
-## Timezone
+## Schedule
 
 The code sprint will be held on EDT timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=14&month=7&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
+
+Day | Time | Activity | Discord channel 
+---|------|------|------------
+0 (pre-event) | 09:00 - 10:00 | Welcome webinar | #Main Stage
+1 | 07:00 - 08:20 | Sprint Goals | #Workshop Voice
+1 | 16:30 - 17:30 | Daily Brief Back | #Main Stage
+2 | 09:00 - 10:00 | Stand-up & demos | #Main Stage
+2 | 12:30 - 13:00 | Issues & concerns | #Main Stage
+2 | 16:30 - 17:30 | Daily Brief Back | #Main Stage
+3 | 09:00 - 10:00 | Stand-up & demos | #Main Stage
+3 | 12:30 - 13:00 | Issues & concerns | #Main Stage
 
 ## Organizers:
 
