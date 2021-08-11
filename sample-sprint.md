@@ -6,7 +6,11 @@ This sprint will focus on the [OGC API features](https://doublebyte.net/features
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/3uyaZZuXr3).
+The meeting will be fully *virtual* and will take place in the ** OGC discord server **.
+
+Join from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
 
 ## Schedule
 
@@ -37,10 +41,6 @@ Gobe Hobona, [✉️](mailto:ghobona@ogc.org)
 
 <img src="https://earthpulse.es/logo.png" width="300">
 
-## Topics 
-
-[See below](#mentor-streams-and-discussion-topics)
-
 ## Participation
 
 Use this [form]() to apply for funding support (conditions will apply).
@@ -54,11 +54,9 @@ Please register bellow. Also remember to add e-mail.
 | **1** | Joana Simoes | Spain | OGC | No | Promote OGC API features spec | @doublebyte1 | @doublebyte#8420 | [✉️](mailto:jsimoes@ogc.org) | None |
 | **2** | TBD | TBD | TBD | TBD | TBD | TBD| TBD | TBD | TBD |
 
-## Mentor streams and discussion topics
+## Mentor streams
 
-Here following a list of important topics for discussion and introductory topics.
-
-If you are coming to a OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+If you are coming to a OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the  V:🎙 Mentor Room. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
 ### Share your Data with OGC API Features
 
@@ -80,9 +78,6 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 #mentor-streams channel on the OGC's Discord server: 
 
-Join from Windows, Mac, iOS or Android: https://discord.gg/GTVtncNmaq   
-
-Discord app download: https://discord.com/download
 
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
