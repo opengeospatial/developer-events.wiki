@@ -19,7 +19,7 @@ The code sprint will be held on EDT timezone. You can check [here](https://www.t
 Day | Time | Activity | Discord channel 
 ---|------|------|------------
 0 (pre-event) | 09:00 - 10:00 | Welcome webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-1 | 07:00 - 08:20 | Sprint Goals | V:🎙 [#Workshop Voice](https://discord.gg/3pezeR98Ks)
+1 | 07:00 - 08:20 | Sprint Goals | V:🎙 [#Workshop Voice](https://discord.gg/Wf5vwWa7Fe)
 1 | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2 | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2 | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -56,7 +56,7 @@ Please register bellow. Also remember to add e-mail.
 
 ## Mentor streams
 
-If you are coming to a OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the  V:🎙 Mentor Room. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
+If you are coming to a OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
 ### Share your Data with OGC API Features
 
