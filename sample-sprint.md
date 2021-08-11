@@ -1,6 +1,8 @@
 # 10<sup>th</sup> OGC API Code Sprint, November 2021
 
-This sprint will focus on the [OGC API features](https://doublebyte.net/features/) spec.
+## Topics 
+
+This sprint will focus on the [OGC API features](https://doublebyte.net/features/) spec. If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams)
 
 ## Period and location
 
