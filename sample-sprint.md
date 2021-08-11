@@ -6,7 +6,7 @@ This sprint will focus on the [OGC API features](https://doublebyte.net/features
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/xRCM9yjB).
+The meeting will be fully *virtual* and will take place in the [OGC discord server](https://discord.gg/rMWRseyKQj).
 
 ## Timezone
 
