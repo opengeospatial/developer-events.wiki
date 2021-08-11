@@ -6,7 +6,7 @@ This sprint will focus on the [OGC API features](https://doublebyte.net/features
 
 The code sprint will take place from X to X of November, 2021.
 
-The meeting will be fully *virtual* and will take place in the ** OGC discord server **.
+The meeting will be fully *virtual* and will take place in the **OGC discord server**.
 
 Join from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
@@ -76,9 +76,6 @@ Requirements: Basic knowledge about web APIs and Docker.
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
-#mentor-streams channel on the OGC's Discord server: 
-
-
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
@@ -99,12 +96,6 @@ Requirements: Basic familiarity with JavaScript and fronted frameworks.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-
-#mentor-streams channel on the OGC's Discord server: 
-
-Join from Windows, Mac, iOS or Android: https://discord.gg/GTVtncNmaq   
-
-Discord app download: https://discord.com/download
 
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
@@ -127,12 +118,6 @@ Requirements: Some familiarity with QGIS would be helpful, although not mandator
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
-#mentor-streams channel on the OGC's Discord server: 
-
-Join from Windows, Mac, iOS or Android: https://discord.gg/GTVtncNmaq   
-
-Discord app download: https://discord.com/download
-
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
@@ -153,12 +138,6 @@ Requirements: TBD
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-
-#mentor-streams channel on the OGC's Discord server: 
-
-Join from Windows, Mac, iOS or Android: https://discord.gg/GTVtncNmaq   
-
-Discord app download: https://discord.com/download
 
 TBD: link to recording on YouTube
 <!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
