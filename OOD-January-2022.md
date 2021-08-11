@@ -6,9 +6,11 @@ To keep up to date with OGC Outreach Day events, please join the [OGC Discord Se
 
 # Programme overview:
 
-Virtual talks will be taking place on online, on Discord. 
+Virtual talks will be taking place in the V:🎙 #Workshop Voice channel, from the OGC Discord server. 
 
+Join from Windows, Mac, iOS or Android: https://discord.gg/Wf5vwWa7Fe 
 
+Discord app download: https://discord.com/download
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
@@ -39,7 +41,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [V:🎙 #Workshop Voice channel](https://discord.gg/Wf5vwWa7Fe)
 
 **Presenter:** Joana Simoes
 
@@ -53,7 +55,7 @@ This talk will show you how-to pull geographical data from an OGC API features s
 
 **Duration:** 30 minutes
 
-**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [V:🎙 #Workshop Voice channel](https://discord.gg/Wf5vwWa7Fe)
 
 **Presenter:** Gobe Hobona
 
@@ -67,7 +69,7 @@ Gobe will show how OGC API Tiles is documented, using the [OpenAPI specification
 
 **Duration:** 30 minutes
 
-**Venue:** [#outreach channel on OGC's discord server](https://discord.gg/en2A4kUFfh)
+**Venue:** [V:🎙 #Workshop Voice channel](https://discord.gg/Wf5vwWa7Fe)
 
 **Presenter:** Carlos Mota
 
@@ -77,7 +79,7 @@ Carlos Mota will talk about his experience regarding the adoption of OGC standar
 
 # Adding more events
 
-You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the #outreach room, plan your next steps to take OGC further down the road to wider adoption and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with OGC specs.
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the [V:🎙 #Workshop Voice channel](https://discord.gg/Wf5vwWa7Fe), plan your next steps to take OGC further down the road to wider adoption and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with OGC specs.
 
 We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The OGC outreach day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the outreach day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
 
