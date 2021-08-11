@@ -27,11 +27,10 @@ No | Name | Time | Coordinator | Language
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Joana Simoes | Session planning and speaker coordination | Contact Joana via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>@doublebyte#8420</ins> 
-2 | TBD | Publishing platform and workflows | Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
-3 | TBD | Event promotion - via mailing lists | Contact X via [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
-4 | TBD | Social Media |Contact X via the [Discord Channel](https://discord.gg/rMWRseyKQj "OGC Discord channel") username <ins>TBD</ins>
-
+1 | Joana Simoes | Session planning and speaker coordination | Contact Joana on Discord: username <ins>@doublebyte#8420</ins> 
+2 | TBD | Publishing platform and workflows | Contact X on Discord: username <ins>TBD</ins>
+3 | TBD | Event promotion - via mailing lists | Contact X on Discord: username <ins>TBD</ins>
+4 | TBD | Social Media |Contact X on Discord: username <ins>TBD</ins>
 
 # Presentations
 
@@ -113,6 +112,6 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
-Please contact me, <ins>Joana Simoes</ins> by email [✉️](mailto:jsimoes@ogc.org) or via the [Discord Channel](https://discord.gg/sgRrtPq6D5 "QGIS Open Day User Channel") username <ins>@doublebyte#8420</ins> if you have any queries or need help setting up events.
+Please contact me, <ins>Joana Simoes</ins> by email [✉️](mailto:jsimoes@ogc.org) or on Discord: <ins>@doublebyte#8420</ins>, if you have any queries or need help setting up events.
 
 We look forward to seeing you there!
