@@ -2,11 +2,13 @@
 
 If you would like to discuss topics on our **#OGCOutreachDay**, please add sections below for each discussion along with proposed time and agenda.
 
-To keep up to date with OGC Outreach Day events, please join the [OGC Discord Server](https://discord.gg/rMWRseyKQj "#announcements Channel").
+To keep up to date with OGC Outreach Day events, please join the [OGC Discord Server](https://discord.gg/GmVpn58exV "#announcements Channel").
 
 # Programme overview:
 
-Virtual talks will be taking place on online, on Discord. See the individual talk descriptions below for an indication of where to join each one.
+Virtual talks will be taking place on online, on Discord. 
+
+
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
