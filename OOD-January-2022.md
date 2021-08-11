@@ -27,10 +27,10 @@ No | Name | Time | Coordinator | Language
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Joana Simoes | Session planning and speaker coordination | Contact Joana on Discord: username <ins>@doublebyte#8420</ins> 
-2 | TBD | Publishing platform and workflows | Contact X on Discord: username <ins>TBD</ins>
-3 | TBD | Event promotion - via mailing lists | Contact X on Discord: username <ins>TBD</ins>
-4 | TBD | Social Media |Contact X on Discord: username <ins>TBD</ins>
+1 | Joana Simoes | Session planning and speaker coordination | Contact Joana on Discord: <ins>@doublebyte#8420</ins> 
+2 | TBD | Publishing platform and workflows | Contact X on Discord: <ins>TBD</ins>
+3 | TBD | Event promotion - via mailing lists | Contact X on Discord: <ins>TBD</ins>
+4 | TBD | Social Media |Contact X on Discord: <ins>TBD</ins>
 
 # Presentations
 
