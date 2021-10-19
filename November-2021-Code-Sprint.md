@@ -49,15 +49,15 @@ Date |Time | Day/ Activity | Discord channel
 
 ## Organizers:
 
-This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC) and the [International Standards Organisation](https://www.iso.org/home.html) (ISO).
+This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC) and the [International Organization for Standardization](https://www.iso.org/home.html) (ISO).
 
-Joana Simoes (OGC), [✉️](mailto:jsimoes@ogc.org), discord: @doublebyte#8420
+### Initiative Manager:
 
-Gobe Hobona (OGC), [✉️](mailto:ghobona@ogc.org)
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
 
-Tobias Spears (ISO) [✉️](Tobias.Spears@dfo-mpo.gc.ca)
+### Organising Committee:
 
-Peter Parslow (OS) [✉️](Peter.Parslow@os.uk)
+Gobe Hobona (OGC), Scott Simmons (OGC), Tobias Spears (ISO), Peter Parslow (OS), Morten Borrebæk (ISO), Gren Engberg Agneta (ISO).
 
 ## Sponsors
 
