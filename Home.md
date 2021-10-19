@@ -20,7 +20,7 @@ Developer Workshops are held during OGC member meetings. They focus on a few sel
 
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/dev-workshop-121-meeting)
+121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-121-Member-Meeting)
 
 ### Outreach Days :mega:
 
