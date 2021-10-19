@@ -10,7 +10,7 @@ Code sprints are three-day events, where all synergies are focused on one OGC sp
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-8 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [OCG API Code Sprint](https://github.com/doublebyte1/events-page/wiki/sprint-2021-11)
+8 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [OCG API Code Sprint](https://github.com/doublebyte1/events-page/wiki/sprint-2021-11.md)
 
 ### Developer Workshops :mortar_board:
 
