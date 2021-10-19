@@ -71,7 +71,7 @@ Use this [form]() to apply for funding support (conditions will apply).
 
 ## Register
 
-Please register [here]().
+Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 <!--- 
 Please register bellow. Also remember to add e-mail.
