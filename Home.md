@@ -4,9 +4,11 @@ The primary intent of this wiki is to organise code sprints, developer workshops
 
 Code sprints are three-day events, where all synergies are focused on one OGC specification. They are an opportunity to work on existing or new implementations of the spec, as well as to advance the specification itself as a result of discussions. For newcomers, they provide a way of getting familiar with the specification by attending the mentor streams, which offer guided tutorials.
 
+<!--- 
 * Fill out [this form]() if you wish to sponsor a code sprint.
 * Fill out [this form]() if you wish to host a code sprint.
 * Fill out [this form]() if you wish to apply for funding to attend a code sprint.
+--->
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
