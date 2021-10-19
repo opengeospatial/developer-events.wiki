@@ -106,8 +106,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
-TBD: link to recording on YouTube
-<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
+<!--TBD: link to recording on YouTube-->
 
 ### Load feature data into your frontend application
 
@@ -119,16 +118,13 @@ Requirements: Basic familiarity with JavaScript and fronted frameworks.
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+**Proposed schedule:** 16<sup>th</sup> of November, 10:00 - 11:15 - https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-
-TBD: link to recording on YouTube
-<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
 ### Accessing OGC API Features Data, without writing one line of code
 
@@ -138,18 +134,15 @@ Technologies: QGIS, GDAL.
 
 Requirements: Some familiarity with QGIS would be helpful, although not mandatory. You can download a version for your platform on [this](https://www.qgis.org/en/site/) link
 
-**Stream leader:** Joana Simoes
+**Stream leader:** TBD
 
-**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+**Proposed schedule:** TBD
 
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-
-TBD: link to recording on YouTube
-<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
 
 ### Using OGC API Features within STAC
 
@@ -161,7 +154,7 @@ Requirements: TBD
 
 **Stream leader:** TBD
 
-**Proposed schedule:** X/10 X:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=TBD&iso=20180221T1600
+**Proposed schedule:** TBD
 
 **Participants:** 
 
@@ -169,9 +162,6 @@ Requirements: TBD
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
-TBD: link to recording on YouTube
-<!--[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)-->
-
 ## FAQ 
 
-* Contact Joana Simoes [✉️](mailto:jsimoes@ogc.org)
+* Contact the organisation [✉️](mailto:standards-team@ogc.org)
