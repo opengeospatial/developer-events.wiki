@@ -162,6 +162,8 @@ Requirements: TBD
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
+<!-- 
 ## FAQ 
 
 * Contact the organisation [✉️](mailto:standards-team@ogc.org)
+* -->
