@@ -22,7 +22,8 @@ Developer workshop # | Venue | Date | Page
 
 ### Outreach Days :mega:
 
-On the last Thursday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome OGC community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
+On the last Thursday of every month we will hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome OGC community. The agenda will be dependent on the community - we will add more information about this soon.
+<!--- you can add topics that interest you in the event pages below. --->
 
 Event Page |  Date
 ---------- |  ----
