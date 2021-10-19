@@ -16,20 +16,36 @@ Discord app download: https://discord.com/download
 
 ## Schedule
 
-The code sprint will be held on EDT timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
+The code sprint will be held on DST timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
 
-Day | Time | Activity | Discord channel 
----|------|------|------------
-0 (pre-event) | 09:00 - 10:00 | Welcome webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-1 | 07:00 - 08:20 | Sprint Goals | V:🎙 [#Workshop Voice](https://discord.gg/Wf5vwWa7Fe)
-1 | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2 | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2 | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2 | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-3 | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-3 | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-3 | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-3 | 16:30 - 17:30 | Wrap-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+Date |Time | Day/ Activity | Presenter | Discord channel 
+------|------|------|------|------------
+09/10/21 || **Day #0 (pre-event): Welcome Webinar**
+| | 09:00 - 09:15 | Welcome Remarks and New Way of Working | Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 | Overview of OGC API – Features | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:45 | Overview of ISO 19168-1 | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 | Q&A | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+15/10/21 || **Day #1: Kick-Off**
+| | 07:00 - 07:20 | Welcome Remarks and New Way of Working | Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:20 - 07:45 | Sprint Goals |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:45 - 08:00 | Q&A |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 08:00 - 16:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:30 - 17:30 | Daily Brief Back |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+16/10/21 || **Day #2**
+| | 07:00 - 09:00 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Stand-up & demos |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:00 | Issues & concerns | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 16:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:30 - 17:30 | Daily Brief Back |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+17/10/21 || **Day #3: Final Day**
+| | 07:00 - 09:00 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:00 | Issues & concerns | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 15:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:30 - 17:30 | Wrap-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 
 ## Organizers:
 
