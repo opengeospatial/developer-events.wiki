@@ -2,7 +2,7 @@
 
 ## Topics 
 
-This sprint will focus on the [OGC API Features](https://doublebyte.net/features/)/ [ISO 19168-1:2020](https://www.iso.org/standard/32586.html) specs. If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will focus on the [OGC API Features](https://ogcapi.ogc.org/features/overview.html)/ [ISO 19168-1:2020](https://www.iso.org/standard/32586.html) specs. If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
