@@ -10,7 +10,7 @@ Code sprints are three-day events, where all synergies are focused on one OGC sp
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-8 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [OCG API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/sprint-2021-11)
+10 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [OCG API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/sprint-2021-11)
 
 ### Developer Workshops :mortar_board:
 
@@ -18,7 +18,7 @@ Developer Workshops are held during OGC member meetings. They focus on a few sel
 
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop]()
+121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/dev-workshop-121-meeting)
 
 ### Outreach Days :mega:
 
