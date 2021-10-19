@@ -4,13 +4,13 @@ The primary intent of this wiki is to organise code sprints, developer workshops
 
 Code sprints are three-day events, where all synergies are focused on one OGC specification. They are an opportunity to work on existing or new implementations of the spec, as well as to advance the specification itself as a result of discussions. For newcomers, they provide a way of getting familiar with the specification by attending the mentor streams, which offer guided tutorials.
 
-* Fill out [this form](https://goo.gl/forms/x) if you wish to sponsor a code sprint.
-* Fill out [this form](https://goo.gl/forms/x) if you wish to host a code sprint.
-* Fill out [this form](https://goo.gl/forms/x) if you wish to apply for funding to attend a code sprint.
+* Fill out [this form]() if you wish to sponsor a code sprint.
+* Fill out [this form]() if you wish to host a code sprint.
+* Fill out [this form]() if you wish to apply for funding to attend a code sprint.
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-0 | Virtual | X November 2021| [Sample Sprint](https://github.com/doublebyte1/events-page/wiki/sample-sprint)
+8 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [OCG API Code Sprint](https://github.com/doublebyte1/events-page/wiki/sprint-2021-11)
 
 ### Developer Workshops :mortar_board:
 
@@ -18,7 +18,7 @@ Developer Workshops are held during OGC member meetings. They focus on a few sel
 
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-0 | Virtual | X December 2021 | [Sample Developer Workshop](https://github.com/doublebyte1/events-page/wiki/sample-dev-workshop)
+121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop]()
 
 ### Outreach Days :mega:
 
@@ -26,4 +26,4 @@ On the last Thursday of every month we hold an informal virtual meeting to hack 
 
 Event Page |  Date
 ---------- |  ----
-[January-2022](OOD-January-2022) | 27.01.2022
+[TBD]() | TBD
