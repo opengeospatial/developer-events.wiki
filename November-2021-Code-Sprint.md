@@ -40,12 +40,12 @@ Date |Time | Day/ Activity | Presenter | Discord channel
 | | 16:30 - 17:30 | Daily Brief Back |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 17/10/21 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Stand-up & demos |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:00 | Issues & concerns | | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 12:30 - 13:00 | Issues & concerns |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 15:30 | Practical work |  | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 16:30 - 17:30 | Wrap-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:30 - 16:30 | Demos |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:30 - 17:30 | Wrap-up |  | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 
 ## Organizers:
 
