@@ -1,1 +1,1 @@
-This page is maintained by the [Open Geospatial Consortium (OGC)](https://www.ogc.org/) and its community.
+This page is maintained by the [Open Geospatial Consortium (OGC)](https://www.ogc.org/).
