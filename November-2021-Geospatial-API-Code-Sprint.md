@@ -20,25 +20,25 @@ The code sprint will be held on DST timezone. You can check [here](https://www.t
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------
-09/10/21 || **Day #0 (pre-event): Welcome Webinar**
+09/11/21 || **Day #0 (pre-event): Welcome Webinar**
 | | 09:00 - 09:15 | Welcome Remarks and New Way of Working | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:30 | Overview of OGC API – Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:45 | Overview of ISO 19168-1 | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-15/10/21 || **Day #1: Kick-Off**
+15/11/21 || **Day #1: Kick-Off**
 | | 07:00 - 07:20 | Welcome Remarks and New Way of Working | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:45 | Sprint Goals | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:45 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-16/10/21 || **Day #2**
+16/11/21 || **Day #2**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-17/10/21 || **Day #3: Final Day**
+17/11/21 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
