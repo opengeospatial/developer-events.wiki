@@ -1,4 +1,4 @@
-# 14<sup>th</sup> Geospatial API Code Sprint, November 2021
+# 14<sup>th</sup> Geospatial API Code Sprint
 
 ## Topics 
 
