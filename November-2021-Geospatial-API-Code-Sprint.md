@@ -57,7 +57,7 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ### Organising Committee:
 
-Gobe Hobona (OGC), Scott Simmons (OGC), Tobias Spears (ISO), Peter Parslow (OS), Morten Borrebæk (ISO), Gren Engberg Agneta (ISO).
+Gobe Hobona (OGC), Scott Simmons (OGC), Tobias Spears (ISO), Peter Parslow (OS), Morten Borrebæk (ISO), Agneta Gren Engberg (ISO).
 
 ## Sponsors
 
