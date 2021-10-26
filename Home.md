@@ -12,7 +12,7 @@ Code sprints are three-day events, where all synergies are focused on one OGC sp
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-10 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
+14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
 
 ### Developer Workshops :mortar_board:
 
