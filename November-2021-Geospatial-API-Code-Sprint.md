@@ -112,7 +112,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 This stream will walk you through the process of bootstrapping a simple frontend application using React.js, and grabbing some data from a features API server. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. At the end of this session, you should have a frontend application which displays remote feature data.
 
-Technologies: JavaScript, React, cURL, Postman, GDAL.
+Technologies: JavaScript, React, cURL, Postman.
 
 Requirements: Basic familiarity with JavaScript and fronted frameworks.
 
