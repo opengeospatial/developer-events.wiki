@@ -98,7 +98,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 11:15 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 **Participants:** 
 
