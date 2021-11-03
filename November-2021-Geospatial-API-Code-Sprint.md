@@ -22,7 +22,7 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 09/11/21 || **Day #0 (pre-event): Welcome Webinar**
 | | 09:00 - 09:15 | Welcome Remarks and New Way of Working | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:15 - 09:30 | Overview of OGC API – Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 | Overview of OGC API – Features - Clemens Portele/ Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:45 | Overview of ISO 19168-1 | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 15/11/21 || **Day #1: Kick-Off**
