@@ -1,6 +1,10 @@
 # 14<sup>th</sup> Geospatial API Code Sprint
 
+[[/images/sprintlogos.png|width=600px|logos]]
+
 ## Topics 
+
+
 
 This sprint will focus on the [OGC API Features](https://opengeospatial.github.io/ogc-features-website/dist/)/ [ISO 19168-1:2020](https://www.iso.org/standard/32586.html) standards. If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
 
