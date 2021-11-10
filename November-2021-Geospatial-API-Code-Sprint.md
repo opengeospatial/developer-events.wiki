@@ -109,6 +109,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+| 2 | Antonio Cerciello | [✉️](mailto:antonio.cerciello@gmail.com) |
 
 <!--TBD: link to recording on YouTube-->
 
@@ -132,6 +133,7 @@ Requirements: Basic familiarity with JavaScript and following tools:
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+| 2 | Antonio Cerciello | [✉️](mailto:antonio.cerciello@gmail.com) |
 
 ### Accessing OGC API Features Data, without writing one line of code
 
