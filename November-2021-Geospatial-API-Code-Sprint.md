@@ -114,11 +114,14 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 ### Load feature data into your frontend application
 
-This stream will walk you through the process of bootstrapping a simple frontend application using React.js, and grabbing some data from a features API server. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. At the end of this session, you should have a frontend application which displays remote feature data.
+This stream will walk you through the process of bootstrapping a simple frontend application using React.js, and grabbing some data from a features API server. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. At the end of this session, you should have a frontend application that displays remote feature data.
 
-Technologies: JavaScript, React, cURL, Postman.
+Technologies: JavaScript, React.
 
-Requirements: Basic familiarity with JavaScript and fronted frameworks.
+Requirements: Basic familiarity with JavaScript and following tools:
+* Git
+* Node.js (16.13.0+) and npm (8.1.0+)
+* Yarn - Package Manager (1.22.15+)
 
 **Stream leader:** Antonio Cerciello
 
