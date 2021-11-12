@@ -153,6 +153,28 @@ Requirements: Some familiarity with QGIS would be helpful, although not mandator
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
+
+
+### Testing implementations of OGC API - Features for Compliance to the Standard
+
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+
+Technologies: TEAM Engine, Maven, Eclipse
+
+Requirements: Maven, Eclipse 
+
+**Stream leader:** Gobe Hobona
+
+**Proposed schedule:** 16<sup>th</sup> of November, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+**Participants:** 
+
+| # | Name | Contact |
+| - | --- | --- |
+| 1 | Gobe Hobona | DM on Discord at  **@ghobona1** |
+
+
+
 ### Using OGC API Features within STAC
 
 TBD
