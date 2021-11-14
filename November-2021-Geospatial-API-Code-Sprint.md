@@ -175,17 +175,18 @@ Requirements: Maven, Eclipse
 
 
 
-### Using OGC API Features within STAC
+### Introduction to SpatioTemporal Asset Catalogs (STAC) and its use of OGC API features
 
-TBD
+This tutorial will provide an in-depth dive into the core STAC data model, and explore how it is exposed via the STAC API, which is primarily
+based upon OGC API - Features.
 
 Technologies: TBD
 
 Requirements: TBD
 
-**Stream leader:** Chris Holmes
+**Stream leader:** Chris Holmes, Rob Emanuele
 
-**Proposed schedule:** TBD
+**Proposed schedule:** [15th of November, 13:30-15:00](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Intro+to+STAC+at+OGC+API+-+Features+sprint&iso=20211115T1330&p1=179&ah=1&am=25)
 
 **Participants:** 
 
