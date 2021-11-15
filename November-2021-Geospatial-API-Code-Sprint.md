@@ -152,7 +152,7 @@ Requirements: Maven, Eclipse
 | # | Name | Contact |
 | - | --- | --- |
 | 1 | Gobe Hobona | DM on Discord at  **@ghobona1** |
-
+| 2 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
 
 ### Introduction to SpatioTemporal Asset Catalogs (STAC) and its use of OGC API features
