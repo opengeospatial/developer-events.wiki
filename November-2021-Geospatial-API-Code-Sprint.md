@@ -135,26 +135,6 @@ Requirements: Basic familiarity with JavaScript and following tools:
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 | 2 | Antonio Cerciello | [✉️](mailto:antonio.cerciello@gmail.com) |
 
-### Accessing OGC API Features Data, without writing one line of code
-
-Many data providers publish their data as OGC API Features, and hopefully many more will be added in the future. If you want to access these data sources, but you do not necessarily want to write code, this stream is for you. We will show you how you can use freely available tools, in order to get hold of this data. If you created a Features server in the previous stream, you could read your data from there; otherwise, will provide you with a link to an OGC API Features server. 
-
-Technologies: QGIS, GDAL.
-
-Requirements: Some familiarity with QGIS would be helpful, although not mandatory. You can download a version for your platform on [this](https://www.qgis.org/en/site/) link
-
-**Stream leader:** TBD
-
-**Proposed schedule:** TBD
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-
-
-
 ### Testing implementations of OGC API - Features for Compliance to the Standard
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
