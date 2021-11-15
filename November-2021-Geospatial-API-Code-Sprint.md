@@ -162,9 +162,9 @@ Requirements: Maven, Eclipse
 This tutorial will provide an in-depth dive into the core STAC data model, and explore how it is exposed via the STAC API, which is primarily
 based upon OGC API - Features.
 
-Technologies: TBD
+Technologies: STAC
 
-Requirements: TBD
+Requirements: none
 
 **Stream leader:** Chris Holmes, Rob Emanuele
 
