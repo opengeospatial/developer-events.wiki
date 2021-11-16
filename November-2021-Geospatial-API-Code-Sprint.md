@@ -145,7 +145,7 @@ Technologies: TEAM Engine
 
 Requirements: 
 
-* For Exercises 1 and 2, a Web Browser is required for Basic Compliance Testing
+* For Exercises 1 and 2 (Basic), a Web Browser is required
 * For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
 
 **Stream leader:** Gobe Hobona
