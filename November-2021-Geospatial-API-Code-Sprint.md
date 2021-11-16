@@ -141,9 +141,12 @@ Requirements: Basic familiarity with JavaScript and following tools:
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
-Technologies: TEAM Engine, Maven, Eclipse
+Technologies: TEAM Engine
 
-Requirements: Maven, Eclipse 
+Requirements: 
+
+* For Exercises 1 and 2, a Web Browser is required for Basic Compliance Testing
+* For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
 
 **Stream leader:** Gobe Hobona
 
