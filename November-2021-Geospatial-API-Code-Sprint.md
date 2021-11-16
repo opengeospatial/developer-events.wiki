@@ -49,6 +49,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 14:00 | FG JSON Lightning Talk | V:🏛 [#Breakout Room](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:30 - 17:30 | Wrap-up - Joana Simoes/ Peter Parslow| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
