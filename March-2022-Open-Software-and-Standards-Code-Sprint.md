@@ -43,7 +43,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:30 - 17:30 | Wrap-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 
-If you would like to add any items to the schedule, just edit the agenda above, and add another row on the relevant section. Example:
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
 | | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()
 
