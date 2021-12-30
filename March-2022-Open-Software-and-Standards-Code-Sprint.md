@@ -18,7 +18,7 @@ Discord app download: https://discord.com/download
 
 ## Schedule
 
-The code sprint will be held on EST (US Eastern) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=23&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
+The code sprint will be held on EST (US Eastern) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=23&month=2&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------
