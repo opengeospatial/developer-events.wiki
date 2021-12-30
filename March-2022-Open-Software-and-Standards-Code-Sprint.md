@@ -18,7 +18,7 @@ Discord app download: https://discord.com/download
 
 ## Schedule
 
-The code sprint will be held on EST (US Eastern) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=23&month=2&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.
+The code sprint will be held on EST (US Eastern) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=23&month=2&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------
@@ -42,6 +42,12 @@ Date |Time | Day/ Activity | Discord channel
 | | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:30 - 17:30 | Wrap-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+
+If you would like to add any items to the schedule, just edit the agenda above, and add another row on the relevant section. Example:
+
+| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()
+
+Feel free to use Jitsi (or aother platform) for the meetings, provided the link is stated in the agenda.
 
 ## Organizers:
 
