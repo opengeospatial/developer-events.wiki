@@ -47,7 +47,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 | | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()
 
-Feel free to use Jitsi (or aother platform) for the meetings, provided the link is stated in the agenda.
+Feel free to use [Jitsi](https://meet.jit.si/) (or another platform) for the meetings, provided the link is stated in the agenda.
 
 ## Organizers:
 
