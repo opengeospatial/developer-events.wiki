@@ -1,4 +1,4 @@
-# 14<sup>th</sup> Open Software and Standards Code Sprint
+# 14<sup>th</sup> Open Source Software and Open Standards Code Sprint
 
 <!-- [[/images/sprintlogos.png|width=600px|logos]] -->
 
