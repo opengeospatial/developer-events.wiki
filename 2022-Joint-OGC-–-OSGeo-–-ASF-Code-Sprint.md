@@ -23,7 +23,7 @@ The code sprint will be held on EST (US Eastern) timezone. You can check [here](
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------
 2022-02-23 || **Day #0 (pre-event): Welcome Webinar**
-| | 09:00 - 09:15 | Welcome Remarks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-03-01 || **Day #1: Kick-Off**
 | | 07:00 - 07:20 | Welcome Remarks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
