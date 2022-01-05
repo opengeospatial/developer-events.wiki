@@ -1,6 +1,6 @@
-# 14<sup>th</sup> Open Source Software and Open Standards Code Sprint
+# 15<sup>th</sup> Open Source Software and Open Standards Code Sprint
 
-<!-- [[/images/sprintlogos.png|width=600px|logos]] -->
+[[/images/ogc_osgeo_asf_logos.png|width=800px|logos]]
 
 ## Topics 
 
