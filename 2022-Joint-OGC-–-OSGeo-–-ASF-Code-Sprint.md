@@ -4,7 +4,7 @@
 
 ## Topics 
 
-This sprint will focus all [OGC API](https://ogcapi.ogc.org/)) standards and standard candidates. If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several OSGeo and ASF projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
