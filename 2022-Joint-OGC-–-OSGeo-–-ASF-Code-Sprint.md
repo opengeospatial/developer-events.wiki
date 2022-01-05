@@ -63,7 +63,7 @@ Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (O
 
 ## Sponsors
 
-We invite organizations to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](standards-team@ogc.org) and [OSGeo point of contact](tzotsos@osgeo.org). 
+We invite organizations to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org) and [OSGeo point of contact](mailto:tzotsos@osgeo.org). 
 
 <!--- 
 ## Participation
