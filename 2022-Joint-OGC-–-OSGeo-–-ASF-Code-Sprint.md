@@ -1,4 +1,4 @@
-# 15<sup>th</sup> Open Source Software and Open Standards Code Sprint
+# 2<sup>nd</sup> Open Source Software and Open Standards Code Sprint
 
 [[/images/ogc_osgeo_asf_logos.png|width=800px|logos]]
 
