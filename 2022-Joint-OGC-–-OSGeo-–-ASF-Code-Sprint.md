@@ -4,11 +4,11 @@
 
 ## Topics 
 
-This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several OSGeo and ASF projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several OSGeo and Apache projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
-The code sprint will take place from 1<sup>st</sup> to 3<sup>rd</sup> of March, 2022.
+The code sprint will take place from 8<sup>th</sup> to 10<sup>th</sup> of March, 2022.
 
 The meeting will be fully *virtual* and will take place in the **OGC discord server**.
 
@@ -24,17 +24,17 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-02-23 || **Day #0 (pre-event): Welcome Webinar**
 | | 09:00 - 10:00 | Webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-03-01 || **Day #1: Kick-Off**
+2022-03-08 || **Day #1: Kick-Off**
 | | 07:00 - 07:20 | Welcome Remarks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-03-02 || **Day #2**
+2022-03-09 || **Day #2**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-03-03 || **Day #3: Final Day**
+2022-03-10 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
