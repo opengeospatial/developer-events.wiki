@@ -1,8 +1,22 @@
 # 2<sup>nd</sup> Open Source Software and Open Standards Code Sprint
 
+## Hosted by:
+
 [[/images/ogc_osgeo_asf_logos.png|width=800px|logos]]
 
-## Topics 
+## Sponsored by:
+
+<table>
+<tr style="background-color:#FFFFFF">
+<td>
+<span style="color:black;font-weight:bold">Platinum-level Sponsor</span>
+
+[<img src="https://opengeospatial.github.io/developer-website/images/logo-os.png" width="200"/>](https://www.ordnancesurvey.co.uk/s)
+</td>
+</tr>
+</table>
+
+## Topics
 
 This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several OSGeo and Apache projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
@@ -20,7 +34,7 @@ Discord app download: https://discord.com/download
 
 The code sprint will be held on EST (US Eastern) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=23&month=2&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 
-Date |Time | Day/ Activity | Discord channel 
+Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-02-23 || **Day #0 (pre-event): Welcome Webinar**
 | | 09:00 - 10:00 | Webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -67,9 +81,9 @@ Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (O
 
 ## Call for Sponsors
 
-Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org) and [OSGeo point of contact](mailto:tzotsos@osgeo.org). 
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org) and [OSGeo point of contact](mailto:tzotsos@osgeo.org).
 
-<!--- 
+<!---
 ## Participation
 
 Use this [form]() to apply for funding support (conditions will apply).
@@ -85,7 +99,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 <!-- ### Share your Data with OGC API Features
 
-This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client. 
+This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client.
 
 [[/images/sawcer.jpeg|server screenshot]]
 
@@ -97,10 +111,9 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 **Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
-**Participants:** 
+**Participants:**
 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 | 2 | Antonio Cerciello | [✉️](mailto:antonio.cerciello@gmail.com) | -->
-
