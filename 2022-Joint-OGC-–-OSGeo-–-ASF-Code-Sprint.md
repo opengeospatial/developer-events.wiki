@@ -97,6 +97,23 @@ Use this [form]() to apply for funding support (conditions will apply).
 
 Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
+## Which OGC standards working groups are going to participate?
+
+* CRS SWG (GGXF)
+* GeoAPI SWG (GIGS - a collaboration with IOGP)
+* OGC API - Features
+* More to come!!
+
+## Which OSGeo projects are going to participate?
+
+* pygeoapi
+* More to come!!
+
+## Which Apache projects are going to participate?
+
+* Apache SIS
+* More to come!!
+
 ## Collaborate activities
 
 What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2022 joint code sprint?
