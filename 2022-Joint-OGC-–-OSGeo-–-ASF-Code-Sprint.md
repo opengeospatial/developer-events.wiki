@@ -118,6 +118,8 @@ Registration is free for everyone. You may register [here](). At the time of the
 ## Which OSGeo projects are going to participate?
 
 * pygeoapi
+* pycsw
+* other Geopython: OWSLib, pygeometa
 * More to be added!!
 
 ## Which Apache projects are going to participate?
@@ -141,7 +143,7 @@ This is a mentored walk through of the entire process of getting your server up 
 
 [[/images/sawcer.jpeg|server screenshot]]
 
-Technologies: Docker, MongoDB, Pygeoapi, cURL, Postman.
+Technologies: Docker, MongoDB, pygeoapi, cURL, Postman.
 
 Requirements: Basic knowledge about web APIs and Docker.
 
