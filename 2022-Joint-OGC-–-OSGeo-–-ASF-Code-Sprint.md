@@ -102,6 +102,17 @@ Registration is free for everyone. You may register [here](). At the time of the
 * CRS SWG (GGXF)
 * GeoAPI SWG (GIGS - a collaboration with IOGP)
 * OGC API - Features
+* OGC API - Environmental Data Retrieval
+* OGC API - Processes
+* OGC API - Common
+* OGC API - Coverages
+* OGC API - Maps
+* OGC API - Tiles
+* OGC API - Styles
+* OGC API - Records
+* OGC API - Routes
+* OGC API - Discrete Global Grid Systems
+* OGC API - Moving Features
 * More to come!!
 
 ## Which OSGeo projects are going to participate?
