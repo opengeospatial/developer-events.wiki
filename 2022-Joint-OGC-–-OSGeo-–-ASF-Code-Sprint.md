@@ -113,17 +113,17 @@ Registration is free for everyone. You may register [here](). At the time of the
 * OGC API - Routes
 * OGC API - Discrete Global Grid Systems
 * OGC API - Moving Features
-* More to come!!
+* More to be added!!
 
 ## Which OSGeo projects are going to participate?
 
 * pygeoapi
-* More to come!!
+* More to be added!!
 
 ## Which Apache projects are going to participate?
 
 * Apache SIS
-* More to come!!
+* More to be added!!
 
 ## Collaborate activities
 
