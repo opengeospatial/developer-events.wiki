@@ -150,7 +150,7 @@ Requirements:
 
 **Stream leader:** Leader
 
-**Proposed schedule:** 16<sup>th</sup> of November, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 9<sup>th</sup> of March, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 **Participants:** 
 
