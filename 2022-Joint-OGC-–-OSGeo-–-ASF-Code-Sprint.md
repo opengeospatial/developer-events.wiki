@@ -137,23 +137,25 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
-<!-- ### Share your Data with OGC API Features
+### Sample Tutorial
 
-This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client.
+A description goes here.
 
-[[/images/sawcer.jpeg|server screenshot]]
+Technologies: Ruby, Node.js
 
-Technologies: Docker, MongoDB, pygeoapi, cURL, Postman.
+Requirements: 
 
-Requirements: Basic knowledge about web APIs and Docker.
+* For Exercises 1 and 2 (Basic), a Web Browser is required
+* For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
 
-**Stream leader:** Joana Simoes
+**Stream leader:** Leader
 
-**Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 16<sup>th</sup> of November, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
-**Participants:**
+**Participants:** 
 
-| # | Name | Email |
+| # | Name | Contact |
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
-| 2 | Antonio Cerciello | [✉️](mailto:antonio.cerciello@gmail.com) | -->
+
+
