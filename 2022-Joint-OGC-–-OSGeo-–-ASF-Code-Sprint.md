@@ -18,7 +18,7 @@
 
 ## Topics
 
-This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several OSGeo and Apache projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and Apache projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
