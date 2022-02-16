@@ -158,4 +158,4 @@ Requirements:
 | - | --- | --- |
 | 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
 
-
+In addition to the stream of tutorials, we will also offer some mentored projects. Please follow this link to learn more about them.
