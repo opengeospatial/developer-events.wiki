@@ -141,7 +141,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ### How-to access OGC API Features without writing one line of code
 
-This tutorial will cover how-to access data published with the [OGC API Features](https://ogcapi.ogc.org/dev/features) standard, using the[QGIS](https://www.qgis.org/en/site/) desktop application. At the end of the tutorial, you should be able to add your own OGC API Features endpoints to create maps and export data.To follow the tutorial you only need a recent version of QGIS (no plugins needed). 
+This tutorial will cover how-to access data published with the [OGC API Features](https://ogcapi.ogc.org/dev/features) standard, using the [QGIS](https://www.qgis.org/en/site/) desktop application. At the end of the tutorial, you should be able to add your own OGC API Features endpoints to create maps and export data.To follow the tutorial you only need a recent version of QGIS (no plugins needed). 
 
 [[/images/qgis_oaf.png|qgis screenshot]]
  
