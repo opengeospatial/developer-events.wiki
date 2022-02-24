@@ -139,25 +139,18 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
-### Sample Tutorial
+### How-to access OGC API Features without writing one line of code
 
-A description goes here.
+This tutorial will cover how-to access data published with the [OGC API Features](https://ogcapi.ogc.org/dev/features) standard, using the[QGIS](https://www.qgis.org/en/site/) desktop application. At the end of the tutorial, you should be able to add your own OGC API Features endpoints to create maps and export data.To follow the tutorial you only need a recent version of QGIS (no plugins needed). 
 
-Technologies: Ruby, Node.js
+[[/images/sawcer.jpeg|server screenshot]]
+ 
+Technologies: QGIS.
 
-Requirements: 
+Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is recommended. No prior knowledge of OGC APIs is required. 
 
-* For Exercises 1 and 2 (Basic), a Web Browser is required
-* For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
+**Stream leader:** Joana Simoes
 
-**Stream leader:** Leader
-
-**Proposed schedule:** 9<sup>th</sup> of March, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
-
-**Participants:** 
-
-| # | Name | Contact |
-| - | --- | --- |
-| 1 | Joana Simoes | [✉️](mailto:jsimoes@ogc.org) |
+**Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 In addition to the stream of tutorials, we will also offer some mentored projects. Please follow [this](https://github.com/opengeospatial/developer-events/wiki/2022-JOINT-OGC-OSGEO-ASF-CODE-SPRINT:---Mentored-Projects) link to learn more about them.
