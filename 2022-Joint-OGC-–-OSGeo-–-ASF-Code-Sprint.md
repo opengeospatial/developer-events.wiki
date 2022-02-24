@@ -151,6 +151,6 @@ Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 15<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 In addition to the stream of tutorials, we will also offer some mentored projects. Please follow [this](https://github.com/opengeospatial/developer-events/wiki/2022-JOINT-OGC-OSGEO-ASF-CODE-SPRINT:---Mentored-Projects) link to learn more about them.
