@@ -122,6 +122,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * pygeoapi
 * pycsw
 * other Geopython: OWSLib, pygeometa
+* QGIS (MetaSearch component)
 * More to be added!!
 
 ## Which Apache projects are going to participate?
