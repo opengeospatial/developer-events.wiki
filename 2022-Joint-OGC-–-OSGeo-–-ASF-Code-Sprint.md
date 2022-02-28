@@ -154,4 +154,20 @@ Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is
 
 **Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
+### How-to access OGC API - Records from QGIS
+
+This tutorial will cover how to discover data which is catalogued with the OGC API - Records standard, using the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest version of QGIS (no plugins needed).
+
+![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+
+Technologies: QGIS, pygeoapi, pycsw, pygeometa
+
+Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
+
+Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
+
+Proposed schedule: TBD
+
+## Mentored projects
+
 In addition to the stream of tutorials, we will also offer some mentored projects. Please follow [this](https://github.com/opengeospatial/developer-events/wiki/2022-JOINT-OGC-OSGEO-ASF-CODE-SPRINT:---Mentored-Projects) link to learn more about them.
