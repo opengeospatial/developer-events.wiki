@@ -164,8 +164,8 @@ Technologies: TEAM Engine
 
 Requirements: 
 
-* For Exercises 1 and 2 (Basic), a Web Browser is required
-* For Exercise 3 (Intermediate), [docker](https://www.docker.com) is required
+* For [Exercises 1 and 2](https://github.com/opengeospatial/developer-events/blob/master/2022/Joint-OGC-OSGeo-ASF-Code-Sprint%202022/Presentations/ComplianceTestingTutorial/README.md) (Basic), a Web Browser is required
+* For [Exercise 3](https://github.com/opengeospatial/developer-events/blob/master/2022/Joint-OGC-OSGeo-ASF-Code-Sprint%202022/Presentations/ComplianceTestingTutorial/Further.md) (Intermediate), [docker](https://www.docker.com) is required
 * For Exercise 4 (Advanced), the following are required Java 8 or newer, Maven, IntelliJ IDE or Eclipse IDE
 
 **Stream leader:** Gobe Hobona
