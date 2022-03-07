@@ -153,7 +153,7 @@ Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is re
 
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
-**Proposed schedule:** [8<sup>th</sup> of March, 13:30 - 14:10](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [8<sup>th</sup> of March, 13:30 - 14:10 EST (New York Time)](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 
 ### Testing implementations of OGC API - Features for Compliance to the Standard
@@ -170,7 +170,7 @@ Requirements:
 
 **Stream leader:** Gobe Hobona
 
-**Proposed schedule:** 9<sup>th</sup> of March, 06:00 - 06:30 EST (New York time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 9<sup>th</sup> of March, 06:00 - 06:30 EST (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 
 ### How-to access OGC API Features without writing one line of code
@@ -185,7 +185,7 @@ Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 EST (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 
 ## Mentored projects
