@@ -140,19 +140,6 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
-### How-to access OGC API Features without writing one line of code
-
-This tutorial will cover how-to access data published with the [OGC API Features](https://ogcapi.ogc.org/dev/features) standard, using the [QGIS](https://www.qgis.org/en/site/) desktop application. At the end of the tutorial, you should be able to add your own OGC API Features endpoints to create maps and export data. To follow the tutorial you only need a recent version of QGIS (no plugins needed). 
-
-[[/images/qgis_oaf.png|qgis screenshot]]
- 
-Technologies: QGIS.
-
-Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is recommended. No prior knowledge of OGC APIs is required. 
-
-**Stream leader:** Joana Simoes
-
-**Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 ### How-to access OGC API - Records from QGIS
 
@@ -167,6 +154,39 @@ Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is re
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 **Proposed schedule:** [8<sup>th</sup> of March, 13:30 - 14:10](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+
+### Testing implementations of OGC API - Features for Compliance to the Standard
+
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+
+Technologies: TEAM Engine
+
+Requirements: 
+
+* For Exercises 1 and 2 (Basic), a Web Browser is required
+* For Exercise 3 (Intermediate), [docker](https://www.docker.com) is required
+* For Exercise 4 (Advanced), the following are required Java 8 or newer, Maven, IntelliJ IDE or Eclipse IDE
+
+**Stream leader:** Gobe Hobona
+
+**Proposed schedule:** 9<sup>th</sup> of March, 06:00 - 06:30 EST (New York time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+
+### How-to access OGC API Features without writing one line of code
+
+This tutorial will cover how-to access data published with the [OGC API Features](https://ogcapi.ogc.org/dev/features) standard, using the [QGIS](https://www.qgis.org/en/site/) desktop application. At the end of the tutorial, you should be able to add your own OGC API Features endpoints to create maps and export data. To follow the tutorial you only need a recent version of QGIS (no plugins needed). 
+
+[[/images/qgis_oaf.png|qgis screenshot]]
+ 
+Technologies: QGIS.
+
+Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is recommended. No prior knowledge of OGC APIs is required. 
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
 
 ## Mentored projects
 
