@@ -102,8 +102,8 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Which OGC standards working groups are going to participate?
 
-* CRS SWG (GGXF)
-* GeoAPI SWG (GIGS - a collaboration with IOGP)
+* CRS SWG (GGXF), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
+* GeoAPI SWG (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
 * OGC API - Features, breakout room https://meet.jit.si/OGC-API-Features
 * OGC API - Environmental Data Retrieval, breakout room https://meet.jit.si/OGC-API-EDR
 * OGC API - Processes, breakout room https://meet.jit.si/OGC-API-Processes
