@@ -104,18 +104,18 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * CRS SWG (GGXF)
 * GeoAPI SWG (GIGS - a collaboration with IOGP)
-* OGC API - Features
-* OGC API - Environmental Data Retrieval
-* OGC API - Processes
-* OGC API - Common
-* OGC API - Coverages
-* OGC API - Maps
-* OGC API - Tiles
-* OGC API - Styles
-* OGC API - Records
-* OGC API - Routes
-* OGC API - Discrete Global Grid Systems
-* OGC API - Moving Features
+* OGC API - Features, breakout room https://meet.jit.si/OGC-API-Features
+* OGC API - Environmental Data Retrieval, breakout room https://meet.jit.si/OGC-API-EDR
+* OGC API - Processes, breakout room https://meet.jit.si/OGC-API-Processes
+* OGC API - Common, breakout room https://meet.jit.si/OGC-API-Common
+* OGC API - Coverages, breakout room https://meet.jit.si/OGC-API-Coverages
+* OGC API - Maps, breakout room https://meet.jit.si/OGC-API-Tiles (shared)
+* OGC API - Tiles, breakout room https://meet.jit.si/OGC-API-Tiles (shared)
+* OGC API - Styles, breakout room https://meet.jit.si/OGC-API-Styles
+* OGC API - Records, breakout room https://meet.jit.si/OGC-API-Records
+* OGC API - Routes, breakout room https://meet.jit.si/OGC-API-Routes
+* OGC API - Discrete Global Grid Systems, breakout room https://meet.jit.si/OGC-API-DGGS
+* OGC API - Moving Features, breakout room https://meet.jit.si/OGC-API-MovingFeatures
 * More to be added!!
 
 ## Which OSGeo projects are going to participate?
