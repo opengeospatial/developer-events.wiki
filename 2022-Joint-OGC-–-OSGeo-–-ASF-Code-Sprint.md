@@ -50,6 +50,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:45 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 09:00 | 5-minute introduction per project or working group | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:00 - 16:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 16:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-03-09 || **Day #2**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
