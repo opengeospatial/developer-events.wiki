@@ -56,6 +56,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 16:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -63,6 +64,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 16:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:30 - 16:30 | Demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -159,9 +161,9 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 **Proposed schedule:** [8<sup>th</sup> of March, 13:30 - 14:10 EST (New York Time)](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 
-### Testing implementations of OGC API Standards for Compliance to the Standards
+### Testing implementations of OGC API - Features for Compliance to the Standard
 
-This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements an OGC API Standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
 Technologies: TEAM Engine
 
