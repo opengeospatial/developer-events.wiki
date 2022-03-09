@@ -45,7 +45,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:30 - 09:40 | Overview of participating Apache projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:40 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-03-08 || **Day #1: Kick-Off**
-| | 07:00 - 07:20 | Welcome Remarks from the Initiative Manager and Event Sponsors| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:00 - 07:20 | Welcome Remarks from the Initiative Manager and Event Sponsors [audio - includes sprint goals and pitches](https://portal.ogc.org/files/?artifact_id=100609)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:45 | Sprint Goals by OGC, OSGeo and ASF reps| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:45 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 09:00 | 5-minute introduction per project or working group | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
