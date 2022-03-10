@@ -127,7 +127,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * pycsw
 * other Geopython: OWSLib, pygeometa
 * QGIS (MetaSearch component)
-* OSGeoLive
+* ZOO-Project
 * pgRouting
 * GeoTools
 * More to be added!!
