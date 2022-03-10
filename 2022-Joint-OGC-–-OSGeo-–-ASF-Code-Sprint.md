@@ -129,6 +129,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * QGIS (MetaSearch component)
 * OSGeoLive
 * pgRouting
+* GeoTools
 * More to be added!!
 
 ## Which Apache projects are going to participate?
