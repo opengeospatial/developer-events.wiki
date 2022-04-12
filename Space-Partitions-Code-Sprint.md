@@ -1,12 +1,45 @@
 # 16<sup>th</sup> OGC API Code Sprint
 
+## Hosted by:
 
-## The 2022 Space Partitions Code Sprint
+[[/images/Blue_Horizontal_Lockup.png.png|width=600px|logos]]
 
-The Open Geospatial Consortium (OGC) invites software developers to the May 2022 Space Partitions Code Sprint, to be held from May 10-12, 2022, with a pre-event webinar on May 4. 
+## Topics 
 
-A one-hour pre-event webinar will take place on May 4 at 9:00am EDT, which will outline the scope of work for the code sprint and provide an overview of the candidate and approved standards that will be its focus.
+This Sprint will focus on all parts of [OGC API - Discrete Global Systems (DGGS)](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages), and [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval). Each of these candidate and approved Standards provide a web interface to access some kind of partitioning of space. For OGC API - DGGS it’s a hierarchical tessellation of cells; for OGC API - Tiles it’s a pyramid of tiles; for OGC API - Coverages it’s an homogeneous space/time collection; and for OGC API - EDR it’s a sample-able collection of environmental resources. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
-The event begins at 7:00am EDT / 11:00am UTC on May 10, and ends at 5:30pm EDT/ 9:30pm UTC on May 12. To learn more about future and previous OGC code sprints, visit the OGC Code Sprints webpage.
+## Period and location
 
-More information about the May 2022 OGC Space Partitions Code Sprint will be published on this wiki page soon! 
+The code sprint will take place from 10<sup>th</sup> to 12<sup>th</sup> of May, 2022.
+
+The meeting will be fully *virtual* and will take place in the **OGC discord server**.
+
+Join from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Some text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+## Schedule
+
+The code sprint will be held on EDT (Eastern Daylight Time) timezone. More information will be available soon.
+
+## Organizers:
+
+This code sprint is organised and run by the [Open Geospatial Consortium](https://www.ogc.org/) (OGC).
+
+### Initiative Manager:
+
+Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
+
+### Organising Committee:
+
+More information about the organising comittee will be published here soon.
+
+## Call for Sponsors
+
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org).
+
+## Register
+
+Registration is free for everyone. The registration link will be available here soon. At the time of the event, only registered participants will have access to the relevant Discord channels.
