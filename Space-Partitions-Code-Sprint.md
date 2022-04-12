@@ -42,7 +42,7 @@ Organizations are invited to sponsor the Code Sprint. A range of packages are av
 
 ## Register
 
-Registration is free for everyone. The registration link will be available here soon. At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/220510sp_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Mentor streams
 
