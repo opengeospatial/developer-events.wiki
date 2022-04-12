@@ -2,7 +2,7 @@
 
 ## Hosted by:
 
-[[/images/Blue_Horizontal_Lockup.png.png|width=600px|logos]]
+[[/images/Blue_Horizontal_Lockup.png.png|width=600px|logo]]
 
 ## Topics 
 
@@ -43,3 +43,7 @@ Organizations are invited to sponsor the Code Sprint. A range of packages are av
 ## Register
 
 Registration is free for everyone. The registration link will be available here soon. At the time of the event, only registered participants will have access to the relevant Discord channels.
+
+## Mentor streams
+
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
