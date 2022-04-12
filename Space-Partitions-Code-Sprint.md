@@ -2,7 +2,7 @@
 
 ## Hosted by:
 
-[[/images/Blue_Horizontal_Lockup.png|width=600px|logo]]
+[[/images/Blue_Horizontal_Lockup.png|width=300px|logo]]
 
 ## Topics 
 
