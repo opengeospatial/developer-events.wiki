@@ -55,7 +55,7 @@ Date |Time | Day/ Activity | Discord channel
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
-`| | 11:00 - 12:00 | coverage buidling blocks - lightning talk | V:👥 [#Breakout Room]`
+`| | 11:00 - 12:00 | coverage buidling blocks - lightning talk | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)`
 
 ## Organizers:
 
