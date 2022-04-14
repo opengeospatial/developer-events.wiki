@@ -95,4 +95,4 @@ Requirements:
 
 **Stream leader:** Gobe Hobona
 
-**Proposed schedule:** 11<sup>th</sup> of May, 06:00 - 06:30 EST (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=11&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 11<sup>th</sup> of May, 06:00 - 06:30 EDT (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=11&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
