@@ -22,7 +22,40 @@ Some text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule
 
-The code sprint will be held on EDT (Eastern Daylight Time) timezone. More information will be available soon.
+The code sprint will be held on EDT (Eastern Daylight Time) timezone. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2022-05-04 || **Day #0 (pre-event): Welcome Webinar**
+| | 09:00 - 09:10 | Welcome remarks from the Initiative Manager | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:10 - 09:20 | Overview of OGC API DGGS | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:20 - 09:30 | Overview of OGC API Tiles | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:40 | Overview of OGC API Coverages | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:40 - 09:50 | Overview of OGC API EDR | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:50 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-10 || **Day #1: Kick-Off**
+| | 07:00 - 07:25 | Welcome Remarks from the Initiative Manager| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:25 - 07:45 | Sprint Goals for OGC API - DGGS, Tiles, Coverages and EDR| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:45 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-11 || **Day #2**
+| | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-12 || **Day #3: Final Day**
+| | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:30 - 16:30 | Demos | V::📣 [GotoMeet](https://meet.goto.com/878813933)
+| | 16:30 - 17:30 | Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/878813933)
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 11:00 - 12:00 | coverage buidling blocks - lightning talk | V:👥 [#Breakout Room]`
 
 ## Organizers:
 
