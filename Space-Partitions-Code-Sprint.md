@@ -29,8 +29,8 @@ Date |Time | Day/ Activity | Discord channel
 2022-05-04 || **Day #0 (pre-event): Welcome Webinar**
 | | 09:00 - 09:10 | Welcome remarks - Joana Simoes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:10 - 09:20 | Overview of OGC API DGGS - Matthew Purss and Robert Gibb| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:20 - 09:30 | Overview of OGC API Tiles | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:30 - 09:40 | Overview of OGC API Coverages | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:20 - 09:30 | Overview of OGC API Tiles - Jerome St-Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:40 | Overview of OGC API Coverages - Jerome St-Louis| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:40 - 09:50 | Overview of OGC API EDR - Chris Little| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:50 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-05-10 || **Day #1: Kick-Off**
