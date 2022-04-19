@@ -27,8 +27,8 @@ The code sprint will be held on EDT (Eastern Daylight Time) timezone. You can ch
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-05-04 || **Day #0 (pre-event): Welcome Webinar**
-| | 09:00 - 09:10 | Welcome remarks from the Initiative Manager | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:10 - 09:20 | Overview of OGC API DGGS | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:10 | Welcome remarks - Joana Simoes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:10 - 09:20 | Overview of OGC API DGGS - Matthew Purss and Robert Gibb| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:20 - 09:30 | Overview of OGC API Tiles | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:40 | Overview of OGC API Coverages | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:40 - 09:50 | Overview of OGC API EDR | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
