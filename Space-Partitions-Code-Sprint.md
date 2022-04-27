@@ -95,7 +95,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 10<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 10<sup>th</sup> of May, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 ### Testing implementations of OGC API - Features for Compliance to the Standard
 
