@@ -83,7 +83,22 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
-### Testing implementations of OGC API - Features for Compliance to the Standard
+### Serve Vector Tiles with OGC API Tiles
+
+This is a mentored walk through of the entire process of getting your server up & running, generating a vector tileset and publishing the tiles. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to access the tiles using a web browser, curl, postman or any other http client. 
+
+[[/images/sawcer-mvt.png|server screenshot]]
+
+Technologies: Docker, tippecanoe, GDAL, Pygeoapi, cURL, Postman.
+
+Requirements: Basic knowledge about web APIs and Docker.
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** 10<sup>th</sup> of November, 10:00 - 10:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+
+<!-- ### Testing implementations of OGC API - Features for Compliance to the Standard
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
@@ -97,4 +112,4 @@ Requirements:
 
 **Stream leader:** Gobe Hobona
 
-**Proposed schedule:** 11<sup>th</sup> of May, 06:00 - 06:30 EDT (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=11&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 11<sup>th</sup> of May, 06:00 - 06:30 EDT (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=11&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0 -->
