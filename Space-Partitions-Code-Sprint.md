@@ -99,7 +99,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 ### Testing implementations of OGC API - EDR for Compliance to the Standard
 
-This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the [OGC API - Environmental Data Retrieval](https://ogcapi.ogc.org/edr/) standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the [OGC API - Environmental Data Retrieval](https://ogcapi.ogc.org/edr/) standard. Three approaches will be demonstrated: through the hosted TEAM Engine web application, through an on-premise docker instance, and through an IDE (using Maven).
 
 Technologies: TEAM Engine
 
