@@ -101,6 +101,8 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
+[[/images/compliance.jpeg|compliance logo]]
+
 Technologies: TEAM Engine
 
 Requirements: 
