@@ -52,6 +52,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:00 - 15:00 | Working group meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:30 - 16:30 | Demos | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 | | 16:30 - 17:30 | Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 
