@@ -101,7 +101,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the [OGC API - Environmental Data Retrieval](https://ogcapi.ogc.org/edr/) standard. Three approaches will be demonstrated: through the hosted TEAM Engine web application, through an on-premise docker instance, and through an IDE (using Maven).
 
-[[/images/compliance.jpeg|width=150px|compliance logo]]
+[[/images/compliance.jpeg|width=300px|compliance logo]]
 
 Technologies: TEAM Engine
 
