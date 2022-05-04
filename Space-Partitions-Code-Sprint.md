@@ -4,7 +4,7 @@
 
 [[/images/Blue_Horizontal_Lockup.png|width=300px|logo]]
 
-## Topics 
+## Topics
 
 This Sprint will focus on all parts of [OGC API - Discrete Global Systems (DGGS)](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages), and [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval). Each of these candidate and approved Standards provide a web interface to access some kind of partitioning of space. For OGC API - DGGS it’s a hierarchical tessellation of cells; for OGC API - Tiles it’s a pyramid of tiles; for OGC API - Coverages it’s an homogeneous space/time collection; and for OGC API - EDR it’s a sample-able collection of environmental resources. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
@@ -85,7 +85,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ### Serve Vector Tiles with OGC API Tiles
 
-This is a mentored walk through of the entire process of getting your server up & running, generating a vector tileset and publishing the tiles. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to access the tiles using a web browser, curl, postman or any other http client. 
+This is a mentored walk through of the entire process of getting your server up & running, generating a vector tileset and publishing the tiles. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to access the tiles using a web browser, curl, postman or any other http client.
 
 [[/images/sawcer-mvt.png|server screenshot]]
 
@@ -101,11 +101,11 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the [OGC API - Environmental Data Retrieval](https://ogcapi.ogc.org/edr/) standard. Three approaches will be demonstrated: through the hosted TEAM Engine web application, through an on-premise docker instance, and through an IDE (using Maven).
 
-[[/images/compliance.jpeg|compliance logo]]
+[[/images/compliance.jpeg|width=150px|compliance logo]]
 
 Technologies: TEAM Engine
 
-Requirements: 
+Requirements:
 
 * For [Exercises 1 and 2](https://github.com/opengeospatial/developer-events/blob/master/2022/Joint-OGC-OSGeo-ASF-Code-Sprint%202022/Presentations/ComplianceTestingTutorial/README.md) (Basic), a Web Browser is required
 * For [Exercise 3](https://github.com/opengeospatial/developer-events/blob/master/2022/Joint-OGC-OSGeo-ASF-Code-Sprint%202022/Presentations/ComplianceTestingTutorial/Further.md) (Intermediate), [docker](https://www.docker.com) is required
