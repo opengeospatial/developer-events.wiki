@@ -79,6 +79,15 @@ Organizations are invited to sponsor the Code Sprint. A range of packages are av
 
 Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/220510sp_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
+## Specifications
+
+Name # | Latest draft spec | Latest draft OpenAPI definition 
+---------- | ----- | ---- 
+OGC API - Tiles | [v1.0.0 draft specification](http://docs.ogc.org/DRAFTS/20-057.html) | [yaml](https://github.com/opengeospatial/ogcapi-tiles/blob/master/openapi/ogcapi-tiles-1.yaml)
+OGC API - DGGS | [Testbed-16 engineering report](https://docs.ogc.org/per/20-039r2.html)  | [yaml](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems/blob/master/openapi/ogcapi-dggs-1.yaml)
+OGC API - EDR | [html](http://docs.ogc.org/DRAFTS)  | [yaml](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/standard/openapi/EDR_OpenAPI.yaml)
+OGC API - Coverages | [html](http://docs.ogc.org/DRAFTS/19-087.html)  | [yaml](https://github.com/opengeospatial/ogcapi-coverages/blob/master/standard/openapi/ogcapi-coverages-1.yaml)
+
 ## Mentor streams
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
