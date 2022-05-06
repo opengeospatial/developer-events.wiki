@@ -81,7 +81,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Specifications
 
-Title  | Latest draft spec | Latest draft OpenAPI | Implementations
+Title  | Specification | OpenAPI definition | Implementations
 ---------- | ----- | ---- | ----
 OGC API - Tiles - Part 1: Core | [v1.0.0 draft specification](http://docs.ogc.org/DRAFTS/20-057.html) | [yaml](https://github.com/opengeospatial/ogcapi-tiles/blob/master/openapi/ogcapi-tiles-1.yaml)| [Implementations](https://github.com/opengeospatial/ogcapi-tiles/blob/master/implementations.adoc)
 OGC API - DGGS - Part 1: Core | [Testbed-16 engineering report](https://docs.ogc.org/per/20-039r2.html)  | [yaml](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems/blob/master/openapi/ogcapi-dggs-1.yaml) | [Implementations](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems/tree/master/implementations)
