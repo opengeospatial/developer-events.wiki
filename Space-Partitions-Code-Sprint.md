@@ -81,12 +81,12 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Specifications
 
-Name # | Latest draft spec | Latest draft OpenAPI definition 
+Title  | Latest draft spec | Latest draft OpenAPI definition 
 ---------- | ----- | ---- 
-OGC API - Tiles | [v1.0.0 draft specification](http://docs.ogc.org/DRAFTS/20-057.html) | [yaml](https://github.com/opengeospatial/ogcapi-tiles/blob/master/openapi/ogcapi-tiles-1.yaml)
-OGC API - DGGS | [Testbed-16 engineering report](https://docs.ogc.org/per/20-039r2.html)  | [yaml](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems/blob/master/openapi/ogcapi-dggs-1.yaml)
-OGC API - EDR | [html](http://docs.ogc.org/DRAFTS)  | [yaml](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/standard/openapi/EDR_OpenAPI.yaml)
-OGC API - Coverages | [html](http://docs.ogc.org/DRAFTS/19-087.html)  | [yaml](https://github.com/opengeospatial/ogcapi-coverages/blob/master/standard/openapi/ogcapi-coverages-1.yaml)
+OGC API - Tiles - Part 1: Core | [v1.0.0 draft specification](http://docs.ogc.org/DRAFTS/20-057.html) | [yaml](https://github.com/opengeospatial/ogcapi-tiles/blob/master/openapi/ogcapi-tiles-1.yaml)
+OGC API - DGGS - Part 1: Core | [Testbed-16 engineering report](https://docs.ogc.org/per/20-039r2.html)  | [yaml](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems/blob/master/openapi/ogcapi-dggs-1.yaml)
+OGC API - EDR | [v1.0.1 draft specification](https://opengeospatial.github.io/ogcapi-environmental-data-retrieval/19-086.html)  | [yaml](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/standard/openapi/EDR_OpenAPI.yaml)
+OGC API - Coverages - Part 1: Core | [v1.0.0 draft specification](http://docs.ogc.org/DRAFTS/19-087.html)  | [yaml](https://github.com/opengeospatial/ogcapi-coverages/blob/master/standard/openapi/ogcapi-coverages-1.yaml)
 
 ## Mentor streams
 
