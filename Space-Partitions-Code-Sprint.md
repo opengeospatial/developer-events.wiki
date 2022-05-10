@@ -34,7 +34,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:40 - 09:50 | Overview of OGC API EDR - Chris Little| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:50 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-05-10 || **Day #1: Kick-Off**
-| | 07:00 - 07:25 | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:00 - 07:25 | Welcome Remarks - Joana Simoes [audio1](https://portal.ogc.org/files/?artifact_id=100917)[audio2](https://portal.ogc.org/files/?artifact_id=100918)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:25 - 07:45 | Sprint Goals for OGC API - DGGS, Tiles, Coverages and EDR| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:45 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
