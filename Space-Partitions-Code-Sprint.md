@@ -44,6 +44,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:00 - 14:00 | OGC API Coverages Discussion: hierarchical collections | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:00 - 16:00 | OGC API Coverages Discussion: building blocks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-05-12 || **Day #3: Final Day**
