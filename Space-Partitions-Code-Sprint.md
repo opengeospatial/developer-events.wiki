@@ -47,7 +47,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 13:00 - 14:00 | OGC API - Coverages meeting: hierarchical collections [audio](https://portal.ogc.org/files/?artifact_id=100930)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:00 - 16:00 | OGC API - Coverages meeting: building blocks [audio](https://portal.ogc.org/files/?artifact_id=100931)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:30 - 17:30 | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=100933)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-05-12 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
