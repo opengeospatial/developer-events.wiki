@@ -51,7 +51,7 @@ Date |Time | Day/ Activity | Discord channel
 2022-05-12 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 10:30 | Webinar: API Governance with SwaggerHub | [Pre-register](https://smartbear.zoom.us/webinar/register/7216510805532/WN_QNdBOfgfSYeJU87goDJXEg)
+| | 10:00 - 10:30 | External Webinar: API Governance with SwaggerHub | [Pre-register](https://smartbear.zoom.us/webinar/register/7216510805532/WN_QNdBOfgfSYeJU87goDJXEg)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
