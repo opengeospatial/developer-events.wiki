@@ -6,10 +6,10 @@ _What would the geospatial world look like if we built everything from the groun
 **When: Friday 17<sup>th</sup> June 2022 from 09:30 CET to 12:30 CET**
 
 **Where:** 
-`CARTO`
-`Gran vía 46, planta 2`
-`28013 Madrid`
-`(Dentro del Palacio de la Prensa)`
+> CARTO
+Gran vía 46, planta 2
+28013 Madrid
+(Dentro del Palacio de la Prensa)
 
 Register at https://ogcmeet.org
 
