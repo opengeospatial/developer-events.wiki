@@ -7,11 +7,13 @@ _What would the geospatial world look like if we built everything from the groun
 
 **Where:** 
 
-> CARTO
+> CARTO 
+***
 
-> Gran vía 46, planta 2
 
-> 28013 Madrid
+>      Gran vía 46, planta 2
+
+>      28013 Madrid
 
 > (Dentro del Palacio de la Prensa)
 
