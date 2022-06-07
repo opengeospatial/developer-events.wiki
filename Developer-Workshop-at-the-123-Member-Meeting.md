@@ -22,8 +22,15 @@ The workshop will provide presentations and practical work (e.g. tutorials) on t
 Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madrid)
 
 * **09:30 - 09:40** Welcome Remarks (OGC)
+
 * **09:40 - 10:25** Getting started with GeoParquet - Alberto Asuero (Carto)
+
+* **10:25 - 10:55** Coffee Break (Sponsored by Carto)
+
+* **10:55 - 11:40** TBA
+
+* **11:40 - 12:25** TBA
   
-* **12:15 - 12:45** Wrap up and Close (OGC)
+* **12:25 - 12:45** Wrap up and Close (OGC)
 
 TBD: more items to be added soon!
