@@ -29,7 +29,7 @@ Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madri
 
 * **10:55 - 11:40** TBA
 
-* **11:40 - 12:25** TBA
+* **11:40 - 12:25** Needs and challenges of developers working with could native geospatial technologies - open discussion moderated by Ingo Simonis (OGC)
   
 * **12:25 - 12:30** Wrap up and Close (OGC)
 
