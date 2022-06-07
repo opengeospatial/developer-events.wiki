@@ -31,6 +31,6 @@ Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madri
 
 * **11:40 - 12:25** TBA
   
-* **12:25 - 12:45** Wrap up and Close (OGC)
+* **12:25 - 12:30** Wrap up and Close (OGC)
 
-TBD: more items to be added soon!
+TBA: more items to be added soon!
