@@ -23,14 +23,15 @@ Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madri
 
 * **09:30 - 09:40** Welcome Remarks (OGC)
 
-* **09:40 - 10:25** Getting started with GeoParquet - Alberto Asuero (Carto)
+* **09:40 - 10:20** Getting started with GeoParquet - Alberto Asuero (Carto)
 
-* **10:25 - 10:55** Coffee Break (Sponsored by Carto)
+* **10:20 - 11:00** EO Application Packages - hands-on - Fabrice Brito (Terradue)
 
-* **10:55 - 11:40** TBA
+* **11:00 - 11:20** Coffee Break (Sponsored by Carto)
 
-* **11:40 - 12:25** Needs and challenges of developers working with could native geospatial technologies - open discussion moderated by Ingo Simonis (OGC)
+* **11:20 - 12:00** Canadian Federal Geospatial Data - OGC, STAC, COG.... oh my. - James Banting (Sparkgeo)
+
+* **12:00 - 12:25** Needs and challenges of developers working with could native geospatial technologies - open discussion moderated by Ingo Simonis (OGC)
   
 * **12:25 - 12:30** Wrap up and Close (OGC)
 
-TBA: more items to be added soon!
