@@ -17,7 +17,7 @@ _What would the geospatial world look like if we built everything from the groun
 
 Register at https://ogcmeet.org
 
-The workshop will provide presentations and practical work (e.g. tutorials) on topics related to [cloud native geospatial](https://www.ogc.org/blog/4609). Each practical work block will include training, followed by prototype development.
+The workshop will provide presentations and practical work (e.g. tutorials) on topics related to [cloud native geospatial](https://www.ogc.org/blog/4712). Each practical work block will include training, followed by prototype development.
 
 Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madrid)
 
