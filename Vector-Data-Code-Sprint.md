@@ -22,7 +22,7 @@ Some text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule
 
-The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European Summer Time) timezones. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅(https://calendar.google.com/event?action=TEMPLATE&tmeid=MGtjbHRoMXE5bWdqMWk2OGw4NjduaWUxNjVfMjAyMjA3MTJUMDkwMDAwWiBqc2ltb2VzQG9nYy5vcmc&tmsrc=jsimoes%40ogc.org&scp=ALL).  
+The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European Summer Time) timezones. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGtjbHRoMXE5bWdqMWk2OGw4NjduaWUxNjVfMjAyMjA3MTJUMDkwMDAwWiBqc2ltb2VzQG9nYy5vcmc&tmsrc=jsimoes%40ogc.org&scp=ALL).  
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
