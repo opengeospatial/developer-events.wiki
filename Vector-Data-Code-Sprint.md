@@ -22,11 +22,11 @@ Some text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule
 
-The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European Summer Time) timezones. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European Summer Time) timezones. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅(https://calendar.google.com/event?action=TEMPLATE&tmeid=MGtjbHRoMXE5bWdqMWk2OGw4NjduaWUxNjVfMjAyMjA3MTJUMDkwMDAwWiBqc2ltb2VzQG9nYy5vcmc&tmsrc=jsimoes%40ogc.org&scp=ALL).  
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
-2022-06-30 || **Day #0 (pre-event): Welcome Webinar**
+2022-06-30 || **Day #0 (pre-event): Welcome Webinar** - [Add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NWJmOGY5dXRvdWxzbTZta2g3aXF0MGcwM3UganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org)
 | | 07:00 - 07:10 EDT/ 13:00 - 13:10 CEST | Welcome remarks - Joana Simoes
 | | 07:10 - 07:20 EDT/ 13:10 - 13:20 CEST | Overview of OGC API - Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:30 EDT/ 13:20 - 13:30 CEST | Overview of OGC API - Moving Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
