@@ -15,6 +15,7 @@ Code Sprint # | Venue | Date | Page
 14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
 15 | Virtual | 8<sup>th</sup>-10<sup>th</sup> March 2022| [2022 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2022-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
 16 | Virtual | 8<sup>th</sup>-10<sup>th</sup> May 2022| [Space Partitions Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Space-Partitions-Code-Sprint)
+17 | Virtual | 12<sup>th</sup>-14<sup>th</sup> July 2022| [Vector Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Vector-Data-Code-Sprint)
 
 ### Developer Workshops :mortar_board:
 
