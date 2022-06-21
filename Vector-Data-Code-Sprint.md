@@ -1,1 +1,87 @@
-TODO
+# 17<sup>th</sup> OGC API Code Sprint
+
+## Hosted by:
+
+[[/images/Blue_Horizontal_Lockup.png|width=300px|logo]]
+
+## Topics
+
+This Sprint will focus on all parts of [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), [•	OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), [OGC API - GeoVolumes](https://github.com/opengeospatial/ogcapi-3d-geovolumes) and [OGC API - Joins](https://github.com/opengeospatial/ogcapi-joins). Each of these candidate and approved Standards provides a web interface to access vector geometries and/or associated attributes. In the case of features and moving features, it is feature data; in the case of 3D volumes it could be (among other things) feature geometries and attribute values; in the case of routes it is a route and in the case of joins it is tabular data, which could be joined with attributes of a vector dataset. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+
+## Period and location
+
+The code sprint will take place from 12<sup>th</sup> to 14<sup>th</sup> of July, 2022.
+
+The meeting will be fully *virtual* and will take place in the **OGC discord server**.
+
+Join from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Some text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+## Schedule
+
+The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European Summer Time) timezones. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2022-06-30 || **Day #0 (pre-event): Welcome Webinar**
+| | 07:00 - 07:10 EDT/ 13:00 - 13:10 CEST | Welcome remarks - Joana Simoes
+| | 07:10 - 07:20 EDT/ 13:10 - 13:20 CEST | Overview of OGC API - Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:20 - 07:30 EDT/ 13:20 - 13:30 CEST | Overview of OGC API - Moving Features | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:30 - 07:40 EDT/ 13:30 - 13:40 CEST | Overview of OGC API - Routes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:50 - 08:00 EDT/ 13:50 - 14:00 CEST | Overview of OGC API - Joins| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:10 EDT/ 13:50 - 14:10 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-10 || **Day #1: Kick-Off**
+| | 05:00 - 05:10 EDT/ 11:00 - 11:10 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:10 - 05:35 EDT/ 11:10 - 11:35 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes, GeoVolumes and Joins| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:35 - 05:45 EDT/ 11:35 - 11:45 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:45 - 14:30 EDT/ 11:45 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-11 || **Day #2**
+| | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 14:30 EDT/ 17:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-05-12 || **Day #3: Final Day**
+| | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns [audio](https://portal.ogc.org/files/?artifact_id=100940)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 13:30 EDT/ 17:00 - 19:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:30 - 14:30 EDT/ 19:30 - 20:30 CEST | Demos [video](https://portal.ogc.org/files/?artifact_id=101001) | V::📣 [GotoMeet](https://meet.goto.com/878813933)
+| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/878813933)
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 11:00 - 12:00 EDT/ 17:00 - 18:00 CEST | My lightning talk | #Breakout Room`
+
+## Organizers:
+
+This code sprint is organised and run by the [Open Geospatial Consortium](https://www.ogc.org/) (OGC).
+
+### Initiative Manager:
+
+Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
+
+### Organising Committee:
+
+More information about the organising comittee will be published here soon.
+
+## Call for Sponsors
+
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org).
+
+## Register
+
+- To Be Added Soon -
+  
+## Mentor streams
+
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
+
+- To Be Added Soon -
