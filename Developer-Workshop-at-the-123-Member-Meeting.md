@@ -33,7 +33,7 @@ Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madri
 
 * **12:00 - 12:25** Needs and challenges of developers working with could native geospatial technologies - open discussion moderated by Ingo Simonis (OGC)
   
-  Functions as a service,
+  Data validation was the main topic of this discussion, along with other (related) topics such as functions as a service, JSON-LD and metadata.  
 
 * **12:25 - 12:30** Wrap up and Close (OGC)
 
