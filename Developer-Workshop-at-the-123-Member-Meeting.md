@@ -33,5 +33,26 @@ Times in [CEST (Madrid time)](https://www.timeanddate.com/worldclock/spain/madri
 
 * **12:00 - 12:25** Needs and challenges of developers working with could native geospatial technologies - open discussion moderated by Ingo Simonis (OGC)
   
+  Functions as a service,
+
 * **12:25 - 12:30** Wrap up and Close (OGC)
 
+## Pictures
+
+These are some pictures of the event.
+
+<table>
+  <tr>
+    <td> <img src="./images/dev_ws1.jpg"  alt="1" height = 300px ></td>
+    <td><img src="./images/dev_ws2.jpg" alt="2" height = 300px></td>
+   </tr> 
+   <tr>
+      <td><img src="./images/dev_ws3.jpg" alt="3" height = 300px></td>
+      <td><img src="./images/dev_ws4.jpg" align="right" alt="4" height = 300px>
+  </td>
+  </tr>
+</table>
+
+## Video Recording
+
+You can find the video recording [here](https://www.youtube.com/watch?v=F2ufaQrGr2s).
