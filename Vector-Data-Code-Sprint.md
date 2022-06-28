@@ -6,7 +6,7 @@
 
 ## Topics
 
-This Sprint will focus on all parts of [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), [•	OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes) and [OGC API - GeoVolumes](https://github.com/opengeospatial/ogcapi-3d-geovolumes). Each of these candidate and approved Standards provides a web interface to access vector geometries and/or associated attributes. In the case of features and moving features, it is feature data; in the case of 3D volumes it could be (among other things) feature geometries and attribute values and in the case of routes it is a route. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This Sprint will focus on all parts of [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), [•	OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes) and [OGC API - 3D GeoVolumes](https://github.com/opengeospatial/ogcapi-3d-geovolumes). Each of these candidate and approved Standards provides a web interface to access vector geometries and/or associated attributes. In the case of features and moving features, it is feature data; in the case of 3D volumes it could be (among other things) feature geometries and attribute values and in the case of routes it is a route. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
@@ -33,20 +33,20 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:30 - 07:40 EDT/ 13:30 - 13:40 CEST | Overview of OGC API - Routes - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - GeoVolumes - Jeff Harrison| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:50 - 08:00 EDT/ 13:50 - 14:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-05-10 || **Day #1: Kick-Off**
+2022-07-12 || **Day #1: Kick-Off**
 | | 05:00 - 05:10 EDT/ 11:00 - 11:10 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:10 - 05:35 EDT/ 11:10 - 11:35 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes and GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:35 - 05:45 EDT/ 11:35 - 11:45 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:45 - 14:30 EDT/ 11:45 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-05-11 || **Day #2**
+2022-07-13 || **Day #2**
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 14:30 EDT/ 17:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-05-12 || **Day #3: Final Day**
+2022-07-14 || **Day #3: Final Day**
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
