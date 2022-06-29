@@ -83,4 +83,22 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
-- To Be Added Soon -
+### Testing implementations of OGC API - Features for Compliance to the Standard
+
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+
+Technologies: TEAM Engine
+
+Requirements: 
+
+* For Exercises 1 and 2 (Basic), a Web Browser is required
+* For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
+
+**Stream leader:** Gobe Hobona
+
+**Proposed schedule:** 
+TBA
+<!-- 16<sup>th</sup> of November, 13:00 - 13:45 - https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=11&year=2021&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0 -->
+
+
+<!--TBD: link to recording on YouTube-->
