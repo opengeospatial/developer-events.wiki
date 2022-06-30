@@ -52,7 +52,6 @@ Date |Time | Day/ Activity | Discord channel
 | | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:30 EDT/ 17:00 - 19:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:00 - 13:00 EDT/ 18:00 - 19:00 CEST | Working group meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 14:30 EDT/ 19:30 - 20:30 CEST | Demos | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 
