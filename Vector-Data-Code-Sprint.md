@@ -50,9 +50,9 @@ Date |Time | Day/ Activity | Discord channel
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns [audio](https://portal.ogc.org/files/?artifact_id=100940)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:30 EDT/ 17:00 - 19:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:30 - 14:30 EDT/ 19:30 - 20:30 CEST | Demos [video](https://portal.ogc.org/files/?artifact_id=101001) | V::📣 [GotoMeet](https://meet.goto.com/878813933)
+| | 13:30 - 14:30 EDT/ 19:30 - 20:30 CEST | Demos | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/878813933)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
@@ -69,7 +69,7 @@ Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
 
 ### Organising Committee:
 
-More information about the organising comittee will be published here soon.
+More information about the organising committee will be published here soon.
 
 ## Call for Sponsors
 
