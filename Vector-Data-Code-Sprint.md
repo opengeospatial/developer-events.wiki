@@ -31,7 +31,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:10 - 07:20 EDT/ 13:10 - 13:20 CEST | Overview of OGC API - Features - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:30 EDT/ 13:20 - 13:30 CEST | Overview of OGC API - Moving Features - Taehoon Kim | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:30 - 07:40 EDT/ 13:30 - 13:40 CEST | Overview of OGC API - Routes - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - GeoVolumes - Jeff Harrison| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - 3D GeoVolumes - Jeff Harrison| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:50 - 08:00 EDT/ 13:50 - 14:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-12 || **Day #1: Kick-Off**
 | | 05:00 - 05:10 EDT/ 11:00 - 11:10 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
