@@ -85,8 +85,6 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ### Testing implementations of OGC API - Features for Compliance to the Standard
 
-**13:30 - 14:30 EDT on 2022-07-12 (Day 1)**
-
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
 Technologies: TEAM Engine
