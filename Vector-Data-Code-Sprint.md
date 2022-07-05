@@ -87,6 +87,8 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
+[[/images/compliance.jpeg|width=300px|compliance logo]]
+
 Technologies: TEAM Engine
 
 Requirements: 
