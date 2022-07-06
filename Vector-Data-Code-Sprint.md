@@ -113,7 +113,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 13<sup>th</sup> of July, 09:30 - 10:15 EDT/ 15:30 - 16:15 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 13<sup>th</sup> of July, 09:30 - 10:15 EDT/ 15:30 - 16:15 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 
 
