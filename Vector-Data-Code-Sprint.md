@@ -99,7 +99,22 @@ Requirements:
 **Stream leader:** Gobe Hobona
 
 **Proposed schedule:** 
-12<sup>th</sup> of July, 13:30 - 14:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+12<sup>th</sup> of July, 13:30 - 14:30 EDT/ 19:30 - 20:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+### Share your Data with OGC API Features
+
+This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client. 
+
+[[/images/sawcer.jpeg|server screenshot]]
+
+Technologies: Docker, MongoDB, Pygeoapi, cURL, Postman.
+
+Requirements: Basic knowledge about web APIs and Docker.
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** 13<sup>th</sup> of July, 09:30 - 10:15 EDT/ 15:30 - 16:15 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=7&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
 
 
 <!--TBD: link to recording on YouTube-->
