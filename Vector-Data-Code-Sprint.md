@@ -34,10 +34,10 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - 3D GeoVolumes - Jeff Harrison| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:50 - 08:00 EDT/ 13:50 - 14:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-12 || **Day #1: Kick-Off**
-| | 05:00 - 05:10 EDT/ 11:00 - 11:10 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 05:10 - 05:35 EDT/ 11:10 - 11:35 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes and 3D GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 05:35 - 05:45 EDT/ 11:35 - 11:45 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 05:45 - 14:30 EDT/ 11:45 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 05:00 - 05:20 EDT/ 11:00 - 11:20 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:20 - 05:45 EDT/ 11:20 - 11:45 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes and 3D GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:45 - 05:00 EDT/ 11:45 - 12:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 06:00 - 14:30 EDT/ 12:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-13 || **Day #2**
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
