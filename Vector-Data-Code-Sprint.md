@@ -36,7 +36,7 @@ Date |Time | Day/ Activity | Discord channel
 2022-07-12 || **Day #1: Kick-Off**
 | | 05:00 - 05:20 EDT/ 11:00 - 11:20 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:20 - 05:45 EDT/ 11:20 - 11:45 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes and 3D GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 05:45 - 05:00 EDT/ 11:45 - 12:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:45 - 06:00 EDT/ 11:45 - 12:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 06:00 - 14:30 EDT/ 12:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-13 || **Day #2**
