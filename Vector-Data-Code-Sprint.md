@@ -34,7 +34,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:40 - 07:50 EDT/ 13:40 - 13:50 CEST | Overview of OGC API - 3D GeoVolumes - Jeff Harrison| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:50 - 08:00 EDT/ 13:50 - 14:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-12 || **Day #1: Kick-Off**
-| | 05:00 - 05:20 EDT/ 11:00 - 11:20 CEST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 05:00 - 05:20 EDT/ 11:00 - 11:20 CEST | Welcome Remarks - Joana Simoes [audio for the entire session](https://portal.ogc.org/files/?artifact_id=101895)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:20 - 05:45 EDT/ 11:20 - 11:45 CEST | Sprint Goals for OGC API - Features, Moving Features, Routes and 3D GeoVolumes| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 05:45 - 06:00 EDT/ 11:45 - 12:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 06:00 - 14:30 EDT/ 12:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
