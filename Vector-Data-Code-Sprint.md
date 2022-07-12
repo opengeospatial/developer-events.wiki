@@ -39,7 +39,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 05:45 - 06:00 EDT/ 11:45 - 12:00 CEST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 06:00 - 14:30 EDT/ 12:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:15 EDT/ 18:30 - 19:15 CEST | Presentation of OGC API Routes implementations: pygeoapi and ldproxy | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=101899)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-13 || **Day #2**
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
