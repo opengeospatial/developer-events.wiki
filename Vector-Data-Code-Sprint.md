@@ -86,7 +86,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ### Testing implementations of OGC API - Features for Compliance to the Standard
 
-This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+[This tutorial](https://github.com/opengeospatial/developer-events/tree/master/2022/Vector-Data-Code-Sprint/ComplianceTestingTutorial) will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
 [[/images/compliance.jpeg|width=300px|compliance logo]]
 
