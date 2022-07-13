@@ -107,6 +107,8 @@ Requirements:
 
 This is a mentored walk through of the entire process of getting your server up & running, and ingesting a dataset for sharing. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to query the server and access the published data using a web browser, curl, postman or any other http client. 
 
+GitHub repo: https://github.com/doublebyte1/hello-features
+
 [[/images/sawcer.jpeg|server screenshot]]
 
 Technologies: Docker, MongoDB, Pygeoapi, cURL, Postman.
