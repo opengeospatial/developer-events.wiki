@@ -47,10 +47,10 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns [audio](https://portal.ogc.org/files/?artifact_id=101917)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:00 EDT/ 17:00 - 18:00 CEST | Security practices in OGC APIs - brainstorming [audio](https://portal.ogc.org/files/?artifact_id=101918)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 14:30 EDT/ 17:00 - 20:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 15:30 EDT/ 20:30 - 21:30 CEST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=101927)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-07-14 || **Day #3: Final Day**
 | | 05:00 - 07:00 EDT/ 11:00 - 13:00 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:00 - 08:00 EDT/ 13:00 - 14:00 CEST | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=101928)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:00 - 10:30 EDT/ 14:00 - 16:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 11:00 EDT/ 16:30 - 17:00 CEST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:30 EDT/ 17:00 - 19:30 CEST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
