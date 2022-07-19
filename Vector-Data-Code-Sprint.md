@@ -26,7 +26,7 @@ The times bellow are in EDT (Eastern Daylight Time) and CEST (Central European S
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
-2022-06-30 || **Day #0 (pre-event): Welcome Webinar** - [Add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NWJmOGY5dXRvdWxzbTZta2g3aXF0MGcwM3UganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org)
+2022-09-30 || **Day #0 (pre-event): Welcome Webinar** - [Add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NWJmOGY5dXRvdWxzbTZta2g3aXF0MGcwM3UganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org)
 | | 07:00 - 07:10 EDT/ 13:00 - 13:10 CEST | Welcome remarks - Joana Simoes [audio for the entire webinar](https://portal.ogc.org/files/?artifact_id=101705)
 | | 07:10 - 07:20 EDT/ 13:10 - 13:20 CEST | Overview of OGC API - Features - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:30 EDT/ 13:20 - 13:30 CEST | Overview of OGC API - Moving Features - Taehoon Kim | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
