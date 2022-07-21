@@ -23,7 +23,7 @@ Other organizations interested in sponsoring the Code Sprint should contact the 
 
 
 ## Topics
-This sprint will focus on specifications which relate to catalogues of geospatial information and geospatial metadata: [OGC API Records](https://github.com/opengeospatial/ogcapi-records), [STAC](https://stacspec.org/en), [ISO 19115](https://www.iso.org/standard/53798.html) and [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will focus on specifications which relate to catalogues of geospatial information and geospatial metadata: [OGC API Records](https://github.com/opengeospatial/ogcapi-records), [STAC](https://stacspec.org/en), ISO 19115 metadata Standards(*i.e.*: [ISO 19115-1](https://www.iso.org/standard/53798.html), [ISO 19115-2](https://www.iso.org/standard/67039.html) and [ISO 19115-3](https://www.iso.org/standard/32579.html)) and [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
@@ -78,7 +78,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 `| | 11:00 - 12:00 EDT/ 17:00 - 18:00 UTC | My lightning talk | #Breakout Room`
 
 ## Organizers:
-This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC), the [International Organization for Standardization](https://www.iso.org/home.html) (ISO) and the [STAC community](https://stacspec.org/en).
+This code sprint is a joint effort of the [Open Geospatial Consortium (OGC)](https://www.ogc.org/), the [Technical Committee 211 (TC 211) of the International Organization for Standardization (ISO)](https://www.iso.org/home.html) and the [STAC community](https://stacspec.org/en).
 
 ### Initiative Manager:
 Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
