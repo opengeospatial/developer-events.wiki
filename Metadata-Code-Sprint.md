@@ -31,7 +31,7 @@ The code sprint will take place from 14<sup>th</sup> to 16<sup>th</sup> of Septe
 
 The meeting will be **hybrid** and will take place at [Geovation (London, UK)](https://geovation.uk/) and at the **OGC discord server**.
 
-[[/images/osm-geovation.png|width=800px|logos]](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
+[<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
