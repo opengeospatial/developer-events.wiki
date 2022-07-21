@@ -1,7 +1,7 @@
 # 18<sup>th</sup> OGC API Code Sprint
 
 ## Hosted by:
-[[/images/logos-september-2022.png|width=800px|logos]]
+[[/images/sprintlogos.png|width=800px|logos]]
 
 ## Sponsored by:
 <table>
@@ -55,19 +55,29 @@ Date |Time | Day/ Activity | Discord channel
 | | 08:00 - 08:20 UTC | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:20 - 08:40 UTC | Sprint Goals for OGC API - Records, STAC, ISO 19115 and JSON-FG| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 08:40 - 09:00 UTC | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:00 - 16:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 UTC | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 11:30 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 12:30 UTC | Lunch | 🍜
+| | 12:30 - 16:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:00 - 17:00 UTC | Early dinner | 🍜
+| | 17:00 - 19:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 19:00 - 20:00 UTC | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-15 || **Day #2**
-| | 08:00 - 10:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 UTC | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 13:30 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 08:00 - 09:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 UTC | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:30 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 12:30 UTC | Lunch | 🍜
+| | 12:30 - 13:30 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 14:00 UTC | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:00 - 15:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 UTC | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 16:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:00 - 17:00 UTC | Early dinner | 🍜
+| | 17:00 - 19:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 19:00 - 20:00 UTC | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-16 || **Day #3: Final Day**
-| | 08:00 - 10:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 UTC | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 14:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 08:00 - 09:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 UTC | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:00 - 13:00 UTC | Lunch | 🍜
+| | 13:00 - 14:00 UTC | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:00 - 16:00 UTC | Demos & Wrap-up| V::📣 [GotoMeet](http://www.gotomeeting.com/join/690319653)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
@@ -75,7 +85,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 `| | 11:00 - 12:00 EDT/ 17:00 - 18:00 UTC | My lightning talk | #Breakout Room`
 
 ## Organizers:
-This code sprint is a joint effort of the [Open Geospatial Consortium (OGC)](https://www.ogc.org/), the [Technical Committee 211 (TC 211) of the International Organization for Standardization (ISO)](https://www.iso.org/home.html) and the [STAC community](https://stacspec.org/en).
+This code sprint is a joint effort of the [Open Geospatial Consortium (OGC)](https://www.ogc.org/) and the [Technical Committee 211 (TC 211) of the International Organization for Standardization (ISO)](https://www.iso.org/home.html).
 
 ### Initiative Manager:
 Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
