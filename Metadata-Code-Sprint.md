@@ -23,13 +23,15 @@ Other organizations interested in sponsoring the Code Sprint should contact the 
 
 
 ## Topics
-This sprint will focus on specifications which are related to catalogues of geospatial information and geospatial metadata: [OGC API Records](https://github.com/opengeospatial/ogcapi-records), [STAC](https://stacspec.org/en), [ISO 19115](https://www.iso.org/standard/53798.html) and [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will focus on specifications which relate to catalogues of geospatial information and geospatial metadata: [OGC API Records](https://github.com/opengeospatial/ogcapi-records), [STAC](https://stacspec.org/en), [ISO 19115](https://www.iso.org/standard/53798.html) and [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
 The code sprint will take place from 14<sup>th</sup> to 16<sup>th</sup> of September, 2022.
 
 The meeting will be **hybrid** and will take place at [Geovation (London, UK)](https://geovation.uk/) and at the **OGC discord server**.
+
+[[/images/osm-geovation.png|width=800px|logos]](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
