@@ -97,9 +97,9 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
-### How-to access OGC API - Records from QGIS
+### Metadata management, publishing and discovery using OGC API - Records
 
-This tutorial will cover how to discover data which is catalogued with the OGC API - Records standard, using the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest version of QGIS (no plugins needed).
+This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
 
 ![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
 
