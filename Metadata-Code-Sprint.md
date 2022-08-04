@@ -97,7 +97,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
-### Organize your data on the cloud with a crawlable OGC API - Records catalogue
+### Organize your data on the cloud with a crawlable OGC API - Records catalogue 🗂
 
 This tutorial will cover how to organize metadata files, along with vector datasets in order to create a crawlable catalogue, following the OGC API - Records candidate standard.
 
