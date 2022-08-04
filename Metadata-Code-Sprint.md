@@ -113,7 +113,7 @@ Requirements: A basic understanding of OGC API Records and metadata is recommend
 
 Stream leader: [Joana Simoes](https://github.com/doublebyte1)
 
-**Proposed schedule:** [15<sup>th</sup> of September, 16:00 - 17:00 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [14<sup>th</sup> of September, 16:00 - 17:00 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=14&month=9&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ### Metadata management, publishing and discovery using OGC API - Records
 
