@@ -105,7 +105,7 @@ On this deployment you only need a [MinIO](https://min.io/p) bucket with public 
 
 The whole system is virtualized in docker containers, so in order follow the tutorial you need recent versions of docker and docker compose.
 
-![image](images/crawlable-viewer.png.png)
+[[/images/crawlable-viewer.png|catalogue screenshot]]
 
 Technologies: minio, docker, docker-compose, react.js
 
