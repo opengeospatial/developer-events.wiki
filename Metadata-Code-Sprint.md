@@ -97,6 +97,24 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
+### Organize your data on the cloud with a crawlable OGC API - Records catalogue
+
+This tutorial will cover how to organize metadata files, along with vector datasets in order to create a crawlable catalogue, following the OGC API - Records candidate standard.
+
+On this deployment you only need a [MinIO](https://min.io/p) bucket with public access - no web server is required. HTML files are stored on the bucket, along with the metadata files, providing a UI for accessing the data and metadata.
+
+The whole system is virtualized in docker containers, so in order follow the tutorial you need recent versions of docker and docker compose.
+
+![image](images/crawlable-viewer.png.png)
+
+Technologies: minio, docker, docker-compose, react.js
+
+Requirements: A basic understanding of OGC API Records and metadata is recommended.
+
+Stream leader: [Joana Simoes](https://github.com/doublebyte1)
+
+**Proposed schedule:** [15<sup>th</sup> of September, 16:00 - 17:00 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
 ### Metadata management, publishing and discovery using OGC API - Records
 
 This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
