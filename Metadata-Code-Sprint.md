@@ -46,10 +46,10 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-09-08 || **Day #0 (pre-event): Welcome Webinar** - [Add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NWo4NTIybmh1M21tZGttamZudmc1c3FkNGEganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org)
 | | 14:00 - 14:10 BST | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:20 BST | Overview of OGC API - Records | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:20 - 14:30 BST | Overview of STAC API | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:20 BST | Overview of OGC API - Records  - Peter Vretanos| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:20 - 14:30 BST | Overview of STAC API - Matthias Mohr| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 BST | Overview of ISO 19115| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:40 - 14:50 BST | Overview of JSON-FG | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:40 - 14:50 BST | Overview of JSON-FG - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 BST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-14 || **Day #1: Kick-Off**
 | | 09:00 - 09:20 BST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
