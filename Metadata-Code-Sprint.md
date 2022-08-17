@@ -48,7 +48,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:00 - 14:10 BST | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:20 BST | Overview of OGC API - Records  - Peter Vretanos| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:30 BST | Overview of STAC API - Matthias Mohr| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:30 - 14:40 BST | Overview of ISO 19115| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 14:40 BST | Overview of ISO 19115 - Peter Parslow| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:50 BST | Overview of JSON-FG - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 BST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-14 || **Day #1: Kick-Off**
