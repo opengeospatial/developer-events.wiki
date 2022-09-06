@@ -133,7 +133,7 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 This tutorial will provide background on the effort, the motivations behind it, and dig into each of the 'sub-specs': Item, Catalog, Collection, and STAC API.
 
-![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+![image](https://user-images.githubusercontent.com/1038897/188569456-4bce13a4-9a89-4ca5-843e-49c4f7d08612.png)
 
 Technologies: GeoJSON, STAC validator
 
