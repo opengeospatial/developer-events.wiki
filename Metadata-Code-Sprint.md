@@ -127,4 +127,18 @@ Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is re
 
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
-**Proposed schedule:** [15<sup>th</sup> of September, 18:30 - 19:30 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [15<sup>th</sup> of September, 18:30 - 19:30 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=15&month=9&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+### Introduction to SpatioTemporal Asset Catalogs (STAC)
+
+This tutorial will provide background on the effort, the motivations behind it, and dig into each of the 'sub-specs': Item, Catalog, Collection, and STAC API.
+
+![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+
+Technologies: GeoJSON, STAC validator
+
+Requirements: A basic understanding of JSON and APIs is recommended.
+
+Stream leader: [Matthias Mohr](https://twitter.com/matthmohr)
+
+**Proposed schedule:** [16<sup>th</sup> of September, 12:00 - 12:45 BST](https://www.timeanddate.com/worldclock/meetingtime.html?day=16&month=9&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
