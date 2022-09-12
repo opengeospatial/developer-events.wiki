@@ -45,7 +45,7 @@ The times below are in BST (UTC+1) - local time in **London** during the period 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-09-08 || **Day #0 (pre-event): Welcome Webinar** - [Add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NWo4NTIybmh1M21tZGttamZudmc1c3FkNGEganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org)
-| | 14:00 - 14:10 BST | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:10 BST | Welcome remarks - Joana Simoes [audio for the entire webinar](https://portal.ogc.org/files/?artifact_id=102233)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:20 BST | Overview of OGC API - Records  - Peter Vretanos| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:30 BST | Overview of STAC API - Matthias Mohr| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 BST | Overview of ISO 19115 - Peter Parslow| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
