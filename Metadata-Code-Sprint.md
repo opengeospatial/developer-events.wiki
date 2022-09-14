@@ -58,7 +58,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 12:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 BST | Lunch | 🍜
 | | 13:30 - 15:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 BST | ISO 19115 Breakout Session| (Hillary@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 16:00 BST | ISO 19115 Breakout Session| (Room Hillary@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:00 - 18:00 BST | Early dinner | 🍜
 | | 18:00 - 20:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 BST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
