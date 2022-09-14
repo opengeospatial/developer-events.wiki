@@ -57,9 +57,9 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:40 - 10:00 BST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 BST | Lunch | 🍜
-| | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG [audio](https://portal.ogc.org/files/?artifact_id=102258) | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 15:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 BST | ISO 19115 Breakout Session| (Room Hillary@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 16:00 BST | ISO 19115 Breakout Session [audio](https://portal.ogc.org/files/?artifact_id=102259)| (Room Hillary@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:00 - 18:00 BST | Early dinner | 🍜
 | | 18:00 - 20:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 BST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -68,7 +68,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 BST | Lunch | 🍜
-| | 13:30 - 14:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG - part II | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 15:00 BST | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:00 - 17:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 BST | Early dinner | 🍜
