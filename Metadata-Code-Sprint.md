@@ -52,7 +52,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:40 - 14:50 BST | Overview of JSON-FG - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 BST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-14 || **Day #1: Kick-Off**
-| | 09:00 - 09:20 BST | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:20 BST | Welcome Remarks - Joana Simoes [audio for the entire session](https://portal.ogc.org/files/?artifact_id=102255)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:20 - 09:40 BST | Sprint Goals for OGC API - Records, STAC, ISO 19115 and JSON-FG| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:40 - 10:00 BST | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
