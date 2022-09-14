@@ -59,7 +59,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 12:30 - 13:30 BST | Lunch | 🍜
 | | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 15:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 BST | ISO 19115 Breakout Session| (Room Tenzing@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 16:00 BST | ISO 19115 Breakout Session| (Main Event Room@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:00 - 18:00 BST | Early dinner | 🍜
 | | 18:00 - 20:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 BST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
