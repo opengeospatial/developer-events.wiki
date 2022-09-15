@@ -1,1 +1,87 @@
-TODO
+# 19<sup>th</sup> OGC API Code Sprint
+
+## Hosted by:
+[[/images/Blue_Horizontal_Lockup.png|width=300px|logo]]
+
+## Sponsored by:
+<table>
+<tr style="background-color:#FFFFFF">
+<td>
+<span style="color:black;font-weight:bold">Gold-level Sponsor</span>
+
+[<img src="https://opengeospatial.github.io/developer-website/images/logo-os.png" width="200"/>](https://www.ordnancesurvey.co.uk/)
+</td>
+</table>
+
+Other organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org).
+
+
+## Topics
+This sprint will focus on specifications which support creating maps on the web: [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps) and [OGC API - Styles](https://github.com/opengeospatial/ogc-ap-styles). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+
+## Period and location
+
+The code sprint will take place from 29<sup>th</sup> of November to 1<sup>st</sup> of December, 2022.
+
+The meeting will be **hybrid** and will take place at [Mundo Madou (Brussels, Belgium)](https://mundo-madou.org/en/) and at the **OGC discord server**.
+
+[<img src="./images/osm-madou.png" width="60%"/>](https://www.openstreetmap.org/search?query=Avenue%20des%20Arts%207-8%201210%20Brussels#map=19/50.84844/4.37056)
+
+Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+## Schedule
+The times below are in CET (UTC+1) - local time in **Brussels** during the period of the code sprint. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=29&month=11&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅](https://calendar.google.com/event?action=TEMPLATE&tmeid=NjhubXJla2NmaG1jYW9ncHFqMjBlOHEwZG4ganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org).  
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2022-11-29 || **Day #1: Kick-Off**
+| | 09:00 - 09:15 CET | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 CET | Overview and Sprint Goals for OGC API - Tiles| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:45 CET | Overview and Sprint Goals for OGC API - Maps| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 CET | Overview and Sprint Goals for OGC API - Styles| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:10 CET | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:10 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 CET | Lunch | 🍜
+| | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 17:00 - 18:00 CET | Early dinner | 🍜
+| | 18:00 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-11-30 || **Day #2**
+| | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 CET | Lunch | 🍜
+| | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 17:00 - 18:00 CET | Early dinner | 🍜
+| | 18:00 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2022-09-16 || **Day #3: Final Day**
+| | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 13:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:00 CET | Lunch | 🍜
+| | 14:00 - 15:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 17:00 CET | Demos & Wrap-up| V::📣 [GotoMeet]()
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 17:00 - 18:00 BST | My lightning talk | #Breakout Room`
+
+## Organizers:
+This code sprint organised by the [Open Geospatial Consortium (OGC)](https://www.ogc.org/).
+
+### Initiative Manager:
+Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
+
+## Register
+
+TBA soon!
+
+## Mentor streams
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
+
+TBA soon!
