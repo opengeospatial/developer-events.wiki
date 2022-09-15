@@ -59,7 +59,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 CET | Early dinner | 🍜
 | | 18:00 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-09-16 || **Day #3: Final Day**
+2022-12-1 || **Day #3: Final Day**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
