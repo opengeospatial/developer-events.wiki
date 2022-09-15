@@ -79,7 +79,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 10:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:00 BST | Harvesting & Associations discussion | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 11:00 - 13:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:00 - 13:00 BST | Versioning | V:👥 [#Main Stage](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 BST | Lunch | 🍜
 | | 14:00 - 15:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:00 - 17:00 BST | Demos & Wrap-up| V::📣 [GotoMeet](http://www.gotomeeting.com/join/690319653)
