@@ -17,6 +17,7 @@ Code Sprint # | Venue | Date | Page
 [16](https://developer.ogc.org/sprints/16/) | Virtual | 8<sup>th</sup>-10<sup>th</sup> May 2022| [Space Partitions Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Space-Partitions-Code-Sprint)
 [17](https://developer.ogc.org/sprints/17/) | Virtual | 12<sup>th</sup>-14<sup>th</sup> July 2022| [Vector Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Vector-Data-Code-Sprint)
 [18](https://developer.ogc.org/sprints/18/) | Hybrid | 14<sup>th</sup>-16<sup>th</sup> September 2022| [Metadata Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Metadata-Code-Sprint)
+[19]() | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
 
 ### Developer Workshops :mortar_board:
 
