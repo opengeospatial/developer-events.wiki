@@ -62,7 +62,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 15:00 - 16:00 BST | ISO 19115 Breakout Session [audio](https://portal.ogc.org/files/?artifact_id=102259)| (Room Hillary@Geovation) V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:00 - 18:00 BST | Early dinner | 🍜
 | | 18:00 - 20:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 BST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 BST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=102264)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-15 || **Day #2**
 | | 09:00 - 10:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
