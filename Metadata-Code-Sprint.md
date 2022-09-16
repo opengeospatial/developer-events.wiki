@@ -65,16 +65,16 @@ Date |Time | Day/ Activity | Discord channel
 | | 20:00 - 21:00 BST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=102264)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-15 || **Day #2**
 | | 09:00 - 10:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 BST | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=102266)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 BST | Lunch | 🍜
-| | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG - part II | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:30 - 14:30 BST | Harmonization of OGC API Records, STAC, and JSON-FG - part II [audio](https://portal.ogc.org/files/?artifact_id=102267)| (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 15:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 16:00 BST | ISO 19115 Breakout Session | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 16:00 - 17:00 BST | Harvesting Discussion | (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:00 - 16:00 BST | ISO 19115 Breakout Session [audio](https://portal.ogc.org/files/?artifact_id=102268)| (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:00 - 17:00 BST | Harvesting Discussion [audio](https://portal.ogc.org/files/?artifact_id=102269)| (Main Event Room@Geovation) V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 17:00 - 18:00 BST | Early dinner | 🍜
 | | 18:00 - 20:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 BST | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 BST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=102270)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-16 || **Day #3: Final Day**
 | | 09:00 - 10:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
