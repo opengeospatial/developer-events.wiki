@@ -3,7 +3,7 @@
 
 _Developer Resources for OGC Standards_
 
-**When: Tuesday 4<sup>th</sup> October 2022 from 13:00 CEST to 17:30 Singapore Time (SGT)s**
+**When: Tuesday 4<sup>th</sup> October 2022 from 13:00 CEST to 17:30 Singapore Time (SGT)**
 
 **Where:** 
 
