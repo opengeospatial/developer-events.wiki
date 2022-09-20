@@ -1,9 +1,9 @@
 # Developer Workshop
 ## at the 124<sup>th</sup> OGC Member Meeting, October 2022
 
-_Developer Resources for OGC Standards_
+_Developer Resources for OGC Standards_ :books:
 
-**When: Tuesday 4<sup>th</sup> October 2022 from 13:00 CEST to 17:30 Singapore Time (SGT)**
+**When: [Tuesday 4<sup>th</sup> October 2022 from 13:00 CEST to 17:30 Singapore Time (SGT)](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20221004&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236)**
 
 **Where:** 
 
