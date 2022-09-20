@@ -71,6 +71,9 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 `| | 17:00 - 18:00 BST | My lightning talk | #Breakout Room`
 
+## Which projects are going to participate?
+TBA
+
 ## Organizers:
 This code sprint organised by the [Open Geospatial Consortium (OGC)](https://www.ogc.org/).
 
