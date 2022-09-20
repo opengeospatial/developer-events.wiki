@@ -7,7 +7,11 @@ _Developer Resources for OGC Standards_
 
 **Where:** 
 
-  TBA
+The workshop will be **hybrid** and will take place at the main venue of the member meeting and at the **OGC discord server**.
+
+Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
 
 Register at https://ogcmeet.org
 
