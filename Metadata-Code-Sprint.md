@@ -77,10 +77,10 @@ Date |Time | Day/ Activity | Discord channel
 | | 20:00 - 21:00 BST | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=102270)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-09-16 || **Day #3: Final Day**
 | | 09:00 - 10:00 BST | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 BST | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 12:00 BST | Harvesting & Associations discussion | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 11:00 BST | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=102337)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 12:00 BST | Harvesting & Associations discussion [audio](https://portal.ogc.org/files/?artifact_id=102338)| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 BST | Lunch | 🍜
-| | 14:00 - 15:00 BST | Versioning discussion | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 15:00 BST | Versioning discussion [audio](https://portal.ogc.org/files/?artifact_id=102339)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:00 - 17:00 BST | Demos & Wrap-up [video](https://portal.ogc.org/files/?artifact_id=102335) [video](https://portal.ogc.org/files/?artifact_id=102336)| V::📣 [GotoMeet](http://www.gotomeeting.com/join/690319653)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
