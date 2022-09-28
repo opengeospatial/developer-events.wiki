@@ -1,7 +1,7 @@
 # 19<sup>th</sup> OGC API Code Sprint
 
 ## Hosted by:
-[[/images/Blue_Horizontal_Lockup.png|width=300px|logo]]
+[[/images/logos-ogc-eurogeographics.png|width=300px|logo]]
 
 ## Sponsored by:
 <table>
