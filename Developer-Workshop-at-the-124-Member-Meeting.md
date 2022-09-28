@@ -33,7 +33,7 @@ The Test, Evaluation, And Measurement (TEAM) Engine is a testing facility that e
 
 ### Overview of Developer Resources at OGC - Joana Simoes
 
-This presentation will provide information on **where** to find and **how-to** use some OGC developer resources. These include developer focused websites (e.g.: OGC API Features, Location Building blocks), as well as the OGC Events discord channel where the code sprints are run.
+This presentation will provide information on **where** to find and **how-to** use some OGC developer resources. These include developer focused websites (e.g.: OGC API Features, Location Building blocks), as well as the OGC Events discord server where the code sprints are run.
 
 
 
