@@ -33,7 +33,7 @@ Times in [SGT (Singapore time)](https://www.timeanddate.com/worldclock/singapore
 
 * **15:30 - 15:45** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
 
-* **15:45 - 16:25** Overview of New Developer Resources at OGC 
+* **15:45 - 16:25** Overview of New Developer Resources at OGC (Joana Simoes)
 
 * **16:25 - 16:45** Discussion and Close (OGC)
 
