@@ -26,11 +26,12 @@ Times in [SGT (Singapore time)](https://www.timeanddate.com/worldclock/singapore
 * **13:15 - 13:55** New Developer Resources at Ordnance Survey (Michael Gordon)
 
 * **13:55 - 14:35** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
-* **14:35 - 15:00** Pipelines to Test and Publish Schemas and Semantic Annotations (Rob Atkinson)
+
+* **14:35 - 15:00** OGC tools to support for using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
 
 * **15:00 - 15:30** Break
 
-* **15:30 - 15:45** Pipelines to Test and Publish Schemas and Semantic Annotations (Rob Atkinson)
+* **15:30 - 15:45** OGC tools to support for using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
 
 
 * **15:45 - 16:25** Overview of New Developer Resources at OGC (Joana Simoes)
