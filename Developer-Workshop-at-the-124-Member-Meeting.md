@@ -10,6 +10,7 @@ _Developer Resources for OGC Standards_ :books:
 The workshop will be **hybrid** and will take place at the main venue of the member meeting and at the **Goto meeting**.
 
 Join [GoToMeeting](http://www.gotomeeting.com/join/273942421) from Windows, Mac, iOS or Android
+
 Register at https://ogcmeet.org
 
 The workshop will provide an overview of resources for developers interested in OGC standards and candidate standards. The resources include dedicated websites, e-learning modules and compliance tests.
