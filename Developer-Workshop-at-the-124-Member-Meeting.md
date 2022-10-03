@@ -25,7 +25,7 @@ Times in [SGT (Singapore time)](https://www.timeanddate.com/worldclock/singapore
 
 * **13:55 - 14:35** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
 
-* **14:35 - 15:00** OGC tools to support for using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
+* **14:35 - 15:00** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
 
 * **15:00 - 15:30** Break
 
