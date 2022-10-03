@@ -7,7 +7,7 @@ _Developer Resources for OGC Standards_ :books:
 
 **Where:** 
 
-The workshop will be **hybrid** and will take place at the main venue of the member meeting and at the **Goto meeting**.
+The workshop will be **hybrid** and will take place at the main venue of the member meeting and at **GoToMeeting**.
 
 Join [GoToMeeting](http://www.gotomeeting.com/join/273942421) from Windows, Mac, iOS or Android
 
