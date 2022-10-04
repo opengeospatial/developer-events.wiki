@@ -17,25 +17,16 @@ The workshop will provide an overview of resources for developers interested in 
 
 Times in [SGT (Singapore time)](https://www.timeanddate.com/worldclock/singapore/singapore)
 
-* **13:00 - 13:15** Welcome Remarks (OGC)
+* **13:30 - 13:45** Welcome Remarks (OGC)
 
-* **13:15 - 13:55** New Developer Resources at Ordnance Survey (Michael Gordon)
+* **13:45 - 14:25** New Developer Resources at Ordnance Survey (Michael Gordon)
 
-* **13:55 - 14:35** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
-
-* **14:35 - 15:00** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
+* **14:25 - 15:00** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
 
 * **15:00 - 15:30** Break
 
-* **15:30 - 15:45** OGC tools to support for using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
+* **15:30 - 16:10** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
 
+* **16:10 - 16:50** Overview of New Developer Resources at OGC (Joana Simoes)
 
-* **15:45 - 16:25** Overview of New Developer Resources at OGC (Joana Simoes)
-
-* **16:25 - 16:45** Discussion and Close (OGC)
-
-## Call for Contributions:
-
-We welcome contributions from in-person participants, who developed their own resources for OGC standards and would like to share them with the OGC community. These could include: documentation, Swagger pages, CI integration pipelines for tests, tutorials or anything else you find useful for other developers who want to learn about OGC standards.
-
-If you would like to present a 20-40 mins slot about your resources, please get in touch by  [✉️](mailto:devrel@ogc.org), or via discord: @doublebyte#8420
+* **16:50 - 17:00** Discussion and Close (OGC)
