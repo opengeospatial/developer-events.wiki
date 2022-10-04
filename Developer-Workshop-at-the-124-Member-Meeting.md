@@ -3,7 +3,7 @@
 
 _Developer Resources for OGC Standards_ :books:
 
-**When: [Tuesday 4<sup>th</sup> October 2022 from 13:00 to 17:30 Singapore Time (SGT)](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20221004&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236)**
+**When: [Tuesday 4<sup>th</sup> October 2022 from 13:30 to 17:00 Singapore Time (SGT)](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20221004&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236)**
 
 **Where:** 
 
