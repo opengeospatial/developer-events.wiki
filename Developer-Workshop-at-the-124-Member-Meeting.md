@@ -3,15 +3,11 @@
 
 _Developer Resources for OGC Standards_ :books:
 
-**When: [Tuesday 4<sup>th</sup> October 2022 from 13:00 CEST to 17:30 Singapore Time (SGT)](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20221004&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236)**
+**When: [Tuesday 4<sup>th</sup> October 2022 from 13:30 to 17:00 Singapore Time (SGT)](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20221004&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236)**
 
 **Where:** 
 
-The workshop will be **hybrid** and will take place at the main venue of the member meeting and at the **OGC discord server**.
-
-Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
-
-Discord app download: https://discord.com/download
+The workshop will be **hybrid** and will take place at the main venue of the member meeting and at **GoToMeeting**.
 
 Register at https://ogcmeet.org
 
@@ -21,24 +17,16 @@ The workshop will provide an overview of resources for developers interested in 
 
 Times in [SGT (Singapore time)](https://www.timeanddate.com/worldclock/singapore/singapore)
 
-* **13:00 - 13:15** Welcome Remarks (OGC)
+* **13:30 - 13:45** Welcome Remarks (OGC)
 
-* **13:15 - 13:55** New Developer Resources at Ordnance Survey (Michael Gordon)
+* **13:45 - 14:25** New Developer Resources at Ordnance Survey (Michael Gordon)
 
-* **13:55 - 14:35** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
-* **14:35 - 15:00** Pipelines to Test and Publish Schemas and Semantic Annotations (Rob Atkinson)
+* **14:25 - 15:00** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
 
 * **15:00 - 15:30** Break
 
-* **15:30 - 15:45** Pipelines to Test and Publish Schemas and Semantic Annotations (Rob Atkinson)
+* **15:30 - 16:10** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
 
+* **16:10 - 16:50** Overview of New Developer Resources at OGC (Joana Simoes)
 
-* **15:45 - 16:25** Overview of New Developer Resources at OGC (Joana Simoes)
-
-* **16:25 - 16:45** Discussion and Close (OGC)
-
-## Call for Contributions:
-
-We welcome contributions from in-person participants, who developed their own resources for OGC standards and would like to share them with the OGC community. These could include: documentation, Swagger pages, CI integration pipelines for tests, tutorials or anything else you find useful for other developers who want to learn about OGC standards.
-
-If you would like to present a 20-40 mins slot about your resources, please get in touch by  [✉️](mailto:devrel@ogc.org), or via discord: @doublebyte#8420
+* **16:50 - 17:00** Discussion and Close (OGC)
