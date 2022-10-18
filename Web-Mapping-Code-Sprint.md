@@ -82,7 +82,7 @@ Joana Simoes (OGC), [✉️](mailto:devrel@ogc.org), discord: @doublebyte#8420
 
 ## Register
 
-TBA soon!
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/221129api_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
