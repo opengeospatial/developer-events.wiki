@@ -40,9 +40,9 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-11-29 || **Day #1: Kick-Off**
 | | 09:00 - 09:15 CET | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:15 - 09:30 CET | Overview and Sprint Goals for OGC API - Tiles| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:30 - 09:45 CET | Overview and Sprint Goals for OGC API - Maps| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:45 - 10:00 CET | Overview and Sprint Goals for OGC API - Styles| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 CET | Overview and Sprint Goals for OGC API - Tiles - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:45 CET | Overview and Sprint Goals for OGC API - Maps - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 CET | Overview and Sprint Goals for OGC API - Styles - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 10:10 CET | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:10 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 CET | Lunch | 🍜
