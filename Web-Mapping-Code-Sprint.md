@@ -57,7 +57,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 12:30 - 13:30 CET | Lunch | 🍜
 | | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 CET | Early dinner | 🍜
-| | 18:00 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 18:00 - 18:40 CET | Next generation data for Great Britain and OGC APIs: improving the developer experience - Michael Gordon | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 18:40 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-12-1 || **Day #3: Final Day**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
