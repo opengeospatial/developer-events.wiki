@@ -88,6 +88,20 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
+### How-to read OGC API Maps from LeaflLet
+
+The [Leaflet.ImageOverlay.OGCAPI](https://gitlab.com/IvanSanchez/leaflet.imageoverlay.ogcapi) is a Leaflet plugin to display untiled map images from an OGC API Maps service. This tutorial will present the code, explain how it works and discuss some design decisions. It will also include some live coding, to add some functionality. 
+
+![image](images/leaflet-maps.png)
+
+Technologies: Leaflet, JavaScript, HTML
+
+Requirements: A basic understanding of HTML and JavaScript recommended.
+
+Stream leader: [Ivan Sanchez](https://noc.social/@IvanSanchez@mastodon.social)
+
+**Proposed schedule:** [29<sup>th</sup> of November, 13:40 - 14:30 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=29&month=11&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
 ### Delivering Vector Tiles using pygeoapi
 
 [pygeoapi](https://pygeoapi.io/) is an OGC Standard suite implementation server written in python. It allows users to create RESTfull endpoints of various data types. In this workshop, we’ll dive deep into pygeoapi and how can we serve vector tiles using it.  We’ll be covering following points:
@@ -96,6 +110,8 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * Creating vector tiles
 * Serving vector tiles using pygeoapi
 * Reading vector tiles from different clients
+
+![image](images/pygeoapi.png)
 
 Technologies: pygeoapi, QGIS, HTML
 
