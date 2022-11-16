@@ -90,7 +90,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ### How-to read OGC API Maps from LeaflLet
 
-The [Leaflet.ImageOverlay.OGCAPI](https://gitlab.com/IvanSanchez/leaflet.imageoverlay.ogcapi) is a Leaflet plugin to display untiled map images from an OGC API Maps service. This tutorial will present the code, explain how it works and discuss some design decisions. It will also include some live coding, to add some functionality. 
+The [Leaflet.ImageOverlay.OGCAPI](https://gitlab.com/IvanSanchez/leaflet.imageoverlay.ogcapi) is a [Leaflet](https://leafletjs.com/) plugin to display untiled map images from an OGC API Maps service. This tutorial will present the code, explain how it works and discuss some design decisions. It will also include some live coding, to add some functionality. 
 
 ![image](images/leaflet-maps.png)
 
