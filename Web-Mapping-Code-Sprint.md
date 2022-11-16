@@ -88,17 +88,24 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
-### How-to read OGC API Maps from LeaflLet
+### A look inside a Leaflet client for OGC API Maps
 
-The [Leaflet.ImageOverlay.OGCAPI](https://gitlab.com/IvanSanchez/leaflet.imageoverlay.ogcapi) is a [Leaflet](https://leafletjs.com/) plugin to display untiled map images from an OGC API Maps service. This tutorial will present the code, explain how it works and discuss some design decisions. It will also include some live coding, to add some functionality. 
+The [Leaflet.ImageOverlay.OGCAPI](https://gitlab.com/IvanSanchez/leaflet.imageoverlay.ogcapi) is a [Leaflet](https://leafletjs.com/) plugin to display untiled map images from an OGC API Maps service.
+
+In this beginner-friendly session, we will:
+- See how to use this Leaflet plugin
+- Have a good look at the source code and explain how it works
+- Analyze some design decisions that impact server-client performance
+- Use an issue tracker to not forget pending pieces of work
+- Perform a bit of live coding to implement missing functionality
 
 ![image](images/leaflet-maps.png)
 
 Technologies: Leaflet, JavaScript, HTML
 
-Requirements: A basic understanding of HTML and JavaScript recommended.
+Requirements: A solid understanding of JavaScript is recommended. Knowledge of Leaflet is a plus. (It might be a good idea to check the [MDN Javascript learning guide](https://developer.mozilla.org/docs/Learn/JavaScript) and the [Leaflet tutorials](https://leafletjs.com/examples.html))
 
-Stream leader: [Ivan Sanchez](https://noc.social/@IvanSanchez@mastodon.social)
+Stream leader: [Ivan Sanchez](https://ivan.sanchezortega.es)
 
 **Proposed schedule:** [29<sup>th</sup> of November, 13:40 - 14:30 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=29&month=11&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
