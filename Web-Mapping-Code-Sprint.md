@@ -105,7 +105,7 @@ Technologies: Leaflet, JavaScript, HTML
 
 Requirements: A solid understanding of JavaScript is recommended. Knowledge of Leaflet is a plus. (It might be a good idea to check the [MDN Javascript learning guide](https://developer.mozilla.org/docs/Learn/JavaScript) and the [Leaflet tutorials](https://leafletjs.com/examples.html))
 
-Stream leader: [Ivan Sanchez](https://ivan.sanchezortega.es)
+Stream leader: [Iván Sánchez Ortega](https://ivan.sanchezortega.es)
 
 **Proposed schedule:** [29<sup>th</sup> of November, 13:40 - 14:30 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=29&month=11&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
