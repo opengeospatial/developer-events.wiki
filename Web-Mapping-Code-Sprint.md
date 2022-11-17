@@ -17,7 +17,7 @@ Other organizations interested in sponsoring the Code Sprint should contact the 
 
 
 ## Topics
-This sprint will focus on specifications which support creating maps on the web: [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps) and [OGC API - Styles](https://github.com/opengeospatial/ogc-ap-styles). If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will focus on specifications which support creating maps on the web: [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps), [OGC API - Styles](https://github.com/opengeospatial/ogc-ap-styles) and [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology) . If you are new to OGC Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
@@ -43,8 +43,9 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:15 - 09:30 CET | Overview and Sprint Goals for OGC API - Tiles - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:45 CET | Overview and Sprint Goals for OGC API - Maps - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 CET | Overview and Sprint Goals for OGC API - Styles - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 10:10 CET | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:10 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:15 CET | Overview and Sprint Goals for OGC Styles & Symbology - Jérôme St-Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:15 - 10:30 CET | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 CET | Lunch | 🍜
 | | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 CET | Early dinner | 🍜
