@@ -46,7 +46,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 10:15 CET | Overview and Sprint Goals for OGC Styles & Symbology - Jérôme St-Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:15 - 10:30 CET | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:10 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:10 - 12:30 CET | Open Maps for Europe - Presentation by EuroGeographics | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 12:10 - 12:30 CET | Open Maps for Europe Portal - Presentation by EuroGeographics | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 12:30 - 13:30 CET | Lunch | 🍜
 | | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 CET | Early dinner | 🍜
