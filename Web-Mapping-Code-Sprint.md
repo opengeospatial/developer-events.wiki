@@ -121,7 +121,7 @@ Stream leader: [Iván Sánchez Ortega](https://ivan.sanchezortega.es)
 * Serving vector tiles using pygeoapi
 * Reading vector tiles from different clients
 
-![image](images/pygeoapi.png)
+![image](images/pygeoapi-tiles.png)
 
 Technologies: pygeoapi, QGIS, HTML
 
