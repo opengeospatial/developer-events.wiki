@@ -74,7 +74,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 `| | 17:00 - 18:00 BST | My lightning talk | #Breakout Room`
 
-## Which projects are going to participate?
+## How do I get free data and maps to work with during the sprint?
 * [EuroGeographics Open Maps for Europe](https://eurogeographics.org/open-maps-for-europe/#:~:text=Open%20Maps%20for%20Europe%20is,information%20from%20official%2C%20national%20sources.)
 * [Ordnance Survey Open Zoomstack](https://www.ordnancesurvey.co.uk/business-government/products/open-zoomstack) for [free data](https://osdatahub.os.uk/downloads/open/OpenZoomstack) and associated [stylesheets](https://github.com/OrdnanceSurvey/OS-Open-Zoomstack-Stylesheets).
 
