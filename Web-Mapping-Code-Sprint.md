@@ -65,6 +65,8 @@ Date |Time | Day/ Activity | Discord channel
 2022-12-1 || **Day #3: Final Day**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:10 - 11:40 CET | OGC & OSGeo meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:40 - 12:10 CET | pygeoapi meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:00 - 13:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 CET | Lunch | 🍜
 | | 14:00 - 15:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
