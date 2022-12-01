@@ -39,7 +39,7 @@ The times below are in CET (UTC+1) - local time in **Brussels** during the perio
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2022-11-29 || **Day #1: Kick-Off**
-| | 09:00 - 09:15 CET | Welcome Remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:15 CET | Welcome Remarks - Joana Simoes [audio](https://portal.ogc.org/files/?artifact_id=103131) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:30 CET | Overview and Sprint Goals for OGC API - Tiles - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:45 CET | Overview and Sprint Goals for OGC API - Maps - Jérôme St-Louis & Joan Maso Pau | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 CET | Overview and Sprint Goals for OGC API - Styles - Clemens Portele | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -54,14 +54,14 @@ Date |Time | Day/ Activity | Discord channel
 | | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-11-30 || **Day #2**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 CET | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=103132) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 CET | Lunch | 🍜
 | | 13:30 - 17:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 CET | Early dinner | 🍜
-| | 18:00 - 18:40 CET | Next generation data for Great Britain and OGC APIs: improving the developer experience - Michael Gordon | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 18:00 - 18:40 CET | Next generation data for Great Britain and OGC APIs: improving the developer experience - Michael Gordon [video](https://portal.ogc.org/files/?artifact_id=103130)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 18:40 - 20:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 CET | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 CET | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=103133) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-12-1 || **Day #3: Final Day**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
