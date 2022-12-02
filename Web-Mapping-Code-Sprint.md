@@ -64,13 +64,13 @@ Date |Time | Day/ Activity | Discord channel
 | | 20:00 - 21:00 CET | Daily Brief Back [audio](https://portal.ogc.org/files/?artifact_id=103133) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2022-12-1 || **Day #3: Final Day**
 | | 09:00 - 10:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 CET | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 CET | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=103152) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:10 - 11:40 CET | OGC & OSGeo meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:40 - 12:10 CET | pygeoapi meeting | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:00 - 13:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 CET | Lunch | 🍜
 | | 14:00 - 15:00 CET | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 CET | Demos & Wrap-up| V::📣 [GotoMeet](https://discord.com/events/874597684873400331/1042100125096476762)
+| | 15:00 - 17:00 CET | Demos & Wrap-up [video](https://portal.ogc.org/files/?artifact_id=103153)| V::📣 [GotoMeet](https://discord.com/events/874597684873400331/1042100125096476762)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
