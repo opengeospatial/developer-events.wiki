@@ -5,7 +5,7 @@
 
 **Topic: Security in Geospatial Products and Services** :closed_lock_with_key:
 
-_OGC standards, generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
+_OGC standards generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
 
 _In this workshop, we would like to showcase some examples of security practises around geospatial products and services. These could include, for instance: frameworks for identity access and management or data centric security._
 
