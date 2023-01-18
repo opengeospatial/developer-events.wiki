@@ -19,7 +19,7 @@ The workshop will be **hybrid** and will take place at the main venue of the mem
 
 Register at https://ogcmeet.org
 
-The workshop will provide an overview of resources for developers interested in OGC standards and candidate standards. The resources include dedicated websites, e-learning modules and compliance tests.
+<!-- The workshop will provide an overview of resources for developers interested in OGC standards and candidate standards. The resources include dedicated websites, e-learning modules and compliance tests. -->
 
 ## Agenda:
 
