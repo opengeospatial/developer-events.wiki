@@ -1,9 +1,9 @@
 # Developer Workshop
 ## at the 125<sup>th</sup> OGC Member Meeting, February 2022
 
-**Call for Participation**
+*********** **Call for Participation** ***********
 
-_Security in Geospatial Products and Services_ :closed_lock_with_key:
+**Topic:** _Security in Geospatial Products and Services_ :closed_lock_with_key:
 
 OGC standards, generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services.
 
