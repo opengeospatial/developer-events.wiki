@@ -3,7 +3,7 @@
 
 *********** **Call for Contributions** ***********
 
-**Topic: Security in Geospatial Products and Services** :closed_lock_with_key:
+**Topic: Security in Geospatial** :closed_lock_with_key:
 
 _OGC standards generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
 
