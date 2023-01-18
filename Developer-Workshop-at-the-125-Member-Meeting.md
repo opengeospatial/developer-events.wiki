@@ -1,9 +1,9 @@
 # Developer Workshop
 ## at the 125<sup>th</sup> OGC Member Meeting, February 2022
 
-_Security in Geospatial Products and Services_ :closed_lock_with_key:
-
 **Call for Participation**
+
+_Security in Geospatial Products and Services_ :closed_lock_with_key:
 
 OGC standards, generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services.
 
@@ -25,6 +25,7 @@ The workshop will provide an overview of resources for developers interested in 
 
 Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/cet)
 
+TBA
 <!-- * **13:30 - 13:45** Welcome Remarks (OGC)
 
 * **13:45 - 14:25** New Developer Resources at Ordnance Survey (Michael Gordon)
