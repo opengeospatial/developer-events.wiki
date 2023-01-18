@@ -7,7 +7,7 @@
 
 _OGC standards generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
 
-_In this workshop, we would like to showcase some examples of security practises around geospatial products and services. These could include, for instance: frameworks for identity access and management or data centric security._
+_In this workshop, we would like to showcase some examples of security practises around geospatial products and services. These could include, for instance: frameworks for identity access and management or data centric security. We would also like to extend the scope of the workshop to include those aspects of security which are inherently geospatial (e.g.: geofencing, location trust). _
 
 _If you would like to present a 40 mins workshop/tutorial about this topic, please get in touch by [✉️](mailto:devrel@ogc.org)._
 
