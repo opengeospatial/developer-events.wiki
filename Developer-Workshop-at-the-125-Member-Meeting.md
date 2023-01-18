@@ -3,7 +3,7 @@
 
 _Security in Geospatial Products and Services_ :closed_lock_with_key:
 
-<blink>Call for Participation</blink>
+**Call for Participation**
 
 OGC standards, generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services.
 
