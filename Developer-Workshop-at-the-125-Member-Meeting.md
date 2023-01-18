@@ -1,7 +1,7 @@
 # Developer Workshop
 ## at the 125<sup>th</sup> OGC Member Meeting, February 2022
 
-*********** **Call for Participation** ***********
+*********** **Call for Contributions** ***********
 
 **Topic: Security in Geospatial Products and Services** :closed_lock_with_key:
 
