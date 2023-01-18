@@ -11,8 +11,9 @@ _In this workshop, we would like to showcase some examples of security practises
 
 _If you would like to present a 40 mins workshop/tutorial about this topic, please get in touch by [✉️](mailto:devrel@ogc.org)._
 
+<!-- ![handshake](https://user-images.githubusercontent.com/1038897/213152050-ea9ec894-6acd-4951-9b34-95971a2d999c.jpeg =250x) -->
 
-![handshake](https://user-images.githubusercontent.com/1038897/213152050-ea9ec894-6acd-4951-9b34-95971a2d999c.jpeg =250x)
+<img src="https://user-images.githubusercontent.com/1038897/213152050-ea9ec894-6acd-4951-9b34-95971a2d999c.jpeg" width=50% height=50%>
 
 **When: [Tuesday 21<sup>th</sup> February 2023 from 14:20 to 18:00 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=21&month=2&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236&iv=0))**
 
