@@ -28,7 +28,7 @@ Developer workshop # | Venue | Date | Page
 121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-121-Member-Meeting)
 123 | Hybrid | 17<sup>th</sup> June 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-123-Member-Meeting)
 124 | Hybrid | 4<sup>th</sup> October 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-124-Member-Meeting)
-125 | Hybrid | 21<sup>th</sup> February 2023 | [Developer Workshop][https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-125-Member-Meeting)]
+125 | Hybrid | 21<sup>th</sup> February 2023 | [Developer Workshop][https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-125-Member-Meeting)
 
 
 ### Outreach Days :mega:
