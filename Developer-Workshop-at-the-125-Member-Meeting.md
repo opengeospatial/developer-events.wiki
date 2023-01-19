@@ -24,19 +24,17 @@ The workshop will be **hybrid** and will take place at the main venue of the mem
 
 Register at https://ogcmeet.org
 
-<!-- The workshop will provide an overview of resources for developers interested in OGC standards and candidate standards. The resources include dedicated websites, e-learning modules and compliance tests. -->
-
 ## Agenda:
 
 Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/cet)
 
-TBA
-<!-- * **13:30 - 13:45** Welcome Remarks (OGC)
+* **12:20 - 14:35** Welcome Remarks (OGC)
 
-* **13:45 - 14:25** New Developer Resources at Ordnance Survey (Michael Gordon)
+* **14:35 - 15:15** How to activate and use the OpenAPI security when using the ZOO-Project (Gérald Fenoy)
 
-* **14:25 - 15:00** Building and Installing TEAM Engine for Testing Compliance to OGC Standards (Gobe Hobona)
+More to be added soon!
 
+<!-- 
 * **15:00 - 15:30** Break
 
 * **15:30 - 16:10** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
