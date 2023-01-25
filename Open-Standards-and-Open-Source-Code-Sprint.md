@@ -2,7 +2,7 @@
 
 ## Hosted by:
 
-[[/images/open-logos.png|width=800px|logos]]
+[[/images/open-logos.png|width=400px|logos]]
 
 ## Call for Sponsors
 
