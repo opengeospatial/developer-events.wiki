@@ -33,7 +33,7 @@ The code sprint will be held on CEST/UTC+2 (Central European Summer Time). You c
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-04-25 || **Day #1: Kick-Off**
-| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Sponsors | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:35 | Overview and Sprint Goals for participating OGC standards working groups | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:55 - 10:15 | Overview and Sprint Goals for Apache projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -41,17 +41,17 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 16:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 16:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-03-09 || **Day #2**
+2023-04-26 || **Day #2**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Stand-up & demos [audio1](https://portal.ogc.org/files/?artifact_id=100614)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 16:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 13:00 - 16:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-03-10 || **Day #3: Final Day**
+2022-04-27 || **Day #3: Final Day**
 | | 07:00 - 09:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Stand-up & demos [audio](https://portal.ogc.org/files/?artifact_id=100617) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 15:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:00 | Issues & concerns | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -126,12 +126,14 @@ TBA
 
 What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2022 joint code sprint?
 
-Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/2).
+Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/45).
 
 ## Mentor streams
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
 
+
+TBA
 
 <!-- ### How-to access OGC API - Records from QGIS
 
