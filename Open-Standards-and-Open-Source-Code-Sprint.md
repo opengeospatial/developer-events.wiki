@@ -4,7 +4,7 @@
 
 [[/images/open-logos.png|width=400px|logos]]
 
-## Call for Sponsors
+## Call for Sponsors :mega:
 
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Organizations interested in sponsoring the Code Sprint should contact the [OGC Standards Program](mailto:standards-team@ogc.org) and [OSGeo point of contact](mailto:tzotsos@osgeo.org).
 
