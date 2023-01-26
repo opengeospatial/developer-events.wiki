@@ -81,9 +81,9 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 Feel free to use [Jitsi](https://meet.jit.si/) (or another platform) for the meetings, provided the link is stated in the agenda.
 
-## Organizers:
+<!-- ## Organizers:
 
-This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC), the [Open Source Geospatial Foundation](https://www.osgeo.org/) (OSGeo), the [Apache Software Foundation](https://www.apache.org/) (ASF) and [Camptocamp](https://www.camptocamp.com/en).
+This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC), the [Open Source Geospatial Foundation](https://www.osgeo.org/) (OSGeo), the [Apache Software Foundation](https://www.apache.org/) (ASF) and [Camptocamp](https://www.camptocamp.com/en). -->
 
 ### Initiative Manager:
 
