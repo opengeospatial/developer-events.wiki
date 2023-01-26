@@ -1,8 +1,12 @@
 # 3<sup>nd</sup> Open Standards and Open Source Code Sprint
 
+## Organized by:
+
+[[/images/ogc_osgeo_asf_logos.png|width=400px|logos]]
+
 ## Hosted by:
 
-[[/images/open-logos.png|width=400px|logos]]
+[[/images/camptocamp.png|width=200px|logos]]
 
 ## Call for Sponsors :mega:
 
