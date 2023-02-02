@@ -1,5 +1,3 @@
-# 3<sup>rd</sup> Edition
-
 ## Organized by:
 
 [[/images/ogc_osgeo_asf_logos.png|width=400px|logos]]
