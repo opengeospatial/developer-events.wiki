@@ -32,6 +32,8 @@ Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/ce
 
 * **14:35 - 15:15** How to activate and use the OpenAPI security when using the ZOO-Project (Gérald Fenoy)
 
+<!-- * **15:15 - 15:55** Implementing zero-knowledge encryption for GeoJSON (jonathan Wagner) -->
+
 More to be added soon!
 
 <!-- 
