@@ -1,4 +1,4 @@
-# 3<sup>nd</sup> Open Standards and Open Source Software Code Sprint
+# 3<sup>rd</sup> Edition
 
 ## Organized by:
 
