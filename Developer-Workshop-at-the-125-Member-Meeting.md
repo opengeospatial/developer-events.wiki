@@ -28,11 +28,15 @@ Register at https://ogcmeet.org
 
 Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/cet)
 
-* **12:20 - 14:35** Welcome Remarks (OGC)
+* **14:20 - 14:35** Welcome Remarks (OGC)
 
 * **14:35 - 15:15** How to activate and use the OpenAPI security when using the ZOO-Project (Gérald Fenoy)
 
-<!-- * **15:15 - 15:55** Implementing zero-knowledge encryption for GeoJSON (jonathan Wagner) -->
+* **15:15 - 15:55** How to secure pygeoapi and streamline protected OGC APIs (Francesco Bartoli and Antonio Cerciello)
+
+<!-- * **15:55 - 15:35** Implementing zero-knowledge encryption for GeoJSON (jonathan Wagner) -->
+
+* **15:40 - 16:10** Break
 
 More to be added soon!
 
