@@ -38,7 +38,7 @@ Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/ce
 
 * **15:40 - 16:10** Break
 
-More to be added soon!
+* **16:10 - 16:50**  How data integrity is addressed in the STAplus best practices (Andreas Matheus)
 
 <!-- 
 * **15:00 - 15:30** Break
