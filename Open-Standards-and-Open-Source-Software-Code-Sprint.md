@@ -16,7 +16,7 @@
 </td>
 </table>
 
-Catering sponsored by [HEIG-VD (School of Engineering and Management)(https://heig-vd.ch/en/about-us), [EPFL](https://www.epfl.ch/en/), [University of Lausanne](https://www.unil.ch/central/en/home.html), [State of Neuchâtel](https://www.ne.ch/), [State of Vaud](https://www.vd.ch/), and [Camptocamp](https://www.camptocamp.com/en).
+Catering sponsored by [HEIG-VD (School of Engineering and Management)](https://heig-vd.ch/en/about-us), [EPFL](https://www.epfl.ch/en/), [University of Lausanne](https://www.unil.ch/central/en/home.html), [State of Neuchâtel](https://www.ne.ch/), [State of Vaud](https://www.vd.ch/), and [Camptocamp](https://www.camptocamp.com/en).
 
 ## Call for Sponsors :mega:
 
