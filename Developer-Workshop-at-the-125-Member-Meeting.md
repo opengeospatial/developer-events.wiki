@@ -7,14 +7,7 @@
 
 _OGC standards generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
 
-_In this workshop, we would like to showcase some examples of security practises around geospatial products and services. These could include, for instance: frameworks for identity access and management or data centric security. We would also like to extend the scope of the workshop to include those aspects of security which are inherently geospatial (e.g.: geofencing, location trust)._
-
-_If you would like to present a 40 mins workshop/tutorial about this topic, please get in touch by [✉️](mailto:devrel@ogc.org)._
-
-<!-- ![handshake](https://user-images.githubusercontent.com/1038897/213152050-ea9ec894-6acd-4951-9b34-95971a2d999c.jpeg =250x) -->
-
-<img src="https://user-images.githubusercontent.com/1038897/213152050-ea9ec894-6acd-4951-9b34-95971a2d999c.jpeg" title="Image generated with DALL.E 2 :https://openai.com/dall-e-2/
-" width=50% height=50%>
+_In this workshop, we will showcase some examples of security practises around geospatial products and services. We will also see an example of how data integrity can be addressed, at the data model level.
 
 **When: [Tuesday 21<sup>th</sup> February 2023 from 14:20 to 18:00 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=21&month=2&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236&iv=0)**
 
@@ -39,6 +32,8 @@ Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/ce
 * **15:40 - 16:10** Break
 
 * **16:10 - 16:50**  How data integrity is addressed in the STAplus best practices (Andreas Matheus)
+
+* **16:50 - 17:15** Discussion & Wrap up 
 
 <!-- 
 * **15:00 - 15:30** Break
