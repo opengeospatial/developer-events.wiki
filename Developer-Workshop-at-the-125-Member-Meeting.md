@@ -1,15 +1,13 @@
 # Developer Workshop
 ## at the 125<sup>th</sup> OGC Member Meeting, February 2022
 
-*********** **Call for Contributions** ***********
-
 **Topic: Security in Geospatial** :closed_lock_with_key:
 
 _OGC standards generally do not include security related aspects, leaving up to the implementers to leverage IT mainstream practises, to secure their products and services._
 
 _In this workshop, we will showcase some examples of security practises around geospatial products and services. We will also see an example of how data integrity can be addressed, at the data model level.
 
-**When: [Tuesday 21<sup>th</sup> February 2023 from 14:20 to 18:00 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=21&month=2&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236&iv=0)**
+**When: [Tuesday 21<sup>th</sup> February 2023 from 14:20 to 17:15 CET](https://www.timeanddate.com/worldclock/meetingtime.html?day=21&month=2&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=236&iv=0)**
 
 **Where:** 
 
