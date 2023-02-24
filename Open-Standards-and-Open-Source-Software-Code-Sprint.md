@@ -138,6 +138,7 @@ TBA
 * pygeoapi
 * pycsw
 * other Geopython: OWSLib, pygeometa
+* GeoNetwork
 <!-- * QGIS (MetaSearch component)
 * ZOO-Project
 * pgRouting
@@ -147,6 +148,12 @@ TBA
 ## Which Apache projects are going to participate?
 
 * Apache SIS
+* Baremaps
+* More to be added!!
+
+## Which Geospatial FOSS projects are going to participate?
+
+* MapLibre
 * More to be added!!
 
 ## Collaborate activities
