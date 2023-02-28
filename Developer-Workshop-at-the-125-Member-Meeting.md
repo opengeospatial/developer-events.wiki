@@ -33,12 +33,8 @@ Times in [CET (Central European Time)](https://www.timeanddate.com/time/zones/ce
 
 * **16:50 - 17:15** Discussion & Wrap up 
 
-<!-- 
-* **15:00 - 15:30** Break
+## Recordings:
 
-* **15:30 - 16:10** OGC tools to support using standardised data models with OGC-API Features (Rob Atkinson and Alejandro Villar)
+[Part 1 - up to the break](https://portal.ogc.org/files/?artifact_id=104126)
 
-* **16:10 - 16:50** Overview of New Developer Resources at OGC (Joana Simoes)
-
-* **16:50 - 17:00** Discussion and Close (OGC)
- -->
+[Part 2](https://portal.ogc.org/files/?artifact_id=104127)
