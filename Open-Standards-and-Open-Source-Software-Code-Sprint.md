@@ -121,7 +121,8 @@ TBA
 * GeoAPI SWG (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
 * OGC API - Features, breakout room https://meet.jit.si/OGC-API-Features
 * OGC API - Environmental Data Retrieval, breakout room https://meet.jit.si/OGC-API-EDR
-<!-- * OGC API - Processes, breakout room https://meet.jit.si/OGC-API-Processes
+* OGC API - Processes, breakout room https://meet.jit.si/OGC-API-Processes
+<!-- 
 * OGC API - Common, breakout room https://meet.jit.si/OGC-API-Common
 * OGC API - Coverages, breakout room https://meet.jit.si/OGC-API-Coverages
 * OGC API - Maps, breakout room https://meet.jit.si/OGC-API-Tiles (shared)
@@ -139,8 +140,8 @@ TBA
 * pycsw
 * other Geopython: OWSLib, pygeometa
 * GeoNetwork
-<!-- * QGIS (MetaSearch component)
 * ZOO-Project
+<!-- * QGIS (MetaSearch component)
 * pgRouting
 * GeoTools -->
 * More to be added!!
