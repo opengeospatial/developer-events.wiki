@@ -53,7 +53,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:55 - 10:15 | Overview and Sprint Goals for Apache projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:15 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
- | 10:30 - 11:30 | 5-minute introduction per project or working group | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 11:30 | 5-minute introduction per project or working group | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
