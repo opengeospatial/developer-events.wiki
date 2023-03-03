@@ -1,12 +1,12 @@
-## Organized by:
+## Organized by
 
 [[/images/ogc_osgeo_asf_logos.png|width=400px|logos]]
 
-## Hosted by:
+## Hosted by
 
 [[/images/camptocamp.png|width=200px|logos]]
 
-## Sponsored by:
+## Sponsored by
 <table>
 <tr style="background-color:#FFFFFF">
 <td>
@@ -93,15 +93,15 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 Feel free to use [Jitsi](https://meet.jit.si/) (or another platform) for the meetings, provided the link is stated in the agenda.
 
-<!-- ## Organizers:
+<!-- ## Organizers
 
 This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC), the [Open Source Geospatial Foundation](https://www.osgeo.org/) (OSGeo), the [Apache Software Foundation](https://www.apache.org/) (ASF) and [Camptocamp](https://www.camptocamp.com/en). -->
 
-### Initiative Manager:
+### Initiative Manager
 
 Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
 
-### Organising Committee:
+### Organising Committee
 
 Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Brian Proffit (ASF), Martin Desruisseaux (ASF) and Emmanuel Belo (Camptocamp).
 
