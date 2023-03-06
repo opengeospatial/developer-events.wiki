@@ -142,15 +142,14 @@ TBA
 * other Geopython: OWSLib, pygeometa
 * GeoNetwork
 * ZOO-Project
-<!-- * QGIS (MetaSearch component)
-* pgRouting
-* GeoTools -->
+* GeoStyler
 * More to be added!!
 
 ## Which Apache projects are going to participate?
 
 * Apache SIS
 * Baremaps
+* Apache Superset, contact Jan Suleiman (suleiman at terrestris.de)
 * More to be added!!
 
 ## Which Geospatial FOSS projects are going to participate?
