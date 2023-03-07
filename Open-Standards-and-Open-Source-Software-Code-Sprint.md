@@ -12,7 +12,7 @@
 <td>
 <span style="color:black;font-weight:bold">Gold-level Sponsor</span>
 
-[<img src="https://opengeospatial.github.io/developer-website/images/logo-os.png" width="200"/>](https://www.ordnancesurvey.co.uk/)
+[<img src="https://developer.ogc.org/sprints/20/assets/img/logos/os.svg" width="200"/>](https://www.ordnancesurvey.co.uk/)
 </td>
 </table>
 
