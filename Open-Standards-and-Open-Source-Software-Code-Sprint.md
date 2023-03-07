@@ -163,6 +163,12 @@ What activities or tasks might OSGeo and Apache projects work on together with O
 
 Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/45).
 
+## Related Events
+
+The [QGIS Contributor Meeting](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch) will take place the weekend before the code sprint, in  's-Hertogenbosch, The Netherlands. The schiphol airport, in the Netherlands is only a 90 minute flight from Geneva.
+
+If you are interested in improving the support to standards in QGIS, this hackfest could be a good preparation for the code sprint. On Friday, there will be a session about this topic: please check out the [event's agenda](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch#friday-sessions) for more details.
+
 ## Mentor streams
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
