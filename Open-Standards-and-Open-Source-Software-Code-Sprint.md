@@ -142,6 +142,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * GeoNetwork
 * ZOO-Project
 * GeoStyler
+* Geoserver
 * More to be added!!
 
 ## Which Apache projects are going to participate?
