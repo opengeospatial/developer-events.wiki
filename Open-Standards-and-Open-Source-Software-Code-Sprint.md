@@ -118,20 +118,16 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Which OGC standards working groups are going to participate?
 
 <!-- * CRS SWG (GGXF), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared) -->
-* GeoAPI SWG (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
-* OGC API - Features, breakout room https://meet.jit.si/OGC-API-Features
-* OGC API - Environmental Data Retrieval, breakout room https://meet.jit.si/OGC-API-EDR
-* OGC API - Processes, breakout room https://meet.jit.si/OGC-API-Processes
-<!-- 
-* OGC API - Common, breakout room https://meet.jit.si/OGC-API-Common
-* OGC API - Coverages, breakout room https://meet.jit.si/OGC-API-Coverages
-* OGC API - Maps, breakout room https://meet.jit.si/OGC-API-Tiles (shared)
-* OGC API - Tiles, breakout room https://meet.jit.si/OGC-API-Tiles (shared)
-* OGC API - Styles, breakout room https://meet.jit.si/OGC-API-Styles
-* OGC API - Records, breakout room https://meet.jit.si/OGC-API-Records
-* OGC API - Routes, breakout room https://meet.jit.si/OGC-API-Routes
-* OGC API - Discrete Global Grid Systems, breakout room https://meet.jit.si/OGC-API-DGGS
-* OGC API - Moving Features, breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
+* [GeoAPI SWG](https://github.com/opengeospatial/geoapi) (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
+* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://meet.jit.si/OGC-API-Features
+* [OGC API - Environmental Data Retrieval](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval), breakout room https://meet.jit.si/OGC-API-EDR
+* [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://meet.jit.si/OGC-API-Processes
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology), breakout room https://meet.jit.si/OGC-Styles-Symbology <!-- * [OGC API - Common](https://github.com/opengeospatial/ogcapi-common), breakout room https://meet.jit.si/OGC-API-Common -->
+* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages), breakout room https://meet.jit.si/OGC-API-Coverages
+* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
+* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
+* [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://meet.jit.si/OGC-API-Styles <!-- * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records * [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), breakout room https://meet.jit.si/OGC-API-Routes -->
+* [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://meet.jit.si/OGC-API-DGGS <!-- * [OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
 * More to be added!!
 
 ## Which OSGeo projects are going to participate?
