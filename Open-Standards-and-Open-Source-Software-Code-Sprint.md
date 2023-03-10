@@ -152,6 +152,8 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * MapLibre. Contact: Oliver Wipfli ([@wipfli](https://github.com/wipfli), oliver.wipfli@leichteralsluft.ch)
 
+* OL-Cesium. Contact: Guillaume Beraudo ([@gberaudo](https://github/gberaudo), guillaume.beraudo@camptocamp.com)
+
 * More to be added!!
 
 ## Collaborate activities
