@@ -139,6 +139,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * ZOO-Project
 * GeoStyler
 * Geoserver
+* OpenLayers
 * More to be added!!
 
 ## Which Apache projects are going to participate?
