@@ -76,7 +76,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2022-04-27 || **Day #3: Final Day**
+2023-04-27 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -160,7 +160,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Collaborate activities
 
-What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2022 joint code sprint?
+What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2023 joint code sprint?
 
 Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/45).
 
