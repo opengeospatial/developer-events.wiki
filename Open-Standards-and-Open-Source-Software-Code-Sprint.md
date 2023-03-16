@@ -31,7 +31,7 @@ This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candi
 
 The code sprint will take place from 25<sup>th</sup> to 27<sup>th</sup> of April, 2023.
 
-The meeting will be **hybrid** and will take place at the [Camptocamp offices (near Geneva, Switzerland)](https://www.camptocamp.com/en) and at the **OGC events discord server**.
+The meeting will be **hybrid** and will take place at the [Camptocamp offices (near Geneva, Switzerland)](https://www.camptocamp.com/en) and at the **OGC events discord server**. You can find [here](https://github.com/opengeospatial/dev-ogc-org-sprint-landing-20/files/10991433/HotelsLausanne.pdf) a list of recommended hotels.
 
 [<img src="./images/osm-camptocamp.png" width="60%"/>](https://www.openstreetmap.org/way/977563755)
 
