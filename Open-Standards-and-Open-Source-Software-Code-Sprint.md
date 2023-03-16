@@ -120,6 +120,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 <!-- * CRS SWG (GGXF), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared) -->
 * [GeoAPI SWG](https://github.com/opengeospatial/geoapi) (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://meet.jit.si/OGC-API-Features
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records
 * [OGC API - Environmental Data Retrieval](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval), breakout room https://meet.jit.si/OGC-API-EDR
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://meet.jit.si/OGC-API-Processes
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology), breakout room https://meet.jit.si/OGC-Styles-Symbology <!-- * [OGC API - Common](https://github.com/opengeospatial/ogcapi-common), breakout room https://meet.jit.si/OGC-API-Common -->
