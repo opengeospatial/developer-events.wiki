@@ -53,7 +53,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:55 - 10:15 | Overview and Sprint Goals for Apache projects | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:15 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 11:30 | 5-minute introduction per project or working group | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
@@ -163,6 +163,12 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2022 joint code sprint?
 
 Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/45).
+
+## Project and Working Group Pitches
+
+At the end the welcome session on the first day, we will give projects and working groups the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow.  
+
+* Some project, some name.
 
 ## Mentor streams
 
