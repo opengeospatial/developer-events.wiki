@@ -179,7 +179,9 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * geOrchestra - Mentor: François Van Der Biest ([@fvanderbiest](https://github.com/fvanderbiest), francois.vanderbiest@camptocamp.com)
 * Apache Superset - Mentor: Jan Suleiman
 
-TBA
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
 
 ## Related Events
 
