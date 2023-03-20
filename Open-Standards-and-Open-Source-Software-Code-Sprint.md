@@ -156,6 +156,8 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * OL-Cesium. Contact: Guillaume Beraudo ([@gberaudo](https://github/gberaudo), guillaume.beraudo@camptocamp.com)
 
+* GeoNetwork/geonetwork-ui. Contact: Florent Gravin ([@fgravin](https://github/fgravin), florent.gravin@camptocamp.com)
+
 * More to be added!!
 
 ## Collaborate activities
