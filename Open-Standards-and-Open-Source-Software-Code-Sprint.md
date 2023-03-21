@@ -158,6 +158,8 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * GeoNetwork/geonetwork-ui. Contact: Florent Gravin ([@fgravin](https://github/fgravin), florent.gravin@camptocamp.com)
 
+* geOrchestra. Contact: François Van Der Biest ([@fvanderbiest](https://github/fvanderbiest), francois.vanderbiest@camptocamp.com)
+
 * More to be added!!
 
 ## Collaborate activities
