@@ -137,10 +137,14 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * pycsw
 * other Geopython: OWSLib, pygeometa
 * GeoNetwork
+* geOrchestra
 * ZOO-Project
 * GeoStyler
 * Geoserver
 * OpenLayers
+* Maplibre
+* Apache Baremaps
+* Apache Superset
 * More to be added!!
 
 ## Which Apache projects are going to participate?
