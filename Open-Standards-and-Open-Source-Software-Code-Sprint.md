@@ -141,7 +141,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * ZOO-Project
 * GeoStyler
 * Geoserver
-* OpenLayers
+* OpenLayers / OL-Cesium
 * Maplibre
 * Apache Baremaps
 * Apache Superset
@@ -159,6 +159,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * MapLibre. Contact: Oliver Wipfli ([@wipfli](https://github.com/wipfli), oliver.wipfli@leichteralsluft.ch)
 
 * OL-Cesium. Contact: Guillaume Beraudo ([@gberaudo](https://github/gberaudo), guillaume.beraudo@camptocamp.com)
+See https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023 for details
 
 * GeoNetwork/geonetwork-ui. Contact: Florent Gravin ([@fgravin](https://github/fgravin), florent.gravin@camptocamp.com)
 
@@ -177,6 +178,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 At the end the welcome session on the first day, we will give projects and working groups the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow.  
 
 * Some project, some name.
+* OL-Cesium, Guillaume Beraudo
 
 ## Mentor streams
 
