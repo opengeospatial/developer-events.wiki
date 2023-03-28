@@ -137,10 +137,14 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * pycsw
 * other Geopython: OWSLib, pygeometa
 * GeoNetwork
+* geOrchestra
 * ZOO-Project
 * GeoStyler
 * Geoserver
-* OpenLayers
+* OpenLayers / [OL-Cesium](https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023)
+* Maplibre
+* Apache Baremaps
+* Apache Superset
 * More to be added!!
 
 ## Which Apache projects are going to participate?
@@ -155,6 +159,11 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * MapLibre. Contact: Oliver Wipfli ([@wipfli](https://github.com/wipfli), oliver.wipfli@leichteralsluft.ch)
 
 * OL-Cesium. Contact: Guillaume Beraudo ([@gberaudo](https://github/gberaudo), guillaume.beraudo@camptocamp.com)
+See https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023 for details
+
+* GeoNetwork/geonetwork-ui. Contact: Florent Gravin ([@fgravin](https://github/fgravin), florent.gravin@camptocamp.com)
+
+* [geOrchestra](https://www.georchestra.org/). Contact: François Van Der Biest ([@fvanderbiest](https://github/fvanderbiest), francois.vanderbiest@camptocamp.com)
 
 * More to be added!!
 
@@ -169,6 +178,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 At the end the welcome session on the first day, we will give projects and working groups the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow.  
 
 * Some project, some name.
+* OL-Cesium, Guillaume Beraudo
 
 ## Mentor streams
 
@@ -178,6 +188,11 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * OL-Cesium - Mentor: Guillaume Beraudo ([@gberaudo](https://github.com/gberaudo), guillaume.beraudo@camptocamp.com)
 * geOrchestra - Mentor: François Van Der Biest ([@fvanderbiest](https://github.com/fvanderbiest), francois.vanderbiest@camptocamp.com)
 * Apache Superset - Mentor: Jan Suleiman
+* GeoNetwork - Mentor: Florent Gravin ([@fgravin](https://github.com/fgravin), florent.gravin@camptocamp.com)
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
 
 ###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
 
@@ -204,7 +219,6 @@ Stream leader: Andreas Matheus
 
 **Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
  -->
-
 
 ## Related Events
 
