@@ -179,7 +179,32 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * geOrchestra - Mentor: François Van Der Biest ([@fvanderbiest](https://github.com/fvanderbiest), francois.vanderbiest@camptocamp.com)
 * Apache Superset - Mentor: Jan Suleiman
 
-TBA
+###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
+
+In this tutorial will learn how to request access decisions (including advice or obligation) on spatio-temporal conditions. For example, “Can Alice see the tiles from layer ‘frogs’ at location 47,11”?
+
+Technologies: Java for the server implementation, any programming language for the client that can (un)serialize JSON
+
+Requirements: A basic understanding of OGC API Tiles is recommended.
+
+Stream leader: Andreas Matheus
+
+**Proposed schedule:** [25<sup>th</sup> of April, 13:30 - 14:30 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+<!-- 
+###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
+
+In this tutorial will learn how to request access decisions (including advice or obligation) on spatio-temporal conditions. For example, “Can Alice see the tiles from layer ‘frogs’ at location 47,11”?
+
+Technologies: Java for the server implementation, any programming language for the client that can (un)serialize JSON
+
+Requirements: A basic understanding of OGC API Tiles is recommended.
+
+Stream leader: Andreas Matheus
+
+**Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+ -->
+
 
 ## Related Events
 
@@ -187,22 +212,8 @@ The [QGIS Contributor Meeting](https://github.com/qgis/QGIS/wiki/25th-Contributo
 
 If you are interested in improving the support to standards in QGIS, this hackfest could be a good preparation for the code sprint. On Friday, there will be a session about this topic: please check out the [event's agenda](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch#friday-sessions) for more details.
 
-<!-- ### How-to access OGC API - Records from QGIS
 
-This tutorial will cover how to discover data which is catalogued with the OGC API - Records standard, using the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest version of QGIS (no plugins needed).
-
-![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
-
-Technologies: QGIS, pygeoapi, pycsw, pygeometa
-
-Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
-
-Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
-
-**Proposed schedule:** [8<sup>th</sup> of March, 13:30 - 14:10 EST (New York Time)](https://www.timeanddate.com/worldclock/meetingtime.html?day=8&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
-
-
-### Testing implementations of OGC API - Features for Compliance to the Standard
+<!-- ### Testing implementations of OGC API - Features for Compliance to the Standard
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Features standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
