@@ -180,7 +180,6 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 At the end the welcome session on the first day, we will give projects and working groups the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow.  
 
-* Some project, some name.
 * OL-Cesium, Guillaume Beraudo
 * OGC Indoor GML, Ki-Joune Li
   
