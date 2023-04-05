@@ -44,6 +44,7 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 ## Schedule
 
 The code sprint will be held on CEST/UTC+2 (Central European Summer Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams). 
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
@@ -57,7 +58,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 14:45 - 15:45 | OGC IndoorGML - making indoor maps in OGC IndoorGML and its applications | [#Jitsi Room](tba)
+<!-- | | 14:45 - 15:45 | OGC IndoorGML - making indoor maps in OGC IndoorGML and its applications | [#Jitsi Room](tba) -->
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 17:00 - 18:00 | Early dinner | 🍜
@@ -130,7 +131,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
 * [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://meet.jit.si/OGC-API-Styles <!-- * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records * [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), breakout room https://meet.jit.si/OGC-API-Routes -->
 * [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://meet.jit.si/OGC-API-DGGS <!-- * [OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
-* [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room (to be announced) 
+* [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room https://meet.jit.si/OGC-Indoor-GML
 * More to be added!!
 
 ## Which OSGeo projects are going to participate?
@@ -181,7 +182,8 @@ At the end the welcome session on the first day, we will give projects and worki
 
 * Some project, some name.
 * OL-Cesium, Guillaume Beraudo
-
+* OGC Indoor GML, Ki-Joune Li
+  
 ## Mentor streams
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below.
