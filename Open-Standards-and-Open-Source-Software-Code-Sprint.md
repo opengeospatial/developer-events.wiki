@@ -57,6 +57,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
+| | 14:45 - 15:45 | OGC IndoorGML - making indoor maps in OGC IndoorGML and its applications | [#Jitsi Room](tba)
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 17:00 - 18:00 | Early dinner | 🍜
@@ -129,6 +130,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
 * [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://meet.jit.si/OGC-API-Styles <!-- * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records * [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), breakout room https://meet.jit.si/OGC-API-Routes -->
 * [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://meet.jit.si/OGC-API-DGGS <!-- * [OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
+* [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room (to be announced) 
 * More to be added!!
 
 ## Which OSGeo projects are going to participate?
@@ -205,6 +207,18 @@ Requirements: A basic understanding of OGC API Tiles is recommended.
 Stream leader: Andreas Matheus
 
 **Proposed schedule:** [25<sup>th</sup> of April, 13:30 - 14:30 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+###  OGC IndoorGML – Making Indoor Maps in IndoorGML and its Applications
+
+OGC IndoorGML, an OGC standard for indoor spatial information, has been published to meet the demands for indoor maps and its applications. This OGC sprint will provide a general understanding on OGC IndoorGML and practical tutorial on how to make IndoorGML data and apply it to real applications. A hands-on for building IndoorGML data from floorplan will be included with open source software tools. At the end of the OGC sprint, we will also discuss future challenges for promoting IndoorGML, particularly from the viewpoints of open source software tools.  
+
+Technologies: Javascript and XML (or GML)
+
+Requirements: A basic understanding of OGC GML and spatial data models
+
+Stream leader: Ki-Joune Li (e-mail: lik@pnu.edu)
+
+**Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=IndoorGML+Sprint&iso=20230425T1445&p1=87&ah=1)
 
 <!-- 
 ###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
