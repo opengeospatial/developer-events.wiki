@@ -1,1 +1,103 @@
-TODO
+## Organized by
+
+[[/images/Blue_Horizontal_Lockup.png|width=400px|logos]]
+
+## Hosted by
+
+[[/images/nga-logo.png|width=200px|logos]]
+
+## Call for Sponsors :mega:
+
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for 
+more information about sponsorship packages.
+
+## Topics
+
+The code sprint will focus on the following standards and specifications:
+* [OGC API - Tiles](https://ogcapi.ogc.org/tiles/) defines building blocks for creating Web APIs that support the retrieval of geospatial information as tiles.
+* [OGC API - Maps](https://ogcapi.ogc.org/maps/) describes an API that can serve spatially referenced and dynamically rendered electronic maps.
+* [Changesets API](https://docs.ogc.org/per/19-070.html) that is based on Testbed-15 outcomes and provides the foundation for a 'Transactional Tiles API Extension' for OGC API – Tiles.
+* [Vector Tiles Extension to GeoPackage](https://docs.ogc.org/per/18-101.html#_geopackage_tiled_feature_data_extensions_informative) that describes a prototype extension of the OGC GeoPackage Standard to support the use of vector tiles technology
+* [Variable Width Tile Matrix](https://docs.ogc.org/is/17-083r4/17-083r4.html#variable-matrixwidth-tile-matrix)is a grid suited for the whole globe, that keeps the data in a geographic coordinate reference system.
+* [OGC Web Map Tile Service (WMTS)](https://portal.ogc.org/files/?artifact_id=35326) defines a web service that can serve map tiles of spatially referenced data using tile images with predefined content, extent, and resolution. Developers of implementations of the OGC WMTS Standard, [DGIWG WMTS profile](https://portal.dgiwg.org/files/68271), and the [NSG WMTS profile](https://nsgreg.nga.mil/doc/view?i=5419) are encouraged to attend.
+  
+If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+
+## Period and location
+
+The code sprint will run from 12<sup>th</sup> to 14<sup>th</sup> of June, 2023, in an **hybrid** format.
+
+The in-person component of the meeting will take place at the [Moonshot labs of the National Geospatial-Intelligence Agency (St. Louis, MO, US)](https://www.nga.mil/resources/Moonshot_Labs.html) 
+
+Moonshot Labs
+911 Washington Avenue, Suite 300
+St. Louis, MO 63101
+United States of America
+
+[<img src="./images/osm-t-rex.png" width="60%"/>](https://www.openstreetmap.org/node/5218569853)
+
+Directions to venue (see T-Rex website): https://downtowntrex.org/contact/
+
+The virtual component of the code sprint will take place at the **OGC events discord server**. 
+
+Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+## Schedule
+
+The code sprint will be held on EDT (Eastern Daylight Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams). 
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|------------
+2023-06-12 || **Day #1: Kick-Off**
+| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 | Overview and Sprint Goals for OGC API - Tiles | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:45 | Overview and Sprint Goals for OGC API - Maps | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 | Overview and Sprint Goals for Changesets API | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:15 | Overview and Sprint Goals for Vector Tiles Extension to GeoPackage| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:15 - 10:30 | Overview and Sprint Goals for Variable Width Tile Matrix | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 10:45 | Overview and Sprint Goals for OGC WMTS, DGIWG and NSG profiles | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:45 - 11:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 16:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:30 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2023-06-13 || **Day #2**
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 16:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:00 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2023-06-14 || **Day #3: Final Day**
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:00 | Lunch | 🍜
+| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/330744765)
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
+
+Feel free to use [Jitsi](https://meet.jit.si/) (or another platform) for the meetings, provided the link is stated in the agenda.
+
+### Initiative Manager
+
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
+
+### Organising Committee
+
+Gobe Hobona (OGC), Scott Simmons (OGC), Amanda Morgan (NGA) and Amy Youmans (US Army Geospatial Center).
+
+## Register
+
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/230612tiling_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
+
+## Mentor streams
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
