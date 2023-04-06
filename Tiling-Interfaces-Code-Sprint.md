@@ -58,7 +58,7 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
-## Schedule
+## Schedule :calendar:
 
 The code sprint will be held on EDT (Eastern Daylight Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams). 
@@ -107,9 +107,9 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 Gobe Hobona (OGC), Scott Simmons (OGC), Amanda Morgan (NGA) and Amy Youmans (US Army Geospatial Center).
 
-## Register
+## Register :memo:
 
 Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/230612tiling_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
-## Mentor streams
+## Mentor streams :mortar_board:
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
