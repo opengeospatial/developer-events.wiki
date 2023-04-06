@@ -1,10 +1,10 @@
 ## Organized by
 
-[[/images/Blue_Horizontal_Lockup.png|height=100px|logos]]
+[[/images/Blue_Horizontal_Lockup.png|height=80px|logos]]
 
 ## Hosted by
 
-[[/images/nga-logo.png|height=100px|logos]]
+[[/images/nga-logo.png|height=120px|logos]]
 
 ## Call for Sponsors :mega:
 
