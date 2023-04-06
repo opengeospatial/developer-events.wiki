@@ -6,7 +6,7 @@
         </td>
         <td>
             Hosted by:
-            <img src="/images/nga-logo.png" height="120px"/>
+            <img src="images/nga-logo.png" height="120px"/>
         </td>
     </tr>
 </table>
