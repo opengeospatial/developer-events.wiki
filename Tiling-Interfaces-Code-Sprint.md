@@ -5,10 +5,10 @@
   </tr>
     <tr>
         <td>
-            <img src="images/Blue_Horizontal_Lockup.png" height="80px"/>
+            <a href="https://www.ogc.org/"><img src="images/Blue_Horizontal_Lockup.png" height="80px"/></a>
         </td>
         <td>
-            <img src="images/nga-logo.png" height="120px"/>
+            <a href="https://www.nga.mil/"><img src="images/nga-logo.png" height="120px"/></a>
         </td>
     </tr>
 </table>
