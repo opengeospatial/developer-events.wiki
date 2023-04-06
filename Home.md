@@ -19,8 +19,7 @@ Code Sprint # | Venue | Date | Page
 [18](https://developer.ogc.org/sprints/18/) | Hybrid | 14<sup>th</sup>-16<sup>th</sup> September 2022| [Metadata Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Metadata-Code-Sprint)
 [19](https://developer.ogc.org/sprints/19/) | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
 [20](https://developer.ogc.org/sprints/20/) | Hybrid | 25<sup>th</sup>-27<sup>th</sup> April 2023| [Open Standards and Open Source Software Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
-[21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</
-sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
+[21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
 
 ### Developer Workshops :mortar_board:
 
