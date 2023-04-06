@@ -1,15 +1,12 @@
 <table>
     <tr>
         <td>
-        ## Organized by
-
-        [[/images/Blue_Horizontal_Lockup.png|height=80px|logos]]
+            Organized by:
+            <img src="images/Blue_Horizontal_Lockup.png" height="80px"/>
         </td>
         <td>
-            ## Hosted by
-
-            [[/images/nga-logo.png|height=120px|logos]]
-
+            Hosted by:
+            <img src="/images/nga-logo.png" height="120px"/>
         </td>
     </tr>
 </table>
