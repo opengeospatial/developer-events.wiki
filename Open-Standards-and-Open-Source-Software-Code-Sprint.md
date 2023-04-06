@@ -58,7 +58,6 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
-<!-- | | 14:45 - 15:45 | OGC IndoorGML - making indoor maps in OGC IndoorGML and its applications | [#Jitsi Room](tba) -->
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 17:00 - 18:00 | Early dinner | 🍜
