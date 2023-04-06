@@ -20,7 +20,7 @@
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for 
 more information about sponsorship packages.
 
-## Topics
+## Topics :books:
 
 The code sprint will focus on the following standards and specifications:
 * [OGC API - Tiles](https://ogcapi.ogc.org/tiles/) defines building blocks for creating Web APIs that support the retrieval of geospatial information as tiles.
@@ -32,16 +32,19 @@ The code sprint will focus on the following standards and specifications:
   
 If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
-## Period and location
+## Period and location :round_pushpin:
 
 The code sprint will run from 12<sup>th</sup> to 14<sup>th</sup> of June, 2023, in an **hybrid** format.
 
 The in-person component of the meeting will take place at the [Moonshot labs of the National Geospatial-Intelligence Agency (St. Louis, MO, US)](https://www.nga.mil/resources/Moonshot_Labs.html) 
 
-Moonshot Labs
-911 Washington Avenue, Suite 300
-St. Louis, MO 63101
-United States of America
+> Moonshot Labs
+
+> 911 Washington Avenue, Suite 300
+
+> St. Louis, MO 63101
+
+> United States of America
 
 [<img src="./images/osm-t-rex.png" width="60%"/>](https://www.openstreetmap.org/node/5218569853)
 
