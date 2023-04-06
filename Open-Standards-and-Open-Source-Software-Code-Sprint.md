@@ -272,8 +272,6 @@ Requirements: A basic understanding of web APIs and/or OGC Web services (OWS) is
 
 **Proposed schedule:** 9<sup>th</sup> of March, 10:00 - 10:40 EST (New York Time) - https://www.timeanddate.com/worldclock/meetingtime.html?day=9&month=3&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0 -->
 
-<!--
 ## Mentored projects
 
-In addition to the stream of tutorials, we will also offer some mentored projects. Please follow [this](https://github.com/opengeospatial/developer-events/wiki/2022-JOINT-OGC-OSGEO-ASF-CODE-SPRINT:---Mentored-Projects) link to learn more about them.
---!>
+In addition to the stream of tutorials, we will also offer some mentored projects. Please follow [this](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint:---Mentored-Projects) link to learn more about them.
