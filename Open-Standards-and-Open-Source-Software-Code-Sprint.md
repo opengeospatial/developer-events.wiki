@@ -191,6 +191,8 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * geOrchestra - Mentor: François Van Der Biest ([@fvanderbiest](https://github.com/fvanderbiest), francois.vanderbiest@camptocamp.com)
 * Apache Superset - Mentor: Jan Suleiman
 * GeoNetwork - Mentor: Florent Gravin ([@fgravin](https://github.com/fgravin), florent.gravin@camptocamp.com)
+* GeoAPI and GIGS tests - Mentor: Martin Desruisseaux
+* Apache SIS - Mentor: Martin Desruisseaux
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
