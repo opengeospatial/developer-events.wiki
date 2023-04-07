@@ -145,14 +145,12 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * Geoserver
 * OpenLayers / [OL-Cesium](https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023)
 * Maplibre
-* Apache Baremaps
-* Apache Superset
 * More to be added!!
 
 ## Which Apache projects are going to participate?
 
 * Apache SIS
-* Baremaps
+* Apache Baremaps
 * Apache Superset, contact Jan Suleiman (suleiman at terrestris.de)
 * More to be added!!
 
