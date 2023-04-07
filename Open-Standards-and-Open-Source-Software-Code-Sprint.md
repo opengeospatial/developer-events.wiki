@@ -179,6 +179,8 @@ At the end the welcome session on the first day, we will give projects and worki
 
 * OL-Cesium, Guillaume Beraudo
 * OGC Indoor GML, Ki-Joune Li
+* OGC GeoAPI, Martin Desruisseaux
+* Apache SIS, Martin Desruisseaux
   
 ## Mentor streams
 
