@@ -131,7 +131,6 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://meet.jit.si/OGC-API-Styles <!-- * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records * [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), breakout room https://meet.jit.si/OGC-API-Routes -->
 * [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://meet.jit.si/OGC-API-DGGS <!-- * [OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
 * [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room https://meet.jit.si/OGC-Indoor-GML
-* More to be added!!
 
 ## Which OSGeo projects are going to participate?
 
@@ -145,14 +144,12 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * Geoserver
 * OpenLayers / [OL-Cesium](https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023)
 * Maplibre
-* More to be added!!
 
 ## Which Apache projects are going to participate?
 
 * Apache SIS
 * Apache Baremaps
 * Apache Superset, contact Jan Suleiman (suleiman at terrestris.de)
-* More to be added!!
 
 ## Which Geospatial FOSS projects are going to participate?
 
