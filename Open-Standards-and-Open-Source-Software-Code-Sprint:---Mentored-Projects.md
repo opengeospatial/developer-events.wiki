@@ -23,11 +23,11 @@ Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
 # Update to MongoDB 6 on docker examples of pygeoapi
 
-This [docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) provides an example of how-to use [pygeoapi](https://pygeoapi.io/) with the [MongoDB](https://en.wikipedia.org/wiki/MongoDB) provider. The example still uses MongoDB 5.03, although Mongo 6 was released more than one year ago.
+[This](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) docker-composition provides an example of how-to use [pygeoapi](https://pygeoapi.io/) with the [MongoDB](https://en.wikipedia.org/wiki/MongoDB) provider. The example still uses MongoDB 5.03, although Mongo 6 was released more than one year ago.
 
-It would be useful to test if the example still works with mongo 6. If it does, we should upgrade the [tag of the docker image](https://github.com/geopython/pygeoapi/blob/master/docker/examples/mongo/docker-compose.yml#L56). If it doesn't, we should at least create [issue](https://github.com/geopython/pygeoapi/issues) to investigate it further.
+It would be useful to test if the example still works with mongo 6. If it does, we should upgrade the [tag of the docker image](https://github.com/geopython/pygeoapi/blob/master/docker/examples/mongo/docker-compose.yml#L56). If it doesn't, then we should at least create an [issue](https://github.com/geopython/pygeoapi/issues) to investigate it further.
 
-An issue for this project was created here(https://github.com/geopython/pygeoapi/issues/1211). If you plan to work on it, please assign yourself to the issue, so that others know you're working on it.
+An issue for this project was created [here](https://github.com/geopython/pygeoapi/issues/1211). If you plan to work on it, please assign yourself to the issue, so that others know you're working on it.
 
 When you're ready, you can [update the docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) with a Pull Request. The pygeoapi project thanks for your contribution!
 
