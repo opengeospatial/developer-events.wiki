@@ -228,19 +228,18 @@ Stream leader: Ki-Joune Li (e-mail: lik@pnu.edu)
 
 **Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=IndoorGML+Sprint&iso=20230425T1445&p1=87&ah=1)
 
-<!-- 
-###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
+###  How-to integrate the Apache SIS Library in your project
 
-In this tutorial will learn how to request access decisions (including advice or obligation) on spatio-temporal conditions. For example, “Can Alice see the tiles from layer ‘frogs’ at location 47,11”?
+TBA 
 
-Technologies: Java for the server implementation, any programming language for the client that can (un)serialize JSON
+Technologies: Java
 
-Requirements: A basic understanding of OGC API Tiles is recommended.
+Requirements: TBA
 
-Stream leader: Andreas Matheus
+Stream leader: Martin Desruisseaux
 
-**Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
- -->
+**Proposed schedule:** [25<sup>th</sup> of April, 16:00 - 17:00 CEST (UTC+2)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=IndoorGML+Sprint&iso=20230425T1445&p1=87&ah=1)
+
 
 ## Related Events
 
