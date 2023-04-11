@@ -17,7 +17,7 @@ If you want, [here](https://github.com/doublebyte1/features.byteroad.net) is ano
 
 When you're ready, you can [update the documentation](https://github.com/geopython/pygeoapi/blob/master/docs/source/data-publishing/ogcapi-features.rst) with a Pull Request. The pygeoapi project thanks for your contribution!
 
-Mentors for this project: @doublebyte1
+Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
 # GeoAPI and GIGS tests
 
