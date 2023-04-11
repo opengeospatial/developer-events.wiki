@@ -198,7 +198,8 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * GeoNetwork - Mentor: Florent Gravin ([@fgravin](https://github.com/fgravin), florent.gravin@camptocamp.com)
 * GeoAPI and GIGS tests - Mentor: Martin Desruisseaux
 * Apache SIS - Mentor: Martin Desruisseaux
-
+* pygeoapi - Mentor: Krishna Lodha ([@krishnaglodha](https://github.com/krishnaglodha))
+  
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
