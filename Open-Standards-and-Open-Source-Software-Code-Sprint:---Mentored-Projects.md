@@ -2,7 +2,7 @@ Please add here information about your proposed projects.
 
 # Improve documentation for the MongoDB provider on pygeoapi
 
- ![pygeoapi logo](https://pygeoapi.io//img/pygeoapi-logo.png)
+ <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="200"/>
 
 [pygeoapi](https://pygeoapi.io/) is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
 
