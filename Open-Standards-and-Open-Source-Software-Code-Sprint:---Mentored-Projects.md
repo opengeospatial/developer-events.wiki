@@ -1,6 +1,7 @@
 Please add here information about your proposed projects.
 
 <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="100"/>
+
 # Improve documentation for the MongoDB provider on pygeoapi
 
 [pygeoapi](https://pygeoapi.io/) is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
@@ -23,6 +24,7 @@ When you're ready, you can [update the documentation](https://github.com/geopyth
 Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
 <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="100"/>
+
 # Update to MongoDB 6 on docker examples of pygeoapi
 
 [This](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) docker-composition provides an example of how-to use [pygeoapi](https://pygeoapi.io/) with the [MongoDB](https://en.wikipedia.org/wiki/MongoDB) provider, for publishing collections as OGC API Features. The example still uses MongoDB 5.03, although Mongo 6 was released more than one year ago.
