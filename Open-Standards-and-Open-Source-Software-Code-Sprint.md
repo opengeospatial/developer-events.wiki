@@ -198,6 +198,10 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
 
+###  Mentor Stream Onboarding Session
+
+There will be a mentor stream onboarding session, on the 25th at 11:45 CEST (just after the project pitches) at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+
 ###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
 
 In this tutorial will learn how to request access decisions (including advice or obligation) on spatio-temporal conditions. For example, “Can Alice see the tiles from layer ‘frogs’ at location 47,11”?
