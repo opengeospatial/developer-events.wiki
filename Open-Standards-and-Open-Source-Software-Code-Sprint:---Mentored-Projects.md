@@ -17,7 +17,7 @@ In order to gain an understanding of how to use MongoDB as a backend provider fo
 
 If you want, [here](https://github.com/doublebyte1/features.byteroad.net) is another example of how-to use pygeoapi with a MongoDB provider. You can read more about it, in this [blog post](https://doublebyteblog.wordpress.com/2021/11/16/mapping-the-ivaucher/).
 
-An issue for this project was created here(https://github.com/geopython/pygeoapi/issues/1210). If you plan to work on it, please assign yourself to the issue, so that others know you're working on it.
+An issue for this project was created [here](https://github.com/geopython/pygeoapi/issues/1210). If you plan to work on it, please assign yourself to the issue, so that others know you're working on it.
 
 When you're ready, you can [update the documentation](https://github.com/geopython/pygeoapi/blob/master/docs/source/data-publishing/ogcapi-features.rst) with a Pull Request. The pygeoapi project thanks for your contribution!
 
