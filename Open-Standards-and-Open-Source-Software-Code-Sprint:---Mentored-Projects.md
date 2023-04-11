@@ -21,6 +21,18 @@ When you're ready, you can [update the documentation](https://github.com/geopyth
 
 Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
+# Update to MongoDB 6 on docker examples of pygeoapi
+
+This [docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) provides an example of how-to use [pygeoapi](https://pygeoapi.io/) with the [MongoDB](https://en.wikipedia.org/wiki/MongoDB) provider. The example still uses MongoDB 5.03, although Mongo 6 was released more than one year ago.
+
+It would be useful to test if the example still works with mongo 6. If it does, we should upgrade the [tag of the docker image](https://github.com/geopython/pygeoapi/blob/master/docker/examples/mongo/docker-compose.yml#L56). If it doesn't, we should at least create [issue](https://github.com/geopython/pygeoapi/issues) to investigate it further.
+
+An issue for this project was created here(https://github.com/geopython/pygeoapi/issues/1211). If you plan to work on it, please assign yourself to the issue, so that others know you're working on it.
+
+When you're ready, you can [update the docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) with a Pull Request. The pygeoapi project thanks for your contribution!
+
+Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
+
 # GeoAPI and GIGS tests
 
 The [Geospatial Integrity of Geoscience Software](https://gigs.iogp.org/) (GIGS) tests are published by the [International Association of Oil & Gas Producers](https://www.iogp.org/) (IOGP) Geomatics Committee. This is the same committee that publishes the EPSG geodetic database. The GIGS tests are available in a form that can be executed by Java software through the [OGC GeoAPI 3.0.2](https://www.geoapi.org/) standard interfaces. Known implementations capable to run GIGS tests are [Apache Spatial Information System (SIS)](https://sis.apache.org/) and [JNI binding for PROJ](https://github.com/Kortforsyningen/PROJ-JNI). We propose mentoring for projects which would like to implement GeoAPI interfaces and/or execute GIGS tests. Volunteer for completing GIGS tests are also welcome.
