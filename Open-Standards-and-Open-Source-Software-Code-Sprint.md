@@ -200,7 +200,9 @@ Date |Time | Day/ Activity | Discord channel
 
 ###  Mentor Stream Onboarding Session
 
-There will be a mentor stream onboarding session, on the 25th at 11:45 CEST (just after the project pitches) at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+
+**Proposed schedule:** [25<sup>th</sup> of April, 11:45 - 12:30 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ###  GeoXACML 3.0 – Fine grained access control with spatio-temporal conditions
 
