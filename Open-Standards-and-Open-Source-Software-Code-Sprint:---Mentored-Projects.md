@@ -2,7 +2,7 @@ Please add here information about your proposed projects.
 
 # Improve documentation for the MongoDB provider on pygeoapi
 
-[[pygeoapi](https://pygeoapi.io/)] is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
+[pygeoapi](https://pygeoapi.io/) is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
 
 pygeoapi supports [publishing vector data as OGC API Features, using a series of providers](https://docs.pygeoapi.io/en/stable/data-publishing/ogcapi-features.html), one of them being the document database [MongoDB](https://en.wikipedia.org/wiki/MongoDB).
 
