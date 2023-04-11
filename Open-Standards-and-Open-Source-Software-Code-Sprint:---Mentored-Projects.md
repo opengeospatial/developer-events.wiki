@@ -6,14 +6,16 @@ Please add here information about your proposed projects.
 
 pygeoapi supports [publishing vector data as OGC API Features, using a series of providers](https://docs.pygeoapi.io/en/stable/data-publishing/ogcapi-features.html), one of them being the document database [MongoDB](https://en.wikipedia.org/wiki/MongoDB).
 
-The [MongoDB section on the pygeoapi documentation[(https://docs.pygeoapi.io/en/stable/data-publishing/ogcapi-features.html#mongodb) helps users to configure pygeoapi, in order to use this provider. Currently, this section is very minimal. Here are some suggestions to improve this section:
+The [MongoDB section on the pygeoapi documentation](https://docs.pygeoapi.io/en/stable/data-publishing/ogcapi-features.html#mongodb) helps users to configure pygeoapi, in order to use this provider. Currently, this section is very minimal. Here are some suggestions to improve this section:
 
 * Add one sentence description of MongoDB (see other providers like OGCR as an example).
 * Add any other information you may think it is relevant for people attempting to use this driver - for instance, how they can convert a GeoJSON into a format that is digestible by MongoDB.
 
-In order to gain an understanding of how to use MongoDB as a backend provider for features in pygeoapi, you may try to run it first. This is a [docker-composition[(https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) to help you with that. If something does not work as expected, please fill an issue on the [pygeoapi issue tracker[(https://github.com/geopython/pygeoapi/issues)
+In order to gain an understanding of how to use MongoDB as a backend provider for features in pygeoapi, you may try to run it first. This is a [docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) to help you with that. If something does not work as expected, please fill an issue on the [pygeoapi issue tracker](https://github.com/geopython/pygeoapi/issues)
 
-When you're ready, you can [update the documentation[(https://github.com/geopython/pygeoapi/blob/master/docs/source/data-publishing/ogcapi-features.rst) with a Pull Request. The pygeoapi project thanks for your contribution!
+If you want, [here](https://github.com/doublebyte1/features.byteroad.net) is another example of how-to use pygeoapi with a MongoDB provider. You can read more about it, in this [blog post](https://doublebyteblog.wordpress.com/2021/11/16/mapping-the-ivaucher/).
+
+When you're ready, you can [update the documentation](https://github.com/geopython/pygeoapi/blob/master/docs/source/data-publishing/ogcapi-features.rst) with a Pull Request. The pygeoapi project thanks for your contribution!
 
 Mentors for this project: @doublebyte1
 
