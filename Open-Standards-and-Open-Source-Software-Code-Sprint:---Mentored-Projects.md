@@ -39,6 +39,47 @@ Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
 <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="100"/>
 
+
+# GeoAPI Java-Python bridge using Panama
+
+GeoAPI 3.0 is an [OGC standard](https://www.ogc.org/standard/geoapi/) published in 2011 and updated in 2017 and 2023.
+GeoAPI defines Java interfaces in `org.opengis` packages
+for performing tasks related to metadata and referencing in an implementation independent way.
+Known implementations are
+[Apache Spatial Information System (SIS)](https://sis.apache.org/) and
+[JNI binding for PROJ](https://github.com/osgeo/PROJ-JNI).
+The GIGS test suite, described below, is an example of GeoAPI usage.
+
+On the development branch, GeoAPI contains experimental Python interfaces in `opengis` modules.
+The python interfaces cover approximately the same services than Java interfaces, namely metadata and referencing.
+Those interfaces are implemented by a small proof of concept using GDAL.
+This work is still in progress.
+
+Having the same standard available in both Java and Python makes possible to expand GeoAPI interoperability across programming languages.
+It is possible for a Python developer to invoke a GeoAPI method implemented in Java, and conversely.
+This bidirectional interoperability is implemented by the `geoapi-java-python` module,
+which provides a bridge between arbitrary GeoAPI implementations in both languages.
+This bridge frees developers from the need to care themselves about the other language.
+Developers of a Java library do not need to think about Python, and
+Developers of a Python library do not need to think about Java.
+The `geoapi-java-python` module will handle automatically the interoperability between those two languages
+for the services covered by GeoAPI interfaces.
+
+The `geoapi-java-python` module is currently implemented using Java Native Interfaces (JNI).
+Consequently, this module contains C/C++ code which must be compiled and bundled together with the Java and Python code.
+This is troublesome because while Java and Python and platform independent, C/C++ is not.
+Distributing native code together with a Java application is difficult.
+Fortunately latest Java versions provide a new mechanism which free us from this constraint:
+the [Panama project](https://openjdk.org/projects/panama/).
+The Foreign Function & Memory API is available as [preview in Java versions 19, 20 and 21](https://openjdk.org/jeps/442).
+Tutorials are available [here](https://www.baeldung.com/java-project-panama) and
+[here](https://foojay.io/today/project-panama-for-newbies-part-1/) for examples.
+
+The proposed mentored work is to replace JNI by Panama, even if the latter is still a preview on Java platforms.
+If you would like to work on this task, please assign yourself or post a comment
+on the [GitHub issue](https://github.com/opengeospatial/geoapi/issues/73).
+The work would be done on a GeoAPI branch or clone, then merged by a pull request when completed.
+
 # GeoAPI and GIGS tests
 
 The [Geospatial Integrity of Geoscience Software](https://gigs.iogp.org/) (GIGS) tests are published by the [International Association of Oil & Gas Producers](https://www.iogp.org/) (IOGP) Geomatics Committee. This is the same committee that publishes the EPSG geodetic database. The GIGS tests are available in a form that can be executed by Java software through the [OGC GeoAPI 3.0.2](https://www.geoapi.org/) standard interfaces. Known implementations capable to run GIGS tests are [Apache Spatial Information System (SIS)](https://sis.apache.org/) and [JNI binding for PROJ](https://github.com/Kortforsyningen/PROJ-JNI). We propose mentoring for projects which would like to implement GeoAPI interfaces and/or execute GIGS tests. Volunteer for completing GIGS tests are also welcome.
