@@ -87,9 +87,38 @@ The work would be done on a GeoAPI branch or clone, then merged by a pull reques
 Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
 
 
-# GeoAPI and GIGS tests
+# GIGS tests through GeoAPI
 
-The [Geospatial Integrity of Geoscience Software](https://gigs.iogp.org/) (GIGS) tests are published by the [International Association of Oil & Gas Producers](https://www.iogp.org/) (IOGP) Geomatics Committee. This is the same committee that publishes the EPSG geodetic database. The GIGS tests are available in a form that can be executed by Java software through the [OGC GeoAPI 3.0.2](https://www.geoapi.org/) standard interfaces. Known implementations capable to run GIGS tests are [Apache Spatial Information System (SIS)](https://sis.apache.org/) and [JNI binding for PROJ](https://github.com/Kortforsyningen/PROJ-JNI). We propose mentoring for projects which would like to implement GeoAPI interfaces and/or execute GIGS tests. Volunteer for completing GIGS tests are also welcome.
+The [Geospatial Integrity of Geoscience Software](https://gigs.iogp.org/) (GIGS) tests are published by
+the [International Association of Oil & Gas Producers](https://www.iogp.org/) (IOGP) Geomatics Committee.
+This is the same committee that publishes the [EPSG geodetic dataset](https://epsg.org/).
+The GIGS tests are available in a form that can be executed by Java software through
+the [OGC GeoAPI 3.0.2](https://www.geoapi.org/) standard interfaces.
+Known implementations capable to run GIGS tests are
+[Apache Spatial Information System (SIS)](https://sis.apache.org/) and
+[JNI binding for PROJ](https://github.com/OSGeo/PROJ-JNI/wiki/GIGS-tests).
+
+GIGS tests data are [published as text files](https://github.com/IOGP-GIGS/GIGSTestDataset),
+which are in turn parsed for producing
+[JUnit tests](https://iogp-gigs.github.io/GIGSGeoAPI/org.iogp.gigs/org/iogp/gigs/package-summary.html).
+Those JUnit tests can be executed directly by the build system of a Java library,
+or can be executed by a graphical runner illustrated below:
+
+<img src="https://user-images.githubusercontent.com/1324414/216836138-f19e24fc-b6f0-4694-b38f-157dbd067a95.png"/>
+
+GIGS tests are organized in series, the main ones being 2000, 3000 and 5000.
+Series 2000 is about creating geodetic objects from user definitions.
+Series 3000 is about creating geodetic objects from EPSG codes.
+Series 5000 is about performing coordinate operations.
+Currently only series 2000 and 3000 have been converted to JUnit tests.
+The most interesting series, namely 5000, needs to be implemented.
+If you would like to work on this task, please assign yourself or post a comment
+on the [GitHub issue](https://github.com/IOGP-GIGS/GIGSGeoAPI/issues/10).
+The work would be done on a GIGSGeoAPI branch or clone,
+then merged by a pull request when completed.
+
+Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
+
 
 # Use Apache SIS
 
