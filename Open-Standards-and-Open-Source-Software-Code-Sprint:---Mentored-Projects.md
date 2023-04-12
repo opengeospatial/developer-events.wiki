@@ -51,7 +51,8 @@ Known implementations are
 The GIGS test suite, described below, is an example of GeoAPI usage.
 
 On the GeoAPI 4.0-SNAPSHOT development branch, GeoAPI contains experimental Python interfaces in `opengis` modules.
-The Python interfaces cover approximately the same services than Java interfaces, namely metadata and referencing.
+The [Python interfaces](http://www.geoapi.org/snapshot/python/index.html) cover approximately the same services than
+[Java interfaces](http://www.geoapi.org/3.0/javadoc/org.opengis.geoapi/module-summary.html), namely metadata and referencing.
 Those interfaces are implemented by a small proof of concept using GDAL.
 This work is still in progress.
 
