@@ -120,6 +120,27 @@ then merged by a pull request when completed.
 Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
 
 
+# Vectorization of coordinate operations in Apache SIS
+
+The internal design of map projection implementations in [Apache SIS](https://sis.apache.org/) makes them well suited to vectorization.
+In particular, Apache SIS does an effort for separating the linear parts from the non-linear parts of map projection formulas.
+The result is a larger fraction of map projection formulas handled by affine transform matrices,
+which are one of the most typical targets for vectorization, and a smaller non-linear kernel.
+We would welcome volunteer for experimenting the application of [Java new vector API](https://openjdk.org/jeps/438)
+to coordinate operations in Apache SIS.
+Because vector API is still an incubating feature on the Java platform,
+that would would be done on an Apache SIS branch or clone.
+
+Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
+
+
 # Use Apache SIS
 
-Apache Spatial Information System (SIS) provides metadata, referencing services and some raster support we a strong focus on OGC/ISO standards. We propose mentoring for projects wanting to use (or try to use) Apache SIS for their referencing services or for exploiting geospatial data from TIFF or netCDF files.
+Apache Spatial Information System (SIS) provides metadata,
+referencing services and some raster support with a strong focus on OGC/ISO standards.
+We propose mentoring for projects wanting to use (or try to use) Apache SIS
+for their referencing services or for exploiting geospatial data from TIFF or netCDF files.
+The [How to](https://sis.apache.org/howto.html) page can be used as a starting point,
+and should be expanded with new use cases.
+
+Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
