@@ -44,14 +44,14 @@ Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
 
 GeoAPI 3.0 is an [OGC standard](https://www.ogc.org/standard/geoapi/) published in 2011 and updated in 2017 and 2023.
 GeoAPI defines Java interfaces in `org.opengis` packages
-for performing tasks related to metadata and referencing in an implementation independent way.
+for performing tasks related to metadata and referencing services in an implementation independent way.
 Known implementations are
 [Apache Spatial Information System (SIS)](https://sis.apache.org/) and
 [JNI binding for PROJ](https://github.com/osgeo/PROJ-JNI).
 The GIGS test suite, described below, is an example of GeoAPI usage.
 
-On the development branch, GeoAPI contains experimental Python interfaces in `opengis` modules.
-The python interfaces cover approximately the same services than Java interfaces, namely metadata and referencing.
+On the GeoAPI 4.0-SNAPSHOT development branch, GeoAPI contains experimental Python interfaces in `opengis` modules.
+The Python interfaces cover approximately the same services than Java interfaces, namely metadata and referencing.
 Those interfaces are implemented by a small proof of concept using GDAL.
 This work is still in progress.
 
@@ -62,23 +62,29 @@ which provides a bridge between arbitrary GeoAPI implementations in both languag
 This bridge frees developers from the need to care themselves about the other language.
 Developers of a Java library do not need to think about Python, and
 Developers of a Python library do not need to think about Java.
-The `geoapi-java-python` module will handle automatically the interoperability between those two languages
+The `geoapi-java-python` module will handle automatically the interoperability between those two programming languages
 for the services covered by GeoAPI interfaces.
 
 The `geoapi-java-python` module is currently implemented using Java Native Interfaces (JNI).
 Consequently, this module contains C/C++ code which must be compiled and bundled together with the Java and Python code.
 This is troublesome because while Java and Python and platform independent, C/C++ is not.
 Distributing native code together with a Java application is difficult.
-Fortunately latest Java versions provide a new mechanism which free us from this constraint:
+Fortunately latest Java versions provide a new mechanism which frees us from this constraint:
 the [Panama project](https://openjdk.org/projects/panama/).
-The Foreign Function & Memory API is available as [preview in Java versions 19, 20 and 21](https://openjdk.org/jeps/442).
+The Foreign Function & Memory API is available as a
+[preview feature in Java versions 19, 20 and 21](https://openjdk.org/jeps/442).
 Tutorials are available [here](https://www.baeldung.com/java-project-panama) and
 [here](https://foojay.io/today/project-panama-for-newbies-part-1/) for examples.
 
-The proposed mentored work is to replace JNI by Panama, even if the latter is still a preview on Java platforms.
+The proposed mentored work is to replace JNI by Panama in the
+[GeoAPI Java-Python module](http://www.geoapi.org/java-python/index.html),
+even if Panama is still a preview feature on Java platforms.
 If you would like to work on this task, please assign yourself or post a comment
 on the [GitHub issue](https://github.com/opengeospatial/geoapi/issues/73).
 The work would be done on a GeoAPI branch or clone, then merged by a pull request when completed.
+
+Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
+
 
 # GeoAPI and GIGS tests
 
