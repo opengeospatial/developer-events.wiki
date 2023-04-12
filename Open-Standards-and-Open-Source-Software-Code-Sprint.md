@@ -183,6 +183,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * OGC API - Processes, Jerome St-Louis (focus on Part 3); (possibly Benjamin on Part 1; and/or Peter on Part 2)
 * OGC API - DGGS, Jerome St-Louis (or Matthew Purss)
 * OGC API - Maps, Jerome St-Louis (or Joan Maso)
+* OGC API - Records, Tom Kralidis
   
 ## Mentor streams
 
