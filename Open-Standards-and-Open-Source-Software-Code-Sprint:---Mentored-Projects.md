@@ -120,6 +120,47 @@ then merged by a pull request when completed.
 Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
 
 
+# Resolve GeoTools conflict with GeoAPI
+
+Standard interfaces in the `org.opengis` packages were initiated at OGC in 2000.
+GeoTools joined the effort 2 or 3 years later as one contributor among others,
+then left the effort about 6 years later.
+After their departure from the GeoAPI project,
+GeoTools forked a milestone of GeoAPI in a state of work in progress,
+then added their own developments on top of it.
+The milestone forked by GeoTools was not an OGC release.
+The only releases (as parts of larger standards before GeoAPI 3)
+approved by OGC were 1.0, 2.0, 3.0.0, 3.0.1 and 3.0.2.
+The GeoAPI history is explained in more details, with links to archives,
+[here](https://desruisseaux.github.io/history/GeoAPI.html).
+
+GeoAPI is open source. Consequently forks are allowed by the license.
+But ethic requires that forks change their package names for avoiding conflicts with the original project.
+GeoTools has not done such renaming and uses the `org.opengis` name in a way that conflict with OGC standard.
+Given that OpenGIS® is a registered OGC trademark and can legally not be used without OGC authorization,
+GeoTools must either comply with OGC standard or rename their fork.
+There is three possible strategies:
+
+1. Cut all links to GeoAPI: rename `org.opengis` packages with a search-and-replace.
+2. Gradual transition: comply with standard, and keep untouched for now the `org.opengis` packages not yet in conflict with an approved OGC standard.
+3. Immediate transition: comply with standard and rename the other `org.opengis` packages.
+
+Option 1 is easiest.
+Option 2 is the less disruptive one for users.
+Option 3 is not significantly easier or more difficult than 2.
+Any of those options can probably be completed during the code sprint by any volunteer.
+The result can be put on a branch with all GeoTools JUnit tests passing.
+At this point the conflict is technically resolved.
+The GeoTools project may want to take this opportunity for adding some refactoring of their own,
+but this would be an extra task not strictly part of the conflict resolution task.
+
+If option 2 or 3 is selected and if GeoTools wants to participate to the definition of interfaces in `org.opengis` packages,
+they are welcome to join the OGC GeoAPI Standard Working Group.
+
+Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/),
+preferably together with a GeoTools volunteer if any.
+
+
 # Vectorization of coordinate operations in Apache SIS
 
 The internal design of map projection implementations in [Apache SIS](https://sis.apache.org/) makes them well suited to vectorization.
