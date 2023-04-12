@@ -129,7 +129,7 @@ which are one of the most typical targets for vectorization, and a smaller non-l
 We would welcome volunteer for experimenting the application of [Java new vector API](https://openjdk.org/jeps/438)
 to coordinate operations in Apache SIS.
 Because vector API is still an incubating feature on the Java platform,
-that would would be done on an Apache SIS branch or clone.
+that work would be done on an Apache SIS branch or clone.
 
 Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
 
