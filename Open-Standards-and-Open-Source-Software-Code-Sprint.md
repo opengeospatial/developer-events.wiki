@@ -198,7 +198,9 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * GeoAPI and GIGS tests - Mentor: Martin Desruisseaux
 * Apache SIS - Mentor: Martin Desruisseaux
 * pygeoapi - Mentors: Krishna Lodha ([@krishnaglodha](https://github.com/krishnaglodha)), Paul van Genuchten ([@pvgenuchten](https://github.com/pvgenuchten)), Antonio Cerciello ([@pascallike](https://github.com/PascalLike))
-* IndoorGML - Mentor: ([@kijouneli](https://github.com/kijouneli))
+* OGC IndoorGML - Mentor: Ki-Joune Li ([@kijouneli](https://github.com/kijouneli))
+* GeoXACML - Mentor: 
+Andreas Matheus ([@securedimensions](https://github.com/securedimensions))
   
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
