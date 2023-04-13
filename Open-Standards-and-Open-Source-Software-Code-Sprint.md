@@ -148,7 +148,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Which Apache projects are going to participate?
 
 * Apache SIS
-* Apache Baremaps
+* Apache Baremaps, contact Bertil Chapuis ([@bchapuis](https://github.com/bchapuis), bchapuis@gmail.com)
 * Apache Superset, contact Jan Suleiman (suleiman at terrestris.de)
 
 ## Which Geospatial FOSS projects are going to participate?
