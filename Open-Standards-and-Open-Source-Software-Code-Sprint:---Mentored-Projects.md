@@ -21,7 +21,7 @@ An issue for this project was created [here](https://github.com/geopython/pygeoa
 
 When you're ready, you can [update the documentation](https://github.com/geopython/pygeoapi/blob/master/docs/source/data-publishing/ogcapi-features.rst) with a Pull Request. The pygeoapi project thanks for your contribution!
 
-Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
+Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/), [@pascallike](https://github.com/PascalLike) and other geopython mentors.
 
 <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="100"/>
 
@@ -35,7 +35,7 @@ An issue for this project was created [here](https://github.com/geopython/pygeoa
 
 When you're ready, you can [update the docker-composition](https://github.com/geopython/pygeoapi/tree/master/docker/examples/mongo) with a Pull Request. The pygeoapi project thanks for your contribution!
 
-Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/)
+Mentors for this project: [@doublebyte1](https://github.com/doublebyte1/), [@pascallike](https://github.com/PascalLike) and other geopython mentors.
 
 <img src="https://pygeoapi.io//img/pygeoapi-logo.png" width="100"/>
 
