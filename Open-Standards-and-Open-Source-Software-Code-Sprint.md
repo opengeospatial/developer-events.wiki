@@ -185,6 +185,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * OGC API - Maps, Jerome St-Louis (or Joan Maso)
 * OGC API - Records, Tom Kralidis
 * GeoPython (e.g.: pygeoapi, pycsw, OWSLib, pygeometa), Tom Kralidis
+* Apache Baremaps, Bertil Chapuis
   
 ## Mentor streams
 
@@ -201,6 +202,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * OGC IndoorGML - Mentor: Ki-Joune Li ([@kijouneli](https://github.com/kijouneli))
 * GeoXACML - Mentor: 
 Andreas Matheus ([@securedimensions](https://github.com/securedimensions))
+* Apache Baremaps - Mentor: Bertil Chapuis ([@bchapuis](https://github.com/bchapuis), bchapuis@gmail.com)
   
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
