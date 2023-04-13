@@ -233,13 +233,30 @@ Stream leader: Ki-Joune Li (e-mail: lik@pnu.edu)
 
 **Proposed schedule:** [25<sup>th</sup> of April, 14:45 - 15:45 CEST (UTC+2)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=IndoorGML+Sprint&iso=20230425T1445&p1=87&ah=1)
 
-###  How-to integrate the Apache SIS Library in your project
+###  GeoAPI, PROJ-JNI and Apache SIS – How to integrate in your project
 
-TBA 
+In this tutorial, we will start with a Maven project using GeoAPI and PROJ-JNI.
+We will show how to setup the project in such a way that coordinate operations
+can be performed without exposing the implementation (PROJ-JNI in this example).
+This step demonstrates how a project can offer to their developers a
+separation between public API (GeoAPI) and implementation details (PROJ-JNI).
+
+In the next step, we will replace the PROJ-JNI implementation by Apache SIS.
+Then we will expand the coordinate operation example step-by-step using the scenario described in OGC TestBed 18:
+[Reference Frame Transformation Engineering Report](https://portal.ogc.org/files/?artifact_id=103586&version=1).
+This engineering report describes how OGC standards and GML encoding can be used for describing a transformation
+from coordinates relative to a spacecraft (e.g., Voyager 2) to coordinates relative to Earth.
+This step demonstrates advanced referencing services well beyond classical map projections,
+how OGC standards support them and how Apache SIS implements them.
+
+In the next step, we will perform some basic raster operations using GeoTIFF and netCDF data.
+A multi-dimensional data cube will be built and scalability with large files will be shown.
+This step goes beyond the current GeoAPI scope, but can be used as a basis for a discussion
+about what a GeoAPI coverage package may look like.
 
 Technologies: Java
 
-Requirements: TBA
+Requirements: Java programming, basic understanding of Coordinate Reference Systems and Grid Coverages.
 
 Stream leader: Martin Desruisseaux
 
