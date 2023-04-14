@@ -162,6 +162,8 @@ See https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-
 
 * [geOrchestra](https://www.georchestra.org/). Contact: François Van Der Biest ([@fvanderbiest](https://github/fvanderbiest), francois.vanderbiest@camptocamp.com)
 
+* [ldproxy](https://github.com/interactive-instruments/ldproxy). Contact: Clemens Portele ([@cportele](https://github.com/cportele), portele@interactive-instruments.de)
+
 * More to be added!!
 
 ## Collaborate activities
@@ -186,6 +188,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * OGC API - Records, Tom Kralidis
 * GeoPython (e.g.: pygeoapi, pycsw, OWSLib, pygeometa), Tom Kralidis
 * Apache Baremaps, Bertil Chapuis
+* OGC API - Features, Clemens Portele
   
 ## Mentor streams
 
