@@ -50,6 +50,12 @@ The in-person component of the meeting will take place at the [Moonshot labs of 
 
 Directions to venue (see T-Rex website): https://downtowntrex.org/contact/
 
+Here is a list of recommended hotels:
+
+* Marriott Courtyard Downtown: https://goo.gl/maps/UbwTfB9aHbv9CxeY9
+* Marriott St. Louis Grand: https://goo.gl/maps/6Qz1BCKn3tvFhk5L7 
+* Magnolia Hotel: https://goo.gl/maps/dWX3dfTkEQt9pKsb8
+
 The virtual component of the code sprint will take place at the **OGC events discord server**. 
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
