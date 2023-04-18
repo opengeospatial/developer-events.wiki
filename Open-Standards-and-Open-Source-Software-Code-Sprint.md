@@ -119,18 +119,19 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Which OGC standards working groups are going to participate?
 
 <!-- * CRS SWG (GGXF), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared) -->
-* [GeoAPI SWG](https://github.com/opengeospatial/geoapi) (GIGS - a collaboration with IOGP), breakout room https://meet.jit.si/OGC-GGXF-GIGS (shared)
-* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://meet.jit.si/OGC-API-Features
-* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records
-* [OGC API - Environmental Data Retrieval](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval), breakout room https://meet.jit.si/OGC-API-EDR
-* [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://meet.jit.si/OGC-API-Processes
-* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology), breakout room https://meet.jit.si/OGC-Styles-Symbology <!-- * [OGC API - Common](https://github.com/opengeospatial/ogcapi-common), breakout room https://meet.jit.si/OGC-API-Common -->
+* [GeoAPI SWG](https://github.com/opengeospatial/geoapi) (shared with GIGS - a collaboration with IOGP), breakout room https://discord.com/channels/874597684873400331/1095425420645650432
+* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://discord.com/channels/874597684873400331/989184709277937694
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.com/channels/874597684873400331/1016697002052030484
+* [OGC API - Environmental Data Retrieval](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval), breakout room https://discord.com/channels/874597684873400331/970961611324031016
+* [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.com/channels/874597684873400331/1095424861800759296
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology), breakout room https://discord.com/channels/874597684873400331/1044609419675189248
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages), breakout room https://meet.jit.si/OGC-API-Coverages
-* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
-* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://meet.jit.si/OGC-API-Tiles (shared)
-* [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://meet.jit.si/OGC-API-Styles <!-- * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://meet.jit.si/OGC-API-Records * [OGC API - Routes](https://github.com/opengeospatial/ogcapi-routes), breakout room https://meet.jit.si/OGC-API-Routes -->
-* [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://meet.jit.si/OGC-API-DGGS <!-- * [OGC API - Moving Features](https://github.com/opengeospatial/ogcapi-movingfeatures), breakout room https://meet.jit.si/OGC-API-MovingFeatures -->
-* [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room https://meet.jit.si/OGC-Indoor-GML
+* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps), breakout room https://discord.com/channels/874597684873400331/1039889224163409920
+* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://discord.com/channels/874597684873400331/970961503433920542
+* [OGC API - Styles](https://github.com/opengeospatial/ogcapi-styles), breakout room https://discord.com/channels/874597684873400331/1039889424076513300
+* [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://discord.com/channels/874597684873400331/970961313624895518 
+* [OGC IndoorGML](https://www.ogc.org/standard/indoorgml/), breakout room https://discord.com/channels/874597684873400331/1095425314164850830
+* [OGC GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.com/channels/874597684873400331/1097806957261377557
 
 ## Which OSGeo projects are going to participate?
 
