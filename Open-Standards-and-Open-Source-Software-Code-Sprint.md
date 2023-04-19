@@ -207,6 +207,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 * GeoXACML - Mentor: 
 Andreas Matheus ([@securedimensions](https://github.com/securedimensions))
 * Apache Baremaps - Mentor: Bertil Chapuis ([@bchapuis](https://github.com/bchapuis), bchapuis@gmail.com)
+* GeoStyler - Mentor: Kai Volland ([@kaivolland](https://github.com/kaivolland), kvolland@terrestris.de), Jan Suleiman
   
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
