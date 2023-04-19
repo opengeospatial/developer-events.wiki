@@ -185,3 +185,17 @@ The [How to](https://sis.apache.org/howto.html) page can be used as a starting p
 and should be expanded with new use cases.
 
 Mentors for this project: [@desruisseaux](https://github.com/desruisseaux/)
+
+***
+
+<img src="https://raw.githubusercontent.com/geostyler/geostyler/main/docs/Geo_Styler_Logo_300_RGB.jpg" alt="geostyler-logo" height="50">
+
+# Improve parsing of mapbox-styles with GeoStyler
+
+The GeoStyler is based on multiple parsers to translate between different style formats.
+
+As mapbox-styles are officialy supported by the [OGC API – Styles](https://docs.ogc.org/DRAFTS/20-009.html) the [geostyler-mapbox-parser](https://github.com/geostyler/geostyler-mapbox-parser) will increase in importance. The difficulty is that the conceptual approach of the [geostyler-style](https://github.com/geostyler/geostyler-style) is layer based like in SLD, OpenLayers, QGIS, etc. The mapbox-style on the other hand is map based and so the geostyler-mapbox-parser lacks some essential features that are needed to realize a seemless translation.
+
+The goal of this project is to reevaluate the currently used concepts and identify missing features and add them if possible.
+
+Mentors for this project: [@kaivolland](https://github.com/kaivolland/), [@jansule](https://github.com/jansule).
