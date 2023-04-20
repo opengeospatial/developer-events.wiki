@@ -65,7 +65,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-04-26 || **Day #2**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Practical work (DGGS Group Session)| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
