@@ -181,11 +181,11 @@ At the end the welcome session on the first day, we will give projects and worki
 * OGC Indoor GML, Ki-Joune Li
 * OGC GeoAPI, Martin Desruisseaux
 * Apache SIS, Martin Desruisseaux
+* OGC API - Processes, Peter Vretanos (Part 1-2-3?) (and Jerome St-Louis - Part 3?)
 * OGC Styles & Symbology, Jerome St-Louis
 * OGC API - Coverages, Jerome St-Louis
-* OGC API - Processes, Jerome St-Louis (focus on Part 3); (possibly Benjamin on Part 1; and/or Peter on Part 2)
-* OGC API - DGGS, Jerome St-Louis (or Matthew Purss)
-* OGC API - Maps, Jerome St-Louis (or Joan Maso)
+* OGC API - DGGS, Jerome St-Louis
+* OGC API - Maps, Jerome St-Louis
 * OGC API - Records, Tom Kralidis
 * GeoPython (e.g.: pygeoapi, pycsw, OWSLib, pygeometa), Tom Kralidis
 * Apache Baremaps, Bertil Chapuis
