@@ -145,6 +145,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * Geoserver
 * OpenLayers / [OL-Cesium](https://github.com/openlayers/ol-cesium/wiki/OL-Cesium-code-sprint---April,-25-27-2023)
 * Maplibre
+* TEAM Engine
 
 ## Which Apache projects are going to participate?
 
