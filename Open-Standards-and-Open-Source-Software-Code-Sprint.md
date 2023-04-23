@@ -272,8 +272,21 @@ Requirements: Java programming, basic understanding of Coordinate Reference Syst
 
 Stream leader: Martin Desruisseaux
 
-**Proposed schedule:** [25<sup>th</sup> of April, 16:00 - 17:00 CEST (UTC+2)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=IndoorGML+Sprint&iso=20230425T1445&p1=87&ah=1)
+**Proposed schedule:** [25<sup>th</sup> of April, 16:00 - 17:00 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
+###  Integrate Apache SIS with Apache Sedona – CRS Transformation, GeoTiff Reader and more
+
+Apache Sedona is a high-performance cluster computing system designed specifically for processing large-scale spatial data. The system leverages a number of open-source libraries, including GeoTools, to execute spatial operations such as Coordinate Reference System (CRS) transformation and file reading. However, as an Apache project, Sedona is striving to reduce its reliance on GeoTools due to licensing issues. In order to address this challenge, Sedona is migrating affected functions to Apache SIS, which offers improved support for CRS transformation.
+
+This tutorial aims to provide a comprehensive introduction to Apache Sedona, covering its background and architecture, as well as several coding examples. Additionally, we will offer tips and tricks for hacking Sedona, in order to optimize your experience working with the system.
+
+Technologies: Java, Scala, Apache Spark, Apache Flink, and Intelijj IDEA
+
+Requirements: A basic understanding of Coordinate Reference System is recommended.
+
+Stream leader: Jia Yu and Martin Desruisseaux
+
+**Proposed schedule:** [25<sup>th</sup> of April, 18:00 - 19:00 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ## Related Events
 
