@@ -180,6 +180,7 @@ At the end the welcome session on the first day, we will give projects and worki
 
 * OL-Cesium, Guillaume Beraudo
 * OGC Indoor GML, Ki-Joune Li
+* GeoNetwork, Florent Gravin
 * OGC GeoAPI, Martin Desruisseaux
 * Apache SIS, Martin Desruisseaux
 * OGC API - Processes, Peter Vretanos (Part 1-2-3?) (and Jerome St-Louis - Part 3?)
