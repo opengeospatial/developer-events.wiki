@@ -193,6 +193,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * OGC API - Features, Clemens Portele
 * HomeAssistant - SensorThings prototype, Iván Sánchez
 * TEAM Engine, Dirk Stenger
+* GeoStyler, Jan Suleiman
   
 ## Mentor streams
 
