@@ -63,7 +63,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 | Early dinner | 🍜
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Gotomeeting](https://www4.gotomeeting.com/join/240261757) [phone numbers](https://github.com/opengeospatial/developer-events/wiki/Gotomeeting240261757)
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Gotomeeting](https://www4.gotomeeting.com/join/240261757) and [phone numbers](https://github.com/opengeospatial/developer-events/wiki/Gotomeeting240261757)
 2023-04-26 || **Day #2**
 | | 09:00 - 10:00 | Practical work ([DGGS Group Session](https://discord.com/channels/874597684873400331/970961313624895518))| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
