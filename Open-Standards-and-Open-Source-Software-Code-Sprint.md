@@ -51,7 +51,7 @@ Date |Time | Day/ Activity | Discord channel
 2023-04-25 || **Day #1: Kick-Off**
 | | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 09:15 - 09:35 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)(https://discord.gg/3pezeR98Ks)
+| | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 09:55 - 10:15 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 10:15 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)| V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
