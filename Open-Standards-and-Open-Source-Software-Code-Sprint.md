@@ -191,6 +191,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * GeoPython (e.g.: pygeoapi, pycsw, OWSLib, pygeometa), Tom Kralidis
 * Apache Baremaps, Bertil Chapuis
 * OGC API - Features, Clemens Portele
+* HomeAssistant - SensorThings prototype, Iván Sánchez
   
 ## Mentor streams
 
