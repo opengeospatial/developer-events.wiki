@@ -53,7 +53,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:15 - 09:35 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 09:35 - 09:55 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 09:55 - 10:15 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
-| | 10:15 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:15 - 10:30 | Q&A | V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)| V:🏛 [#jitsi](https://meet.jit.si/codesprint20)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
