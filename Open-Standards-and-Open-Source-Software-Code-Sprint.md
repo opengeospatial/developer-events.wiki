@@ -292,6 +292,24 @@ Stream leader: Jia Yu and Martin Desruisseaux
 
 **Proposed schedule:** [25<sup>th</sup> of April, 18:00 - 19:00 CEST (UTC+2)](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
+###  MapLibre Beginner Tutorial
+
+https://github.com/wipfli/tutorial-ogc-code-sprint-lausanne
+
+In this tutorial, we want to learn how to make an online map for hot-air ballooning. It should be a basemap showing roads an places, and we want to clearly show forests because they are bad for landing and we want to show electrical power lines, also because they are bad for landing.
+
+We will use vector tiles from Swisstopo and their light base map style. Rendering in the frontend will be with MapLibre GL JS. We will change the default style to highlight forests better. Powerlines will be extracted from OpenStreetMap with Planetiler and we will store them in the PMTiles format.
+
+Since I am bad at coding, we will generate as much code as possible with ChatGPT.
+
+Technologies: JavaScript, ChatGPT, Vector Tiles
+
+Requirements: None
+
+Stream leader: Oliver Wipfli
+
+**Proposed schedule:** 25<sup>th</sup> of April, 19:00 - 20:00 CEST (UTC+2) - Link to be defined
+
 ## Related Events
 
 The [QGIS Contributor Meeting](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch) will take place the weekend before the code sprint, in  's-Hertogenbosch, The Netherlands. The schiphol airport, in the Netherlands is only a 90 minute flight from Geneva.
