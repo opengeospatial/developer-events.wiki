@@ -198,7 +198,7 @@ At the end the welcome session on the first day, we will give projects and worki
   
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the [18th of March at 10am CEST](https://www.timeanddate.com/worldclock/meetingtime.html?day=18&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0). If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the [V:🎙 jitsi room](https://meet.jit.si/codesprint20). If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the [18th of March at 10am CEST](https://www.timeanddate.com/worldclock/meetingtime.html?day=18&month=4&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0). If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
 
 * MapLibre - Mentor: Oliver Wipfli ([@wipfli](https://github.com/wipfli), oliver.wipfli@leichteralsluft.ch)
 * OL-Cesium - Mentor: Guillaume Beraudo ([@gberaudo](https://github.com/gberaudo), guillaume.beraudo@camptocamp.com)
@@ -217,7 +217,7 @@ Andreas Matheus ([@securedimensions](https://github.com/securedimensions))
   
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
-2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
+2023-04-25 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://meet.jit.si/codesprint20)
 
 ###  Mentor Stream Onboarding Session
 
