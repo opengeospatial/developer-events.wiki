@@ -192,6 +192,7 @@ At the end the welcome session on the first day, we will give projects and worki
 * Apache Baremaps, Bertil Chapuis
 * OGC API - Features, Clemens Portele
 * HomeAssistant - SensorThings prototype, Iván Sánchez
+* TEAM Engine, Dirk Stenger
   
 ## Mentor streams
 
