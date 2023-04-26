@@ -73,6 +73,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
+| | 16:00 - 17:00 | Mapbox vector tiles specification | [Zoom](https://zoom.us/j/98094412649?pwd=aVlxckwvaVoyRGN6SVo1SjZmZXlHdz09)
 | | 17:00 - 18:00 | Early dinner | 🍜
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
