@@ -67,7 +67,7 @@ Date |Time | Day/ Activity | Discord channel
 2023-04-26 || **Day #2**
 | | 09:00 - 10:00 | Practical work ([DGGS Group Session](https://discord.com/channels/874597684873400331/970961313624895518))| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 | [Stand-up & demos](https://portal.ogc.org/files/?artifact_id=104398) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
@@ -78,17 +78,17 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 | Early dinner | 🍜
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=104399) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-04-27 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 | [Stand-up & demos[(https://portal.ogc.org/files/?artifact_id=104400) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:00 - 13:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:00 - 15:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/152182621)
+| | 15:00 - 17:00 | [Demos & Wrap-up[(https://portal.ogc.org/files/?artifact_id=104401) | V::📣 [GotoMeet](http://www.gotomeeting.com/join/152182621)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
