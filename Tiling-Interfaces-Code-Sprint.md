@@ -27,7 +27,7 @@ The code sprint will focus on the following standards and specifications:
 * [OGC API - Maps](https://ogcapi.ogc.org/maps/) describes an API that can serve spatially referenced and dynamically rendered electronic maps.
 * [Changesets API](https://docs.ogc.org/per/19-070.html) that is based on Testbed-15 outcomes and provides the foundation for a 'Transactional Tiles API Extension' for OGC API – Tiles.
 * [Vector Tiles Extension to GeoPackage](https://docs.ogc.org/per/18-101.html#_geopackage_tiled_feature_data_extensions_informative) that describes a prototype extension of the OGC GeoPackage Standard to support the use of vector tiles technology
-* [Variable Width Tile Matrix](https://docs.ogc.org/is/17-083r4/17-083r4.html#variable-matrixwidth-tile-matrix)is a grid suited for the whole globe, that keeps the data in a geographic coordinate reference system.
+* [Variable Width Tile Matrix](https://docs.ogc.org/is/17-083r4/17-083r4.html#variable-matrixwidth-tile-matrix) is a grid suited for the whole globe, that keeps the data in a geographic coordinate reference system.
 * [OGC Web Map Tile Service (WMTS)](https://portal.ogc.org/files/?artifact_id=35326) defines a web service that can serve map tiles of spatially referenced data using tile images with predefined content, extent, and resolution. Developers of implementations of the OGC WMTS Standard, [DGIWG WMTS profile](https://portal.dgiwg.org/files/68271), and the [NSG WMTS profile](https://nsgreg.nga.mil/doc/view?i=5419) are encouraged to attend.
   
 If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
