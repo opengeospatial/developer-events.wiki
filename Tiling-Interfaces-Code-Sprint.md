@@ -151,7 +151,7 @@ Technologies: JavaScript
 Requirements: 
 
 * Basic knowledge of web development technologies.
-* 
+  
 
 **Stream leader:** Núria Julià
 
