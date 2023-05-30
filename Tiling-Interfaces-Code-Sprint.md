@@ -122,4 +122,38 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Mentor streams :mortar_board:
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. All the mentor streams will take place in the   [V:🎙 Mentor Room](https://discord.gg/xHT3uxnC). If you would like to be a mentor for a topic not listed, add a new table below.
 
-TBA soon!
+### Testing implementations of OGC API - Tiles for Compliance to the Standard
+
+[This tutorial]() will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Tiles standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+
+[[/images/compliance.jpeg|width=300px|compliance logo]]
+
+Technologies: TEAM Engine
+
+Requirements: 
+
+* For Exercises 1 and 2 (Basic), a Web Browser is required
+* For Exercise 3 (Advanced), the following are required Java 8, Docker, Maven
+
+**Stream leader:** Gobe Hobona
+
+**Proposed schedule:** 
+12<sup>th</sup> of June, 13:45 - 14:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+### A closer look at the MiraMon Map Reader
+
+The [MiraMon Map Reader](https://www.miramon.cat/mmr/) is a FREE GIS which allows the visualization, query and printing of maps published in the internet or in a CD-ROM. In this tutorial we will discuss its architecture and provide a tour of its functionality, including the support to several OGC standards.
+
+[[/images/miramon.jpeg|width=300px|miramon screenshot]]
+
+Technologies: JavaScript
+
+Requirements: 
+
+* Basic knowledge of web development technologies.
+* 
+
+**Stream leader:** Núria Julià
+
+**Proposed schedule:** 
+12<sup>th</sup> of June, 14:45 - 15:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
