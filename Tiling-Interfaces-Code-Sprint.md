@@ -144,7 +144,7 @@ Requirements:
 
 The [MiraMon Map Reader](https://www.miramon.cat/mmr/) is a FREE GIS which allows the visualization, query and printing of maps published in the internet or in a CD-ROM. In this tutorial we will discuss its architecture and provide a tour of its functionality, including the support to several OGC standards.
 
-[[/images/miramon.jpeg|width=300px|miramon screenshot]]
+[[/images/miramon.png|width=300px|miramon screenshot]]
 
 Technologies: JavaScript
 
