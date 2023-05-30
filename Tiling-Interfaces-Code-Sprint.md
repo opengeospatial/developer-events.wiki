@@ -152,8 +152,21 @@ Requirements:
 
 * Basic knowledge of web development technologies.
   
-
 **Stream leader:** Núria Julià
 
 **Proposed schedule:** 
 12<sup>th</sup> of June, 14:45 - 15:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+### Serve Vector Tiles with OGC API - Tiles
+
+This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector tiles. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles) and OGC API - Features. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to access the published tiles using a web browser, QGIS or any other http client.
+
+[[/images/shops-vtiles-pygeoapi.png|server screenshot]]
+
+Technologies: docker, pygeoapi, elasticsearch, QGIS.
+
+Requirements: Basic knowledge about web APIs and Docker.
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** 12<sup>th</sup> of June, 15:45 - 16:30 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2022&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
