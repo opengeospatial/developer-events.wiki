@@ -84,7 +84,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:00 - 11:10 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 16:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:30 - 15:45 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:45 - 16:30 | Releasable Basemap Tile prototype presentation - Amy Youmans| V:👥 [#Main Stage](https://discord.gg/kZADQ9VNEN)
 | | 16:30 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-06-13 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
