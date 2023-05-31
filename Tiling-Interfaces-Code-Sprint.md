@@ -127,7 +127,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector tiles. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles) and OGC API - Features. We are going to use a sample dataset with local shops and ingredients, from [Sawcer](https://www.sawcer.com/). At the end of this session, you should be able to access the published tiles using a web browser, QGIS or any other http client.
 
-[[/images/shops-vtiles-pygeoapi.png|server screenshot]]
+[[/images/shops-vtiles-pygeoapi.png|width=300px|server screenshot]]
 
 Technologies: docker, pygeoapi, elasticsearch, QGIS.
 
