@@ -30,7 +30,7 @@ The code sprint will focus on the following standards and specifications:
 * [Variable Width Tile Matrix](https://docs.ogc.org/is/17-083r4/17-083r4.html#variable-matrixwidth-tile-matrix) is a grid suited for the whole globe, that keeps the data in a geographic coordinate reference system.
 * [OGC Web Map Tile Service (WMTS)](https://portal.ogc.org/files/?artifact_id=35326) defines a web service that can serve map tiles of spatially referenced data using tile images with predefined content, extent, and resolution. Developers of implementations of the OGC WMTS Standard, [DGIWG WMTS profile](https://portal.dgiwg.org/files/68271), and the [NSG WMTS profile](https://nsgreg.nga.mil/doc/view?i=5419) are encouraged to attend.
   
-If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams-mortar_board).
 
 ## Period and location :round_pushpin:
 
