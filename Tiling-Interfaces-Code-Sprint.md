@@ -159,6 +159,8 @@ Requirements:
 
 The [MiraMon Map Browser](https://www.miramon.cat/USA/Prod-LectorUniversal.htm) tool for the visualization, analysis and download tool that runs in modern web browsers. Only based on HTML5 and JavaScript, it uses Open Geospatial Consortium web service and web APIs and show the data to the user in a map format. The JavaScript client is able to combine AJAX, binary arrays with several web services and web APIs including WMS/WMTS protocol. In the case of remote sensing data, the information is structured in coverages.
 
+The source code is available from: https://github.com/grumets/MiraMonMapBrowser
+
 The MiraMon Map Browser is a long term developing effort from the MiraMon team. The aim of the development is to assign to the web browser and the JavaScript engine as much work as possible, limiting interactions to the server the minimum possible and the transfer of information from the server in a format that is as raw as possible. This approach can be surprising, these days where many application prefer to perform processing functionalities in the cloud and not by the client side. Most of the time, the MiraMon Map Browser is the direct responsible to create the visualization on the fly based on the raw data, allowing the user to change visualization properties, perform analysis, statistics or build time series in the client side directly.
 
 The user is able to perform queries to the data in a more dynamic way, apply spatial filters, enhance contrast, changes palettes, create diagrams (e.g. histograms and pie charts), generate animations and graphics of a time series, and performing complex calculations among the coverage bands of the different available datasets.
@@ -203,8 +205,11 @@ Requirements:
 * knowledge about JSON
 * a Web Browser
 
-Prupose of the tutoria:
-* use of the MiraMon Map Browser console and the Developer editor network tool to illustrate how the client side dialogues with Web services and Web APIs.
+Purpose of the tutorial:
+* Use of the MiraMon Map Browser console and the Developer editor network tool to illustrate how the client side dialogues with Web services and Web APIs.
+* Illustrate the combination of web services, web APIs and direct file access.
+* How to add new services and layers.
+* How to use canvas and binary arrays to play with raster data.
   
 **Stream leader:** Núria Julià
 
