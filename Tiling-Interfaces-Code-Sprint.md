@@ -155,17 +155,56 @@ Requirements:
 **Proposed schedule:** 
 12<sup>th</sup> of June, 13:45 - 14:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
-### A closer look at the MiraMon Map Reader
+### A closer look at the MiraMon Map Browser
 
-The [MiraMon Map Reader](https://www.miramon.cat/mmr/) is a FREE GIS which allows the visualization, query and printing of maps published in the internet or in a CD-ROM. In this tutorial we will discuss its architecture and provide a tour of its functionality, including the support to several OGC standards.
+The [MiraMon Map Browser](https://www.miramon.cat/USA/Prod-LectorUniversal.htm) tool for the visualization, analysis and download tool that runs in modern web browsers. Only based on HTML5 and JavaScript, it uses Open Geospatial Consortium web service and web APIs and show the data to the user in a map format. The JavaScript client is able to combine AJAX, binary arrays with several web services and web APIs including WMS/WMTS protocol. In the case of remote sensing data, the information is structured in coverages.
 
-[[/images/miramon.png|width=300px|miramon screenshot]]
+The MiraMon Map Browser is a long term developing effort from the MiraMon team. The aim of the development is to assign to the web browser and the JavaScript engine as much work as possible, limiting interactions to the server the minimum possible and the transfer of information from the server in a format that is as raw as possible. This approach can be surprising, these days where many application prefer to perform processing functionalities in the cloud and not by the client side. Most of the time, the MiraMon Map Browser is the direct responsible to create the visualization on the fly based on the raw data, allowing the user to change visualization properties, perform analysis, statistics or build time series in the client side directly.
+
+The user is able to perform queries to the data in a more dynamic way, apply spatial filters, enhance contrast, changes palettes, create diagrams (e.g. histograms and pie charts), generate animations and graphics of a time series, and performing complex calculations among the coverage bands of the different available datasets.
+
+Several layers of data coming from different servers and using different protocols can be overlaid simultaneously. Some layers represent data from a single dataset while other can be a virtual datasets computed on the flight in each zoom and pan, and created by combining data from more than one dataset and server.
+
+The legend has two functions: on one hand, it provides information on the visualized information in the map viewer and on the other provides control to what is going to be visualized.
+
+Basic functionalities:
+* Raster visualization and query by location by using OGC Web Map Service (WMS) and Web Map Tiled Service (WMTS).
+* Raster analytics by using OGC WMS in a special way that transmits binary arrays of values, raw or RLE encoded, instead of pictorial representations.
+* Pixel based analysis is performed directly in JavaScript in the client side and visualized on the fly.
+* Vector visualization and query by location is possible using OGC Web Feature Service (WFS) and Sensor Observation Service (SOS). The client accepts both XML a JSON formats.
+* Direct visualization of GeoJSON and Cloud Optimized GeoTIFF (COG) from the Internet or in local drive.
+* Switch a layer semi-transparent, on and off.
+* Change the visualization style of a layer.
+* Get metadata about the layer.
+
+Advanced functionalities:
+* Dynamic raster visualization (binary arrays).
+* Selections over raster and vector layers, and over on-the-fly calculated layers.
+* Animations/video.
+* Support to quality and uncertainty specifications from QualityML.
+* GeoSpatial User Feedback (GUF) integrated.
+* Layers overlapping (including calculator operations).
+* Confusion matrices calculation.
+* Raster reclassification.
+* Support to quality operations.
+* Support to SOS layers (also WFS vector layers in JSON and XML).
+* Previous state/view recovery.
+* Support to provenance.
+* Add and delete layers.
+* Change name of layers and styles.
+* Reorganization of layers in the legend.
+
+![image](https://github.com/opengeospatial/developer-events/assets/5230444/d4a49747-4fbf-4ec2-acd5-1ee3afb2e280)
 
 Technologies: JavaScript
 
 Requirements: 
+* basic knowledge of web development technologies.
+* knowledge about JSON
+* a Web Browser
 
-* Basic knowledge of web development technologies.
+Prupose of the tutoria:
+* use of the MiraMon Map Browser console and the Developer editor network tool to illustrate how the client side dialogues with Web services and Web APIs.
   
 **Stream leader:** Núria Julià
 
