@@ -169,32 +169,32 @@ Several layers of data coming from different servers and using different protoco
 
 The legend has two functions: on one hand, it provides information on the visualized information in the map viewer and on the other provides control to what is going to be visualized.
 
-Basic functionalities:
-* Raster visualization and query by location by using OGC Web Map Service (WMS) and Web Map Tiled Service (WMTS).
-* Raster analytics by using OGC WMS in a special way that transmits binary arrays of values, raw or RLE encoded, instead of pictorial representations.
+Some basic functionalities:
+* Raster visualization and query by location by using OGC Web Map Service (WMS), Web Map Tiled Service (WMTS) and OGC API - Maps and OGC API - Tiles.
+* Dynamic raster analytics by using OGC WMS by transmiting binary arrays of values, raw or RLE encoded, instead of pictorial representations.
 * Pixel based analysis is performed directly in JavaScript in the client side and visualized on the fly.
-* Vector visualization and query by location is possible using OGC Web Feature Service (WFS) and Sensor Observation Service (SOS). The client accepts both XML a JSON formats.
+* Vector visualization and query by location is possible using OGC Web Feature Service (WFS), Sensor Observation Service (SOS) and Sensor Things API (STA) and STA+. The client accepts both XML a JSON formats.
 * Direct visualization of GeoJSON and Cloud Optimized GeoTIFF (COG) from the Internet or in local drive.
-* Switch a layer semi-transparent, on and off.
-* Change the visualization style of a layer.
 * Get metadata about the layer.
+* Data download directly or using OGC Web Coverage Service v.1.0.
 
-Advanced functionalities:
-* Dynamic raster visualization (binary arrays).
-* Selections over raster and vector layers, and over on-the-fly calculated layers.
+Other functionalities:
+* Filters on raster and vector layers, and over on-the-fly calculated layers.
 * Animations/video.
 * Support to quality and uncertainty specifications from QualityML.
+* Compute quality measures.
 * GeoSpatial User Feedback (GUF) integrated.
 * Layers overlapping (including calculator operations).
 * Confusion matrices calculation.
 * Raster reclassification.
 * Support to quality operations.
-* Support to SOS layers (also WFS vector layers in JSON and XML).
-* Previous state/view recovery.
 * Support to provenance.
-* Add and delete layers.
-* Change name of layers and styles.
-* Reorganization of layers in the legend.
+* Previous state/view recovery.
+* The user can add new layers.
+* Reorganization of layers in the legend,
+* Change the visualization style of a layer.
+* Support to multiple projections.
+
 
 ![image](https://github.com/opengeospatial/developer-events/assets/5230444/d4a49747-4fbf-4ec2-acd5-1ee3afb2e280)
 
