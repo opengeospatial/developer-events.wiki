@@ -157,7 +157,7 @@ Requirements:
 
 ### A closer look at the MiraMon Map Browser
 
-The [MiraMon Map Browser](https://www.miramon.cat/USA/Prod-LectorUniversal.htm) is a tool for the visualization, analysis and download tool that runs in modern web browsers. Only based on HTML5 and JavaScript, it uses Open Geospatial Consortium web service and web APIs and show the data to the user in a map format. The JavaScript client is able to combine AJAX, binary arrays with several web services and web APIs including WMS/WMTS protocol. In the case of remote sensing data, the information is structured in coverages.
+The [MiraMon Map Browser](https://www.miramon.cat/USA/Prod-LectorUniversal.htm) is a visualization, analysis and download tool that runs in modern web browsers. Only based on HTML5 and JavaScript, it uses Open Geospatial Consortium web service and web APIs and show the data to the user in a map format. The JavaScript client is able to combine AJAX, binary arrays with several web services and web APIs including WMS/WMTS protocol. In the case of remote sensing data, the information is structured in coverages.
 
 The source code is available from: https://github.com/grumets/MiraMonMapBrowser
 
