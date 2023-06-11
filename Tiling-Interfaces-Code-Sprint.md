@@ -74,9 +74,9 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-06-12 || **Day #1: Kick-Off**
 | | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:15 - 09:30 | Overview and Sprint Goals for OGC API - Tiles - Jerome St Louis and Joan Masó | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:30 - 09:45 | Overview and Sprint Goals for OGC API - Maps - Joan Masó and Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:45 - 10:00 | Overview and Sprint Goals for Changesets API - Joan Masó and Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:15 - 09:30 | Overview and Sprint Goals for OGC API - Tiles - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:30 - 09:45 | Overview and Sprint Goals for OGC API - Maps - Joan Masó | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 | Overview and Sprint Goals for Changesets API - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 10:15 | Overview and Sprint Goals for Vector Tiles Extension to GeoPackage - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:15 - 10:30 | Overview and Sprint Goals for Variable Width Tile Matrix - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 10:45 | Overview and Sprint Goals for OGC WMTS - Joan Masó | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
