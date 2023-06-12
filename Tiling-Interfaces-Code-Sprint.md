@@ -67,7 +67,7 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule :calendar:
 
-The code sprint will be held on EDT (Eastern Daylight Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on CDT/ UTC-5 (Central Daylight Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20230612&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=605) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams). 
 
 Date |Time | Day/ Activity | Discord channel
@@ -135,7 +135,7 @@ Requirements: Basic knowledge about web APIs and Docker.
 
 **Stream leader:** Joana Simoes
 
-**Proposed schedule:** 12<sup>th</sup> of June, 11:45 - 12:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+**Proposed schedule:** 12<sup>th</sup> of June, 11:45 - 12:30 CDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 ### Testing implementations for Compliance to OGC Standards
 
@@ -153,7 +153,7 @@ Requirements:
 **Stream leader:** Gobe Hobona
 
 **Proposed schedule:** 
-12<sup>th</sup> of June, 13:45 - 14:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+12<sup>th</sup> of June, 13:45 - 14:30 CDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 ### A closer look at the MiraMon Map Browser
 
@@ -214,4 +214,4 @@ Purpose of the tutorial:
 **Stream leader:** Núria Julià
 
 **Proposed schedule:** 
-12<sup>th</sup> of June, 14:45 - 15:30 EDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+12<sup>th</sup> of June, 14:45 - 15:30 CDT - https://www.timeanddate.com/worldclock/meetingtime.html?day=12&month=6&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
