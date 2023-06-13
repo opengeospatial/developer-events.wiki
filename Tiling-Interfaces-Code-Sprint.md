@@ -93,7 +93,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 14:30 | GeoPackage Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:30 - 16:30 | Fixing QGIS and GDAL MVT Support Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:30 - 15:30 | Fixing QGIS and GDAL MVT Support Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 16:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:00 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-06-14 || **Day #3: Final Day**
