@@ -24,9 +24,7 @@ AGC is interested in 3395 vector tiles in geopackage. The question for future ex
 
 Application of OGC API - Tiles in OGC SensorThings API and OGC API - Connected Systems.
 
-
-
-
+An initiative to develop content for the OGC e-learning resource https://opengeospatial.github.io/e-learning/ogcapi-tiles/text/basic-index.html
 
 
 
