@@ -73,7 +73,7 @@ This is the schedule for the main track. For the mentor stream, please check the
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-06-12 || **Day #1: Kick-Off**
-| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:15 | [Welcome remarks from the Initiative Manager and Event Host - audio for the whole session](https://portal.ogc.org/files/?artifact_id=105220) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:30 | Overview and Sprint Goals for OGC API - Tiles - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:30 - 09:45 | Overview and Sprint Goals for OGC API - Maps - Joan Masó | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 | Overview and Sprint Goals for Changesets API - Jerome St Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
@@ -86,19 +86,19 @@ Date |Time | Day/ Activity | Discord channel
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 15:45 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 15:45 - 16:30 | Releasable Basemap Tile prototype presentation - AGC| V:👥 [#Main Stage](https://discord.gg/kZADQ9VNEN)
-| | 16:30 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:30 - 17:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=105221) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-06-13 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 | [Stand-up & demos](https://portal.ogc.org/files/?artifact_id=105222) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 14:30 | GeoPackage Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:30 - 15:30 | Fixing QGIS and GDAL MVT Support Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 16:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 16:00 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:00 - 17:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=105224) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-06-14 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 | Stand-up & demos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 11:00 | [Stand-up & demos](https://portal.ogc.org/files/?artifact_id=105225) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
