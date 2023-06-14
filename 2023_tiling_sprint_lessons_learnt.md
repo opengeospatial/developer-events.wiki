@@ -12,6 +12,20 @@ For future code sprints, it would be great to provide more information about the
 
 For students, it would be good to offer some specific instructions to help students prepare for the code sprint.
 
+The ability of CDB to store a variety of content suggests that CDB could become more of an OGC Data Store.
+
+The mobile library of geopackage is useful for consuming and creating geopackage. https://github.com/ngageoint?q=geopackage&type=all&language=&sort=
+
+## Recommendations for future work
+
+Include vector tiles activity in the forthcoming CDB Sprint. The work done in Testbed-16 could serve as input into the vector tiles activity.
+
+AGC is interested in 3395 vector tiles in geopackage. The question for future experimentation is whether this could be specified so that it can be implemented by any developer.
+
+Application of OGC API - Tiles in OGC SensorThings API and OGC API - Connected Systems.
+
+
+
 
 
 
