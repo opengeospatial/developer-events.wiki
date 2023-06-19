@@ -102,7 +102,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/330744765)
+| | 15:00 - 17:00 | [Demos & Wrap-up](https://portal.ogc.org/files/?artifact_id=105255) | V::📣 [GotoMeet](http://www.gotomeeting.com/join/330744765)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
