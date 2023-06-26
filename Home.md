@@ -30,7 +30,7 @@ Code Sprint # | Venue | Date | Page
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| OGC API - Processes SWG Code Sprint
+B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [OGC API - Processes SWG Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-SWG-Code-Sprint)
 
 
 
