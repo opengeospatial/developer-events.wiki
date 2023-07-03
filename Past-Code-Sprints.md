@@ -70,29 +70,29 @@ A list of previous code sprints is below:
     \#2 *(virtual event). *Call for Participation [<span
     class="underline">here</span>](https://www.ogc.org/ogcevents/ogc-api-environmental-data-retrieval-edr-sprint-2).
 
--   2020: OGC Interoperable Simulation and Gaming (ISG) Sprint *(virtual
-    event). *Call for Participation [<span
+-   2020: OGC Interoperable Simulation and Gaming (ISG) Sprint (virtual
+    event). Call for Participation [<span
     class="underline">here</span>](https://portal.ogc.org/files/?artifact_id=94059).
     The Summary Engineering Report is [<span
     class="underline">here</span>](http://docs.ogc.org/per/20-087.html).
 
--   2020: OGC API – Common and OGC API – Features Sprint *(virtual
-    event). *Register [<span
+-   2020: OGC API – Common and OGC API – Features Sprint (virtual
+    event). Register [<span
     class="underline">here</span>](https://portal.ogc.org/public_ogc/register/q3_api.php). The
     Summary Engineering Report is [<span
     class="underline">here</span>](https://docs.ogc.org/per/20-091.html).
 
--   2020: OGC API – Maps Sprint *(virtual event). *Register [<span
+-   2020: OGC API – Maps Sprint (virtual event). Register [<span
     class="underline">here</span>](https://portal.ogc.org/public_ogc/register/q3_api.php). The
     Summary Engineering Report is [<span
     class="underline">here</span>](https://docs.ogc.org/per/20-090.html).
 
--   2020: OGC API – Coverages Sprint *(virtual event). *Register [<span
+-   2020: OGC API – Coverages Sprint (virtual event). Register [<span
     class="underline">here</span>](https://portal.ogc.org/public_ogc/register/q3_api.php).
 
 -   2020: [<span class="underline">OGC API Tiles
-    Sprint</span>](https://www.ogc.org/ogcevents/ogc-api-tiles-code-sprint-virtual-event) *(virtual
-    event)*: participants experimented with and validated the current
+    Sprint</span>](https://www.ogc.org/ogcevents/ogc-api-tiles-code-sprint-virtual-event) (virtual
+    event): participants experimented with and validated the current
     draft OGC API – Tiles specification. A blog post outlining the event
     is [<span
     class="underline">here</span>](https://www.ogc.org/blog/3233).
