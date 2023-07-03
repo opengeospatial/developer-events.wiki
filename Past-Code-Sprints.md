@@ -67,7 +67,7 @@ A list of previous code sprints is below:
     class="underline">here</span>](https://docs.ogc.org/per/21-008.html).
 
 -   2020: OGC API – Environmental Data Retrieval (EDR) Sprint
-    \#2 *(virtual event). *Call for Participation [<span
+    \#2 (virtual event). Call for Participation [<span
     class="underline">here</span>](https://www.ogc.org/ogcevents/ogc-api-environmental-data-retrieval-edr-sprint-2).
 
 -   2020: OGC Interoperable Simulation and Gaming (ISG) Sprint (virtual
