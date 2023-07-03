@@ -1,4 +1,4 @@
-The following OGC Sprints have been completed:
+A list of previous code sprints is below:
 
 -   2023: OGC Tiling Interfaces Code Sprint, focusing on Tiling
     standards. More information coming soon. Hybrid event held at NGA
