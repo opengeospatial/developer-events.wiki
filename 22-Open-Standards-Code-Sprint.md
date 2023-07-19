@@ -29,7 +29,7 @@ This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candi
 
 ## Period and location
 
-The code sprint will take place from October 30<sup>th</sup> to September 1<sup>st</sup>, 2023.
+The code sprint will take place from October 30<sup>th</sup> to November 1<sup>st</sup>, 2023.
 
 The meeting will be **hybrid** and will take place at [Geovation Hub (London, UK)](https://geovation.uk/) and at the **OGC discord server**.
 
