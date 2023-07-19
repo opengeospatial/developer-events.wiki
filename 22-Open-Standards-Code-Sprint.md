@@ -125,7 +125,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 At the end the welcome session on the first day, projects and working groups will have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow. See examples: 
 
 * OGC API - Records, Peter Vretanos
-* OGC API - Processes, Peter Vretanos
+* OGC API - Processes, Benjamin Pross
 * Sensor Things API - Joan Masó/ Andreas Matheus
     
 ## Mentor streams
