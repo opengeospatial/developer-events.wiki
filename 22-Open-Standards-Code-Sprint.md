@@ -126,7 +126,7 @@ At the end the welcome session on the first day, projects and working groups wil
 
 * OGC API - Records, Peter Vretanos
 * OGC API - Processes, Peter Vretanos
-* Sensor Things API - Joan Masó
+* Sensor Things API - Joan Masó/ Andreas Matheus
     
 ## Mentor streams
 
