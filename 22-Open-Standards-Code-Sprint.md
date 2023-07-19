@@ -103,8 +103,11 @@ Registration is free for everyone. A registration link will be available soon. A
 
 ## Which OGC standards or domain working groups are going to participate?
 
-Please add your working group bellow. Example:
-* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://discord.com/channels/874597684873400331/989184709277937694
+Please add your working group bellow.
+
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
+* [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
+* [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
 
 ## Which projects are going to participate?
 
@@ -121,9 +124,10 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 At the end the welcome session on the first day, projects and working groups will have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow. See examples: 
 
-* OGC API - DGGS, Jerome St-Louis
-* GeoPython (e.g.: pygeoapi, pycsw, OWSLib, pygeometa), Tom Kralidis
-  
+* OGC API - Records, Peter Vretanos
+* OGC API - Processes, Peter Vretanos
+* Sensor Things API - Joan Masó
+    
 ## Mentor streams
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section called "mentoring", which contains multiple channels. All the mentor streams will take place in the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session" of the past "Open Standards and Open Software Code Sprint". If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf). See example:
