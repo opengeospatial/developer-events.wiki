@@ -11,7 +11,7 @@ Code sprints are three-day events, where all synergies are focused on one or mor
 --->
 
 #### Universal Code Sprints :stars:
-These sprints are open to all OGC Standards. All Standards Working Groups and Domain Working Groups are in scope.
+These sprints are open to all OGC Standards. All Standards Working Groups and Domain Working Groups are in scope. They are organised by OGC staff, along with alliance partners.
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
@@ -23,9 +23,9 @@ Code Sprint # | Venue | Date | Page
 [19](https://developer.ogc.org/sprints/19/) | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
 [20](https://developer.ogc.org/sprints/20/) | Hybrid | 25<sup>th</sup>-27<sup>th</sup> April 2023| [Open Standards and Open Source Software Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
 [21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
-[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [OGC Code Sprint](https://github.com/opengeospatial/developer-events/wiki) . Geovation Hub in London, England.
+[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki//22-Open-Standards-Code-Sprint)
 
-#### Focused Sprints :mag_right:
+#### Focused Code Sprints :mag_right:
 These code sprints focus in a limited group of standards and they are organised by the Working Groups. 
 
 Code Sprint # | Venue | Date | Page
