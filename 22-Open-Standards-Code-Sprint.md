@@ -29,7 +29,7 @@ This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candi
 
 ## Period and location
 
-The code sprint will take place from October 30<sup>th</sup> to September 1<sup>st</sup>, 2022.
+The code sprint will take place from October 30<sup>th</sup> to September 1<sup>st</sup>, 2023.
 
 The meeting will be **hybrid** and will take place at [Geovation Hub (London, UK)](https://geovation.uk/) and at the **OGC discord server**.
 
@@ -109,7 +109,7 @@ Please add your working group bellow. Example:
 ## Which projects are going to participate?
 
 Please add your software project bellow. Example:
-* [ldproxy](https://github.com/interactive-instruments/ldproxy). Contact: Clemens Portele ([@cportele](https://github.com/cportele), portele@interactive-instruments.de)
+* [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
 
 ## Collaborate activities
 
