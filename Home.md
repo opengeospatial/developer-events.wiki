@@ -10,8 +10,8 @@ Code sprints are three-day events, where all synergies are focused on one or mor
 * Fill out [this form]() if you wish to apply for funding to attend a code sprint.
 --->
 
-#### Type 1 Code Sprints (covering several OGC Standards)
-
+#### Universal Code Sprints :stars:
+These sprints are open to all OGC Standards. All Standards Working Groups and Domain Working Groups are in scope.
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
@@ -25,8 +25,8 @@ Code Sprint # | Venue | Date | Page
 [21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
 [22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [OGC Code Sprint](https://github.com/opengeospatial/developer-events/wiki) . Geovation Hub in London, England.
 
-#### Type 2 Code Sprints (covering a subset of OGC Standards)
-
+#### Focused Sprints :mag_right:
+These code sprints focus in a limited group of standards and they are organised by the Working Groups. 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
