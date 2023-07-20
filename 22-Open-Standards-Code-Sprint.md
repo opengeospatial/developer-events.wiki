@@ -109,7 +109,7 @@ Please add your working group bellow.
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
 * [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
 * [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
-* [CDB](), breakout room https://discord.gg/6jHyX6Eas3
+* [CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
   
 ## Which projects are going to participate?
 
