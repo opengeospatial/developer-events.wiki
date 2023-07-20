@@ -108,7 +108,9 @@ Please add your working group bellow.
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
 * [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
-
+* [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
+* [CBD](), breakout room https://discord.gg/6jHyX6Eas3
+  
 ## Which projects are going to participate?
 
 Please add your software project bellow. Example:
