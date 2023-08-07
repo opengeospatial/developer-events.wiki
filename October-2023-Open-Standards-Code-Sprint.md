@@ -103,14 +103,15 @@ Registration is free for everyone. A registration link will be available soon. A
 
 ## Which OGC standards or domain working groups are going to participate?
 
-Please add your working group bellow.
+Please add your working group below.
 
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
 * [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
 * [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
 * [CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
-  
+* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
+
 ## Which projects are going to participate?
 
 Please add your software project bellow. Example:
@@ -129,6 +130,7 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC API - Records, Peter Vretanos
 * OGC API - Processes, Benjamin Pross
 * Sensor Things API - Joan Masó/ Andreas Matheus
+* JSON-FG - Clemens Portele / Peter Vretanos
     
 ## Mentor streams
 
