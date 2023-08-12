@@ -114,7 +114,8 @@ Please add your working group below.
 
 ## Which projects are going to participate?
 
-Please add your software project bellow. Example:
+Please add your software project below. Example:
+* [pygeoapi](https://pygeoapi.io). Contact: Tom Kralidis ([@tomkralidis](https://github.com/tomkralidis), tomkralidis at gmail.com)
 * [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
 
 ## Collaborate activities
@@ -125,16 +126,16 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 ## Project and Working Group Pitches
 
-At the end the welcome session on the first day, projects and working groups will have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list bellow. See examples: 
+At the end the welcome session on the first day, projects and working groups will have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list below. See examples: 
 
-* OGC API - Records, Peter Vretanos
+* OGC API - Records, Peter Vretanos / Tom Kralidis
 * OGC API - Processes, Benjamin Pross
-* Sensor Things API - Joan Masó/ Andreas Matheus
+* Sensor Things API - Joan Masó / Andreas Matheus
 * JSON-FG - Clemens Portele / Peter Vretanos
     
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section called "mentoring", which contains multiple channels. All the mentor streams will take place in the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session" of the past "Open Standards and Open Software Code Sprint". If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf). See example:
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section called "mentoring", which contains multiple channels. All the mentor streams will take place in the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS). If you would like to be a mentor, please add your name and project below. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session" of the past "Open Standards and Open Software Code Sprint". If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf). See example:
 
 * pygeoapi - Mentor: Antonio Cerciello ([@pascallike](https://github.com/PascalLike))
   
@@ -148,4 +149,4 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 **Proposed schedule:** [30<sup>th</sup> of October, 11:30 - 12:00 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
-If you would like to present a tutorial, please add an entry bellow. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board).
+If you would like to present a tutorial, please add an entry below. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board).
