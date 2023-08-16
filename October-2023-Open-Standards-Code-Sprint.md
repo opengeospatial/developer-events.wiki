@@ -99,7 +99,7 @@ Use this [form]() to apply for funding support (conditions will apply).
 
 ## Register
 
-Registration is free for everyone. A registration link will be available soon. At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/231030os_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Which OGC standards or domain working groups are going to participate?
 
