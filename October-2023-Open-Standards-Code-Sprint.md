@@ -105,13 +105,18 @@ Please add your working group below.
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
 * [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
 * [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
-* [CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
+* [OGC CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
+* [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
+* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
+* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-maps)
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 
 ## Which projects are going to participate?
 
 Please add your software project below. Example:
 * [pygeoapi](https://pygeoapi.io). Contact: Tom Kralidis ([@tomkralidis](https://github.com/tomkralidis), tomkralidis at gmail.com)
+* [GNOSIS](http://gnosis.earth). Contact: Jerome St-Louis ([@jerstlouis](https://github.com/jerstlouis), jerome at ecere.com)
 * [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
 
 ## Collaborate activities
@@ -128,6 +133,11 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC API - Processes, Benjamin Pross
 * Sensor Things API - Joan Masó / Andreas Matheus
 * JSON-FG - Clemens Portele / Peter Vretanos
+* OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
+* OGC API - DGGS, Jerome St-Louis
+* OGC API - Maps, Jerome St-Louis
+* OGC API - Coverages, Jerome St-Louis
+* OGC Styles & Symbology, Jerome St-Louis
     
 ## Mentor streams
 
