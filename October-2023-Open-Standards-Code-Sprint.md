@@ -6,15 +6,27 @@
 
 [[/images/geovation-logo.png|width=200px|logos]]
 
+
 ## Sponsored by:
 
 <table>
+
+<tr style="background-color:#FFFFFF">
+<td>
+<span style="color:black;font-weight:bold">Gold-level Sponsor</span>
+
+[<img src="https://developer.ogc.org/sprints/20/assets/img/logos/os.svg" width="200"/>](https://www.ordnancesurvey.co.uk/)
+</td>
+</tr>
+
 <tr style="background-color:#FFFFFF">
 <td>
 <span style="color:black;font-weight:bold">Silver-level Sponsor</span>
 
 [<img src="https://developer.ogc.org/sprints/22/assets/img/logos/eu_satcen.jpeg" width="200"/>](https://www.satcen.europa.eu/)
 </td>
+</tr>
+
 </table>
 
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for more information about sponsorship packages.
