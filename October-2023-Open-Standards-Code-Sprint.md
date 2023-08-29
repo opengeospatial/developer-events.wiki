@@ -50,7 +50,7 @@ Discord app download: https://discord.com/download
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
 ## Schedule
-The times below are in GMT (UTC+0) - local time in **London** during the period of the code sprint. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NjNvcWhkc2JiM3Q2cGZub2J0aG5qMmJnaDMganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org).  
+The times below are in local time in **London** during the period of the code sprint. Please be aware that on October 29, the clocks will change from BST (UTC+1) to GMT (UTC+0). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NjNvcWhkc2JiM3Q2cGZub2J0aG5qMmJnaDMganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org).  
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
