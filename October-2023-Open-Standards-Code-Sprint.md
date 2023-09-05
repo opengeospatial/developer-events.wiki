@@ -42,7 +42,7 @@
 
 <tr style="background-color:#FFFFFF">
 <td>
-<a href="https://dstl.gov.uk">
+<a href="https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory">
 <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" width="200"/></a>
 </td>
 </tr>
