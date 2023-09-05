@@ -35,13 +35,15 @@
 
 <tr style="background-color:#FFFFFF">
 <td>
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" width="200"/>
+<a href="https://www.nga.nil">
+<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" width="200"/></a>
 </td>
 </tr>
 
 <tr style="background-color:#FFFFFF">
 <td>
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" width="200"/>
+<a href="https://dstl.gov.uk">
+<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" width="200"/></a>
 </td>
 </tr>
 
