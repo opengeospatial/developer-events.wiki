@@ -35,7 +35,7 @@
 
 <tr style="background-color:#FFFFFF">
 <td>
-<a href="https://www.nga.nil">
+<a href="https://www.nga.mil">
 <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" width="200"/></a>
 </td>
 </tr>
