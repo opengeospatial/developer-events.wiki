@@ -31,21 +31,7 @@
 
 ## Supported by:
 
-<table>
 
-<tr style="background-color:#FFFFFF">
-<td>
-[<img src="https://developer.ogc.org/sprints/20/assets/img/logos/nga-logo-2.png" width="200"/>](https://nga.mil/)
-</td>
-</tr>
-
-<tr style="background-color:#FFFFFF">
-<td>
-[<img src="https://developer.ogc.org/sprints/22/assets/img/logos/dstl-logo.png" width="200"/>](https://dstl.gov.uk/)
-</td>
-</tr>
-
-</table>
 
 
 
