@@ -29,6 +29,26 @@
 
 </table>
 
+## Supported by:
+
+<table>
+
+<tr style="background-color:#FFFFFF">
+<td>
+[<img src="https://developer.ogc.org/sprints/20/assets/img/logos/nga-logo-2.png" width="200"/>](https://nga.mil/)
+</td>
+</tr>
+
+<tr style="background-color:#FFFFFF">
+<td>
+[<img src="https://developer.ogc.org/sprints/22/assets/img/logos/dstl-logo.png" width="200"/>](https://dstl.gov.uk/)
+</td>
+</tr>
+
+</table>
+
+
+
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for more information about sponsorship packages.
 
 ## Topics
