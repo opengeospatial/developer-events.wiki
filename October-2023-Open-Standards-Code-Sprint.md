@@ -41,7 +41,7 @@
 
 <tr style="background-color:#FFFFFF">
 <td>
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.png" width="200"/>
+<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo-1.png" width="200"/>
 </td>
 </tr>
 
