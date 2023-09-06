@@ -149,12 +149,14 @@ Please add your working group below.
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
+* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 
 ## Which projects are going to participate?
 
 Please add your software project below. Example:
 * [pygeoapi](https://pygeoapi.io). Contact: Tom Kralidis ([@tomkralidis](https://github.com/tomkralidis), tomkralidis at gmail.com)
 * [GNOSIS](http://gnosis.earth). Contact: Jerome St-Louis ([@jerstlouis](https://github.com/jerstlouis), jerome at ecere.com)
+* [ldproxy](https://github.com/interactive-instruments/ldproxy). Contact: Clemens Portele ([@cportele](https://github.com/cportele), portele at interactive-instruments.de)
 * [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
 
 ## Collaborate activities
@@ -176,6 +178,7 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC API - Coverages, Jerome St-Louis
 * OGC API - DGGS, Jerome St-Louis
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
+* OGC API - Features - Clemens Portele / Peter Vretanos
     
 ## Mentor streams
 
