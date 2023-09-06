@@ -150,6 +150,7 @@ Please add your working group below.
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
+* [OGC MUDDI](https://github.com/opengeospatial/muddi)
 
 ## Which projects are going to participate?
 
