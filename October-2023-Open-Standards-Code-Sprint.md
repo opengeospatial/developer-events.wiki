@@ -141,16 +141,16 @@ Please add your working group below.
 
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
-* [Sensor Things API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
-* [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
-* [OGC CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
-* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
 * [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval)
-* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
+* [OGC SensorThings API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
+* [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
+* [OGC CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
+* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC MUDDI](https://github.com/opengeospatial/muddi)
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
