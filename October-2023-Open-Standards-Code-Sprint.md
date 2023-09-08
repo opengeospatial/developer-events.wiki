@@ -147,7 +147,8 @@ Please add your working group below.
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
-* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-maps)
+* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
+* [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 * [OGC MUDDI](https://github.com/opengeospatial/muddi)
