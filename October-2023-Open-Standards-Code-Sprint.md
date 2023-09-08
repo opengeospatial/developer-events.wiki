@@ -153,6 +153,8 @@ Please add your working group below.
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 * [OGC MUDDI](https://github.com/opengeospatial/muddi)
 
+NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
+
 ## Which projects are going to participate?
 
 Please add your software project below. Example:
