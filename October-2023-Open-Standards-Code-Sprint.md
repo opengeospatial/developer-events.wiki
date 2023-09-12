@@ -139,6 +139,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 Please add your working group below.
 
+* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles)
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
@@ -153,7 +154,15 @@ Please add your working group below.
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC MUDDI](https://github.com/opengeospatial/muddi)
 
+
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
+
+
+**draft GEOINT Imagery Media for ISR (GIMI) Profile**
+
+* [Draft GIMI Profile of ISOBMFF and HEIF](https://portal.ogc.org/files/?artifact_id=105853)
+* [Draft ISOBMFF Handbook to help with understanding of the GIMI profile](https://portal.ogc.org/files/?artifact_id=105854)
+
 
 ## Which projects are going to participate?
 
