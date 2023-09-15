@@ -152,7 +152,9 @@ Please add your working group below.
 * [OGC CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
-* [OGC MUDDI](https://github.com/opengeospatial/muddi)
+* [MUDDI](https://github.com/opengeospatial/muddi)
+* [CityGML](https://github.com/opengeospatial/CityGML-3.0Encodings)
+* [IndoorGML](https://github.com/opengeospatial/IndoorGML-SWG)
 
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
