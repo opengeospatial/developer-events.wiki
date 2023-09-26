@@ -200,7 +200,7 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
 * OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
-* MUDDI - Neil Brammall / Carsten R[oensdorf 
+* MUDDI - Neil Brammall / Carsten Roensdorf 
     
 ## Mentor streams
 
