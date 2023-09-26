@@ -206,9 +206,19 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 * pygeoapi - Mentor: Antonio Cerciello ([@pascallike](https://github.com/PascalLike))
   
-Date |Time | Day/ Activity | Discord channel
-------|------|------|------------
-2023-10-30 |Time not conflicting with Events |Project X Mentor available for onboarding | [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)
+###  Security Approaches for implementations of OGC API Standards
+
+OGC API Standards require a description in OpenAPI v3.x From a security perspective, OpenAPI defines different schemes that can be used to protect the deployed endpoint.
+In the talk, these different schemes are introduced and their use with the OGC APIs is introduced and discussed. Does and don’ts will be named.
+After the conclusions, the future work section is going to illustrate the approach for implementing confidentiality and integrity with multi user access leveraging the STAplus API.
+
+Technologies: OpenAPI, REST
+
+Requirements: A basic understanding of OGC API is recommended.
+
+Stream leaders: Andreas Matheus, Joan Maso, Hylke van der Schaaf
+
+**Proposed schedule:** [30<sup>th</sup> of September, 13:30 - 14:10 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ###  Mentor Stream Onboarding Session
 
