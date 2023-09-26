@@ -18,35 +18,33 @@
 [<img src="https://developer.ogc.org/sprints/20/assets/img/logos/os.svg" width="200"/>](https://www.ordnancesurvey.co.uk/)
 </td>
 </tr>
+</table>
 
+<table>
 <tr style="background-color:#FFFFFF">
-<td>
-<span style="color:black;font-weight:bold">Silver-level Sponsor</span>
-
-[<img src="https://developer.ogc.org/sprints/22/assets/img/logos/eu_satcen.jpeg" width="200"/>](https://www.satcen.europa.eu/)
-</td>
+    <span style="color:black;font-weight:bold">Silver-level Sponsors</span>
 </tr>
-
+<tr>
+    <td>
+    <a href="https://www.satcen.europa.eu/">
+    <img src="https://developer.ogc.org/sprints/22/assets/img/logos/eu_satcen.jpeg" height="50"/></a>
+    </td>
+    <td>
+    <a href="https://www.nga.mil">
+    <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" height="50"/></a>
+    </td>
+</tr>
 </table>
 
 ## Supported by:
 
 <table>
-
-<tr style="background-color:#FFFFFF">
-<td>
-<a href="https://www.nga.mil">
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" width="200"/></a>
-</td>
-</tr>
-
 <tr style="background-color:#FFFFFF">
 <td>
 <a href="https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory">
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" width="200"/></a>
+<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" height="50"/></a>
 </td>
 </tr>
-
 </table>
 
 
@@ -79,9 +77,9 @@ Date |Time | Day/ Activity | Discord channel
 2023-10-12 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:05 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:05 - 14:25 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:25 - 14:50 | Overview of NGIIS GIMI Profile | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:25 - 14:50 | Overview of NGIIS GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:00 - 16:00 | Optional Discussion on GIMI Profile | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:00 - 16:00 | Optional Discussion on GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-10-30 || **Day #1: Kick-Off**
 | | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:30 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
