@@ -4,7 +4,7 @@
 
 ## Hosted by
 
-[[/images/geovation-logo.png|width=200px|logos]]
+[[/images/geovation-logo.png|height=50px|logos]]
 
 
 ## Sponsored by:
