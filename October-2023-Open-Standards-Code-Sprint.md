@@ -194,12 +194,13 @@ At the end the welcome session on the first day, projects and working groups wil
 * Sensor Things API - Joan Masó / Andreas Matheus
 * JSON-FG - Clemens Portele / Peter Vretanos
 * OGC API - Maps, Joan Masó / Jerome St-Louis
-* OGC Styles & Symbology, Jerome St-Louis
+* OGC Styles & Symbology, Jerome St-Lou
 * OGC API - Coverages, Jerome St-Louis
 * OGC API - DGGS, Jerome St-Louis
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
 * OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
+* MUDDI - Neil Brammall / Carsten R[oensdorf 
     
 ## Mentor streams
 
