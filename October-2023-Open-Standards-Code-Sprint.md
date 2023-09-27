@@ -161,7 +161,7 @@ Please add your working group below.
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
 
 
-**Draft GEOINT Imagery Media for ISR (GIMI) Profile**
+### Draft GEOINT Imagery Media for ISR (GIMI) Profile
 
 The code sprint will also explore OGC API - Tiles support of the GIMI Profile.
 
