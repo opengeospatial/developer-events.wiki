@@ -63,6 +63,12 @@ The meeting will be **hybrid** and will take place at [Geovation Hub (London, UK
 
 [<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
 
+Here is a list of recommended hotels:
+
+* Premier Inn London Farringdon (Smithfield) hotel: https://maps.app.goo.gl/ZBmNgG9TRkJwjeoTA
+* Hotel nhow London: https://maps.app.goo.gl/ifxPWtggXaUxuimWA
+* Marrable's Hotel (formerly The Zetter Hotel): https://goo.gl/maps/6Qz1BCKn3tvFhk5L7 
+
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
 Discord app download: https://discord.com/download
