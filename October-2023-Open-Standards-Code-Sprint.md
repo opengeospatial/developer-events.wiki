@@ -305,7 +305,7 @@ Technologies:
 
 Requirements:
 
-Stream leaders: Andreas Matheus, Joan Maso, Hylke van der Schaaf
+Stream leaders: Joan Maso
 
 **Proposed schedule:** [30<sup>th</sup> of September, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
@@ -319,4 +319,29 @@ Requirements:
 
 Stream leaders: Gonçalo Lopes, André Almeida, Antonio Cerciello
 
-**Proposed schedule:** [30<sup>th</sup> of September, 16:15 - 17:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of September, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+
+###  EMPTY SLOT 1
+
+Description
+
+Technologies:
+
+Requirements:
+
+Stream leaders: 
+
+**Proposed schedule:** [30<sup>th</sup> of September, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+
+###  EMPTY SLOT 2
+
+Description
+
+Technologies:
+
+Requirements:
+
+Stream leaders: 
+
+**Proposed schedule:** [30<sup>th</sup> of September, 19:10 - 19:50 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
