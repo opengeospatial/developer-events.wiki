@@ -156,6 +156,7 @@ Please add your working group below.
 * [MUDDI](https://github.com/opengeospatial/muddi)
 * [CityGML](https://github.com/opengeospatial/CityGML-3.0Encodings)
 * [IndoorGML](https://github.com/opengeospatial/IndoorGML-SWG)
+* [TrainingDML-AI](https://github.com/opengeospatial/TrainingDML-AI_SWG)
 
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
