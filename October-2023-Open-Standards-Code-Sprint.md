@@ -232,7 +232,7 @@ Technologies: OpenAPI, REST
 
 Requirements: A basic understanding of OGC API is recommended.
 
-Stream leaders: Andreas Matheus, Joan Maso, Hylke van der Schaaf
+Stream leaders: Andreas Matheus, Hylke van der Schaaf
 
 **Proposed schedule:** [30<sup>th</sup> of September, 13:30 - 14:10 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
