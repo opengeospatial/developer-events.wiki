@@ -199,7 +199,7 @@ At the end the welcome session on the first day, projects and working groups wil
 * Sensor Things API - Joan Masó / Andreas Matheus
 * JSON-FG - Clemens Portele / Peter Vretanos
 * OGC API - Maps, Joan Masó / Jerome St-Louis
-* OGC Styles & Symbology, Jerome St-Lou
+* OGC Styles & Symbology, Jerome St-Louis
 * OGC API - Coverages, Jerome St-Louis
 * OGC API - DGGS, Jerome St-Louis
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
