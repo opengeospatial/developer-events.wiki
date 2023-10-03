@@ -67,7 +67,7 @@ Here is a list of recommended hotels:
 
 * Premier Inn London Farringdon (Smithfield) hotel: https://maps.app.goo.gl/ZBmNgG9TRkJwjeoTA
 * Hotel nhow London: https://maps.app.goo.gl/ifxPWtggXaUxuimWA
-* Marrable's Hotel (formerly The Zetter Hotel): https://uk.hotels.com/ho394485/the-zetter-hotel-london-united-kingdom/ 
+* Marrable's Hotel (formerly The Zetter Hotel): https://maps.app.goo.gl/sbw9qZAfsdu6vjW29 
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
