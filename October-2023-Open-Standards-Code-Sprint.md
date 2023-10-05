@@ -94,7 +94,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:45 - 10:00 | Introduction to the NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 12:30 | Practical Work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:30 - 12:30 | MUDDI Breakout session (Room Hilary) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 | Early dinner | 🍜
