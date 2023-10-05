@@ -82,17 +82,19 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------
 2023-10-12 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:05 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:05 - 14:25 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:25 - 14:50 | Overview of NGIIS GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:05 - 14:15 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:15 - 14:30 | Introduction to MUDDI and NUAR - Neil Brammall | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 14:50 | Introduction to the NGIIS GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:00 - 16:00 | Optional Discussion on GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-10-30 || **Day #1: Kick-Off**
 | | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:15 - 09:30 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:30 - 09:45 | Overview of NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:45 - 10:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 11:00 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:30 - 09:45 | Introduction to MUDDI and NUAR - Neil Brammall | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:45 - 10:00 | Introduction to the NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 11:30 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 | Early dinner | 🍜
