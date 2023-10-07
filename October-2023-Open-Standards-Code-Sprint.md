@@ -210,7 +210,6 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
 * MUDDI - Neil Brammall / Carsten Roensdorf 
-* TrainingDML-AI - Ruixiang Liu
     
 ## Mentor streams
 
