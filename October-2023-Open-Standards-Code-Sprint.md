@@ -328,8 +328,6 @@ Stream leaders: Gonçalo Lopes, André Almeida, Antonio Cerciello
 
 ###  GeoPose 1-on-1 Tutorial
 
-Description
-
 This tutorial will introduce the OGC GeoPose standard to participants and showcase example implementations from the developer community.
 
 Presenters during the tutorial will include, in sequence:
@@ -343,7 +341,7 @@ Technologies:
 
 Requirements:
 
-Stream leaders: 
+Stream leaders:  Steve Smyth, Rob Smith, James Clark, Mikel Salazar
 
 **Proposed schedule:** [30<sup>th</sup> of October, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
