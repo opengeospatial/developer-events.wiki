@@ -337,6 +337,7 @@ Presenters during the tutorial will include, in sequence:
     * Tracking a cyclist from a moving vehicle with LiDAR in Testbed-17
     * Tracking vehicles from roadside video cameras in Testbed-19 
 * James Clarke
+    An Introduction to the Hillyfields Bubble - a multipurpose dataset captured in support of the development of OGC prototypes.
 * Mikel Salazar
 
 Technologies:
