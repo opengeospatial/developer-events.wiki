@@ -334,6 +334,8 @@ Presenters during the tutorial will include, in sequence:
 
 * Carl Steve Smith
 * Rob Smith
+    * Tracking a cyclist from a moving vehicle with LiDAR in Testbed-17
+    * Tracking vehicles from roadside video cameras in Testbed-19 
 * James Clarke
 * Mikel Salazar
 
