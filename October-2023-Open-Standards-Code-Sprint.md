@@ -332,10 +332,10 @@ This tutorial will introduce the OGC GeoPose standard to participants and showca
 
 Presenters during the tutorial will include, in sequence:
 
-* Steve
-* Rob
-* James
-* Mikel
+* Carl Steve Smith
+* Rob Smith
+* James Clarke
+* Mikel Salazar
 
 Technologies:
 
