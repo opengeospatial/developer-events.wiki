@@ -237,7 +237,7 @@ Requirements: A basic understanding of OGC API is recommended.
 
 Stream leaders: Andreas Matheus, Hylke van der Schaaf
 
-**Proposed schedule:** [30<sup>th</sup> of September, 13:30 - 14:10 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 13:30 - 14:10 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ### A closer look at the MiraMon Map Browser
 
@@ -298,7 +298,7 @@ Purpose of the tutorial:
 **Stream leader:** Núria Julià
 
 **Proposed schedule:** 
-12<sup>th</sup> of June, 14:25 - 15:05 GMT - https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+[30<sup>th</sup> of October, 14:25 - 15:05 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ###  STA and STAplus hands-on
 
@@ -310,7 +310,7 @@ Requirements:
 
 Stream leaders: Joan Maso
 
-**Proposed schedule:** [30<sup>th</sup> of September, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ###  Capturing biosignals data and publishing them using OGC Standards
 
@@ -322,7 +322,7 @@ Requirements:
 
 Stream leaders: Gonçalo Lopes, André Almeida, Antonio Cerciello
 
-**Proposed schedule:** [30<sup>th</sup> of September, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 
 ###  EMPTY SLOT 1
@@ -335,7 +335,7 @@ Requirements:
 
 Stream leaders: 
 
-**Proposed schedule:** [30<sup>th</sup> of September, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ###  EMPTY SLOT 2
 
@@ -347,4 +347,4 @@ Requirements:
 
 Stream leaders: 
 
-**Proposed schedule:** [30<sup>th</sup> of September, 19:10 - 19:50 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=9&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 19:10 - 19:50 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
