@@ -339,14 +339,34 @@ Stream leaders:  Steve Smyth, Rob Smith, James Clark, Mikel Salazar
 
 **Proposed schedule:** [30<sup>th</sup> of October, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
-###  EMPTY SLOT 2
+###  Publish/Subscribe for OGC API Standards
 
 Description
 
+This tutorial will provide an overview of the Publish/Subscribe (PubSub) prototype conformance class for OGC API Standards. Participants will be invited to try out implementing the prototype.
+
+The tutorial will focus on the PubSub implementation for OGC API - Environmental Data Retrieval (EDR).
+
+Speakers, in sequence:
+
+* Chris Little - Introduction (10 mins)
+* Steve Olson - Aviation Use Case (10 mins)
+* Tom Kralidis - Demonstration (10 mins)
+* Questions & Answers (10 mins)
+
 Technologies:
+
+* Big Data
+* AsyncAPI
+* MQTT
+* etc.
 
 Requirements:
 
-Stream leaders: 
+Stream leaders:
+
+* Tom Kralidis
+* Steve Olson
+* Chris Little 
 
 **Proposed schedule:** [30<sup>th</sup> of October, 19:10 - 19:50 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
