@@ -33,21 +33,12 @@
     <a href="https://www.nga.mil">
     <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo-2.png" height="50"/></a>
     </td>
+    <td>
+    <a href="https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory"">
+    <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" height="50"/></a>
+    </td>
 </tr>
 </table>
-
-## Supported by:
-
-<table>
-<tr style="background-color:#FFFFFF">
-<td>
-<a href="https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory">
-<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/dstl-logo.jpeg" height="50"/></a>
-</td>
-</tr>
-</table>
-
-
 
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for more information about sponsorship packages.
 
