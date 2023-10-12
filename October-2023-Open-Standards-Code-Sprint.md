@@ -300,7 +300,7 @@ Technologies:
 
 Requirements:
 
-Stream leaders: Joan Maso
+Stream leaders: Joan Masó
 
 **Proposed schedule:** [30<sup>th</sup> of October, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
