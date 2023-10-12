@@ -84,7 +84,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:30 - 09:45 | Introduction to MUDDI and NUAR - Neil Brammall | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:45 - 10:00 | Introduction to the NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 11:30 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:45 - 12:15 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:30 - 12:30 | Practical Work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:30 - 12:30 | MUDDI Breakout session (Room Hilary) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
@@ -213,7 +213,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-**Proposed schedule:** [30<sup>th</sup> of October, 11:30 - 12:00 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 12:15 - 12:30 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 If you would like to present a tutorial, please add an entry below. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board).
 
