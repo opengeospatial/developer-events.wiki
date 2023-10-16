@@ -178,6 +178,7 @@ Please add your software project below. Example:
 * [GNOSIS](http://gnosis.earth). Contact: Jerome St-Louis ([@jerstlouis](https://github.com/jerstlouis), jerome at ecere.com)
 * [ldproxy](https://github.com/interactive-instruments/ldproxy). Contact: Clemens Portele ([@cportele](https://github.com/cportele), portele at interactive-instruments.de)
 * [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
+* [GeoNetwork](https://github.com/geonetwork/geonetwork-microservices/tree/main/modules/services/ogc-api-records). Contact: Florent Gravin [@fgravin](https://github.com/fgravin)
 
 ## Collaborate activities
 
