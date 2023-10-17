@@ -175,8 +175,27 @@ The code sprint will also explore OGC API - Tiles support of the GIMI Profile.
 
 ### Model for Underground Data Definition and Integration (MUDDI)
 
-The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities
+The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities. The following data model resources are made available
+1. [draft MUDDI 1.0 Conceptual Model specification ](tbd)
+2. draft MUDDI Generic Logical Model
+* [XMI file for Enterprise Architect](tbd)
+* [GML encoding](tbd) - to be developed for the codesprint
+* [JSON-FG encoding](tbd) - to be developed for the codesprint
+3. NUAR data model
+* [XMI file for Enterprise Architect](tbd)
+* [GML encoding(tbd) (tbc) 
+* [PostGIS schema](tbd) (tbc) 
 
+We will provide a variety of underground asset data in the UK (from asset owners as well as synthetic data) 
+* Gas
+* Elec
+* Water
+* Telco 
+![image](https://github.com/opengeospatial/developer-events/assets/29600124/a3f7f1c9-b2a8-4da9-8f85-75f6a195a667)
+Bring 
+	A GIS to visualise and interrogate data would be useful 
+	
+Your toolset to validate, transform and manipulate data  
 ## Collaborate activities
 
 What activities or tasks do you plan to work in code sprint?
