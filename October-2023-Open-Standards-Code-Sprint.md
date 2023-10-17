@@ -162,6 +162,9 @@ Please add your working group below.
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
 
+## Which projects are going to participate?
+
+Edit this section to add more information about a participating project.
 
 ### Draft GEOINT Imagery Media for ISR (GIMI) Profile
 
@@ -170,15 +173,9 @@ The code sprint will also explore OGC API - Tiles support of the GIMI Profile.
 * [Draft GIMI Profile of ISOBMFF and HEIF](https://portal.ogc.org/files/?artifact_id=105853)
 * [Draft ISOBMFF Handbook to help with understanding of the GIMI profile](https://portal.ogc.org/files/?artifact_id=105854)
 
+### Model for Underground Data Definition and Integration (MUDDI)
 
-## Which projects are going to participate?
-
-Please add your software project below. Example:
-* [pygeoapi](https://pygeoapi.io). Contact: Tom Kralidis ([@tomkralidis](https://github.com/tomkralidis), tomkralidis at gmail.com)
-* [GNOSIS](http://gnosis.earth). Contact: Jerome St-Louis ([@jerstlouis](https://github.com/jerstlouis), jerome at ecere.com)
-* [ldproxy](https://github.com/interactive-instruments/ldproxy). Contact: Clemens Portele ([@cportele](https://github.com/cportele), portele at interactive-instruments.de)
-* [Project X](). Contact: Some Name ([@githubID](), name@foo.org)
-* [GeoNetwork](https://github.com/geonetwork/geonetwork-microservices/tree/main/modules/services/ogc-api-records). Contact: Florent Gravin [@fgravin](https://github.com/fgravin)
+The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities
 
 ## Collaborate activities
 
