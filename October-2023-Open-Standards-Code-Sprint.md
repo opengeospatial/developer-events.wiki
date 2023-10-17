@@ -191,11 +191,12 @@ We will provide a variety of underground asset data in the UK (from asset owners
 * Elec
 * Water
 * Telco 
-![image](https://github.com/opengeospatial/developer-events/assets/29600124/a3f7f1c9-b2a8-4da9-8f85-75f6a195a667)
-Bring 
-	A GIS to visualise and interrogate data would be useful 
-	
-Your toolset to validate, transform and manipulate data  
+
+What you might want to bring along to the sprint
+* A GIS tool to visualise and interrogate data 
+* Your toolset to validate, transform and manipulate data  
+Safe Software will kindly provide an FME license to any codesprint participants for the purpose of this codesprint. Please contact the organisers if you are interested in accessing such an FME license.  
+
 ## Collaborate activities
 
 What activities or tasks do you plan to work in code sprint?
