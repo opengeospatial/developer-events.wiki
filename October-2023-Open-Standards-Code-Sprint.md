@@ -137,28 +137,28 @@ Use this [form]() to apply for funding support (conditions will apply).
 
 Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/231030os_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
-## Which OGC standards or domain working groups are going to participate?
+## Which OGC standards/specifications are going to participate?
 
 Please add your working group below.
 
-* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles)
+* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles), breakout room https://discord.gg/f4MSpMGq4Y
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records), breakout room https://discord.gg/qqRrjDa4R3
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes), breakout room https://discord.gg/VmjUR9sAhQ
-* [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
-* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
-* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
-* [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval)
-* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
+* [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems), breakout room https://discord.gg/aW9bjVSGYp
+* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps), breakout room https://discord.gg/T56R8r2tA2
+* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages), breakout room https://discord.gg/bAqcUETRSb
+* [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval), breakout room https://discord.gg/dEKKwGvBHj
+* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features), breakout room https://discord.gg/nrKt9HFNms
 * [OGC SensorThings API](https://github.com/opengeospatial/sensorthings), breakout room https://discord.gg/2qwy82bA82  
 * [GeoPose](https://github.com/opengeospatial/GeoPose), breakout room https://discord.gg/XXkAjCMst5
 * [OGC CDB](https://github.com/opengeospatial/CDBV2-2023-Summer-Workshop/wiki/Summer-2023-CDB-Workshop#documents), breakout room https://discord.gg/6jHyX6Eas3
-* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), channel https://discord.com/channels/874597684873400331/1016697694779080786
-* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
-* [MUDDI](https://github.com/opengeospatial/muddi)
-* [CityGML](https://github.com/opengeospatial/CityGML-3.0Encodings)
-* [IndoorGML](https://github.com/opengeospatial/IndoorGML-SWG)
-* [TrainingDML-AI](https://github.com/opengeospatial/TrainingDML-AI_SWG)
-
+* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json), breakout room https://discord.com/channels/874597684873400331/1016697694779080786
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology), breakout room https://discord.gg/hnNeHjkT7E
+* [MUDDI](https://github.com/opengeospatial/muddi), breakout room https://discord.gg/wssNrAWDMA
+* [CityGML](https://github.com/opengeospatial/CityGML-3.0Encodings), breakout room https://discord.gg/R5crvzcMmR
+* [IndoorGML](https://github.com/opengeospatial/IndoorGML-SWG), breakout room https://discord.gg/Pbfnw6hTw6
+* [TrainingDML-AI](https://github.com/opengeospatial/TrainingDML-AI_SWG), breakout room https://discord.gg/G732auXd44
+* [GEOINT Imagery Media for ISR (GIMI)](https://github.com/opengeospatial/TrainingDML-AI_SWG), breakout room https://discord.gg/D9aghuNMGk
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
 
