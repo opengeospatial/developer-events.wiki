@@ -91,7 +91,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 | Early dinner | 🍜
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 | Sponsors Remarks and Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2023-10-31 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 09:00 - 10:00 | JSON-FG Breakout session (Room Tenzing) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
