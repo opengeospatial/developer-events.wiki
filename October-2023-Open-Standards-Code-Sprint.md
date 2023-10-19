@@ -69,46 +69,46 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 ## Schedule
 The times below are in local time in **London** during the period of the code sprint. Please be aware that on October 29, the clocks will change from BST (UTC+1) to GMT (UTC+0). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations and [add it to your calendar 📅](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NjNvcWhkc2JiM3Q2cGZub2J0aG5qMmJnaDMganNpbW9lc0BvZ2Mub3Jn&tmsrc=jsimoes%40ogc.org).  
 
-Date |Time | Day/ Activity | Discord channel
-------|------|------|------------
+Date |Time | Day/ Activity | Discord channel | Room
+------|------|------|------------------------|-----
 2023-10-12 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:05 | [Welcome remarks - Joana Simoes  - audio for the whole session](https://portal.ogc.org/files/?artifact_id=106401)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:05 - 14:15 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:15 - 14:30 | Introduction to MUDDI and NUAR - Carsten Roensdorf | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:30 - 14:50 | Introduction to the NGIIS GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:00 - 16:00 | Optional Discussion on GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:05 | [Welcome remarks - Joana Simoes  - audio for the whole session](https://portal.ogc.org/files/?artifact_id=106401)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:05 - 14:15 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:15 - 14:30 | Introduction to MUDDI and NUAR - Carsten Roensdorf | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:30 - 14:50 | Introduction to the NGIIS GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 15:00 - 16:00 | Optional Discussion on GIMI Profile - Joe Stufflebeam | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
 2023-10-30 || **Day #1: Kick-Off**
-| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:15 - 09:30 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:30 - 09:45 | Introduction to MUDDI and NUAR - Amy Manefield and Carsten Roensdorf | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:45 - 10:00 | Introduction to the NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:45 - 12:15 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:30 - 12:30 | Practical Work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:30 - 12:30 | MUDDI Breakout session (Room Hilary) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 17:00 - 18:00 | Early dinner | 🍜
-| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Sponsors Remarks and Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 09:15 | Welcome remarks from the Initiative Manager and Event Host | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 09:15 - 09:30 | Overview of OGC Standards - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 09:30 - 09:45 | Introduction to MUDDI and NUAR - Amy Manefield and Carsten Roensdorf | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 09:45 - 10:00 | Introduction to the NGIIS GIMI Profile - Devon Sookhoo | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 10:00 - 10:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 10:45 - 12:15 | 5-minute introduction per project or working group - [more info](#project-and-working-group-pitches)|  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 11:30 - 12:30 | Practical Work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
+| | 11:30 - 12:30 | MUDDI Breakout session | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)| Hilary
+| | 12:30 - 13:30 | Lunch | 🍜 | Quadrant
+| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
+| | 17:00 - 18:00 | Early dinner | 🍜 | Quadrant
+| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
+| | 20:00 - 21:00 | Sponsors Remarks and Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 2023-10-31 || **Day #2**
-| | 09:00 - 10:00 | Practical work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:00 - 10:00 | JSON-FG Breakout session (Room Tenzing) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=105222)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 17:00 - 18:00 | Early dinner | 🍜
-| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Practical work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Tenzing
+| | 09:00 - 10:00 | JSON-FG Breakout session| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
+| | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=105222)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Kitchen
+| | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
+| | 12:30 - 13:30 | Lunch | 🍜 | Kitchen
+| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 17:00 - 18:00 | Early dinner | 🍜 | Quadrant
+| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 20:00 - 21:00 | Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 2023-11-01 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=104400)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:00 - 14:00 | Lunch | 🍜
-| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | Demos & Wrap-up<!--(https://portal.ogc.org/files/?artifact_id=104401)--> | V::📣 [GotoMeet](http://www.gotomeeting.com/join/922781253)
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=104400)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)| Quadrant, Tenzing
+| | 13:00 - 14:00 | Lunch | 🍜 | Quadrant
+| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 15:00 - 17:00 | Demos & Wrap-up<!--(https://portal.ogc.org/files/?artifact_id=104401)--> | V::📣 [GotoMeet](http://www.gotomeeting.com/join/922781253) | Quadrant
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
@@ -243,11 +243,11 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
   
 ###  Mentor Stream Onboarding Session
 
-On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS), room Tenzing.
 
 **Proposed schedule:** [30<sup>th</sup> of October, 12:15 - 12:30 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
-If you would like to present a tutorial, please add an entry below. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board).
+If you would like to present a tutorial, please add an entry below. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board). All tutorials will run on room Tenzing.
 
 ###  Security Approaches for implementations of OGC API Standards
 
