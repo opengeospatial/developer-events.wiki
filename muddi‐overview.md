@@ -11,3 +11,25 @@ The MUDDI Conceptual Model is designed as a common basis to create Logical Model
 * [XMI file for Enterprise Architect](tbd)
 * [GML encoding(tbd) (tbc) 
 * [PostGIS schema](tbd) (tbc) 
+
+We will provide a variety of underground asset data in the UK (from asset owners as well as synthetic data) 
+* Gas
+* Elec
+* Water
+* Telco 
+We are putting a focus on the network utility characteristics of MUDDI, though if you are interested in other subsurface domains, such as underground transport infrastructure, other manmade buried object, groundwater, soils, shallow geology etc, you are welcome to work on these as well. 
+
+If you have access to additional (test) dataset anywhere in the world, please bring them along. 
+
+We envisage several activities to take place at the sprint 
+* Evaluation and validation of subsurface utility network datasets. 
+* Derivation of Encodings from Logical Data Models specified in UML. 
+* Transformation of test datasets into encodings of the NUAR and or Generic Logical Data Models. 
+* Presenting transformed data on a simple online map.  
+* Comparison of testdata in its native encoding with data transformed into a MUDDI compliant data model. 
+ 
+What you might want to bring along to the sprint
+* A GIS tool to visualise and interrogate data 
+* Enthusiasm about underground data, data manipulation and making subsurface data more easily accessible, interoperable etc  
+* Your toolset to validate, transform and manipulate data  
+Safe Software will kindly provide an FME license to codesprint participants on request. Please contact the organisers if you are interested in accessing such an FME license.  
