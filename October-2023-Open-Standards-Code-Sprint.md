@@ -137,7 +137,7 @@ Use this [form]() to apply for funding support (conditions will apply).
 
 Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/231030os_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
-## Which OGC standards/specifications are going to participate?
+## Which OGC standards/specifications are in focus for the code sprint?
 
 Please add your working group below.
 
@@ -168,48 +168,11 @@ Edit this section to add more information about a participating project.
 
 ### Draft GEOINT Imagery Media for ISR (GIMI) Profile
 
-The code sprint will also explore OGC API - Tiles support of the GIMI Profile.
-
-* [Draft GIMI Profile of ISOBMFF and HEIF](https://portal.ogc.org/files/?artifact_id=105853)
-* [Draft ISOBMFF Handbook to help with understanding of the GIMI profile](https://portal.ogc.org/files/?artifact_id=105854)
+The GIMI documentation is [here](https://github.com/opengeospatial/developer-events/wiki/GIMI%E2%80%90overview).
 
 ### Model for Underground Data Definition and Integration (MUDDI)
 
-The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities. The following data model resources are made available
-(note that the following links are currently placeholders - they will work by the time the codesprint starts)
-1. [draft MUDDI 1.0 Conceptual Model specification ](https://portal.ogc.org/files/106383)
-2. draft MUDDI Generic Logical Model
-* [XMI file for Enterprise Architect](tbd)
-* [GML encoding](tbd) - to be developed for the codesprint
-* [JSON-FG encoding](tbd) - to be developed for the codesprint
-3. NUAR data model
-* [XMI file for Enterprise Architect](tbd)
-* [GML encoding(tbd) (tbc) 
-* [PostGIS schema](tbd) (tbc) 
-
-We will provide a variety of underground asset data in the UK (from asset owners as well as synthetic data) 
-* Gas
-* Elec
-* Water
-* Telco 
-We are putting a focus on the network utility characteristics of MUDDI, though if you are interested in other subsurface domains, such as underground transport infrastructure, other manmade buried object, groundwater, soils, shallow geology etc, you are welcome to work on these as well. 
-
-If you have access to additional (test) dataset anywhere in the world, please bring them along. 
-
-We envisage several activities to take place at the sprint 
-* Evaluation and validation of subsurface utility network datasets. 
-* Derivation of Encodings from Logical Data Models specified in UML. 
-* Transformation of test datasets into encodings of the NUAR and or Generic Logical Data Models. 
-* Presenting transformed data on a simple online map.  
-* Comparison of testdata in its native encoding with data transformed into a MUDDI compliant data model. 
- 
-What you might want to bring along to the sprint
-* A GIS tool to visualise and interrogate data 
-* Enthusiasm about underground data, data manipulation and making subsurface data more easily accessible, interoperable etc  
-* Your toolset to validate, transform and manipulate data  
-Safe Software will kindly provide an FME license to codesprint participants on request. Please contact the organisers if you are interested in accessing such an FME license.  
-
-
+An overview of the MUDDI-related work is [here](https://github.com/opengeospatial/developer-events/wiki/muddi%E2%80%90overview).
 
 ## Collaborate activities
 
