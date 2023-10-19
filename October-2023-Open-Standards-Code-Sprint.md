@@ -93,14 +93,14 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
 | | 20:00 - 21:00 | Sponsors Remarks and Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 2023-10-31 || **Day #2**
-| | 09:00 - 10:00 | Practical work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Kitchen
+| | 09:00 - 10:00 | Practical work | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Kitchen, Shingareva
 | | 09:00 - 10:00 | JSON-FG Breakout session| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
 | | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=105222)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Kitchen
-| | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
+| | 11:00 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Kitchen, Tenzing, Shingareva
 | | 12:30 - 13:30 | Lunch | 🍜 | Kitchen
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Shingareva
 | | 17:00 - 18:00 | Early dinner | 🍜 | Quadrant
-| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Shingareva
 | | 20:00 - 21:00 | Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 2023-11-01 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
