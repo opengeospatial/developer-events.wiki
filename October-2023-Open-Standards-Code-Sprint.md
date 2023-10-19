@@ -103,9 +103,9 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Shingareva
 | | 20:00 - 21:00 | Daily Brief Back<!--(https://portal.ogc.org/files/?artifact_id=105224)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 2023-11-01 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
 | | 10:00 - 11:00 | Stand-up & demos<!--(https://portal.ogc.org/files/?artifact_id=104400)--> | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
-| | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)| Quadrant, Tenzing
+| | 11:00 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)| Quadrant
 | | 13:00 - 14:00 | Lunch | 🍜 | Quadrant
 | | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
 | | 15:00 - 17:00 | Demos & Wrap-up<!--(https://portal.ogc.org/files/?artifact_id=104401)--> | V::📣 [GotoMeet](http://www.gotomeeting.com/join/922781253) | Quadrant
