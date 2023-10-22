@@ -183,7 +183,7 @@ At the end the welcome session on the first day, projects and working groups wil
 
 * OGC API - Records, Peter Vretanos / Tom Kralidis
 * OGC API - Processes, Benjamin Pross
-* Sensor Things API - Joan Masó / Andreas Matheus
+* Sensor Things API / STAplus - Joan Masó / Andreas Matheus
 * JSON-FG - Clemens Portele / Peter Vretanos
 * OGC API - Maps, Joan Masó / Jerome St-Louis
 * OGC Styles & Symbology, Jerome St-Louis
