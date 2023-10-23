@@ -296,15 +296,21 @@ Stream leaders: Joan Masó
 
 **Proposed schedule:** [30<sup>th</sup> of October, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
-###  Capturing biosignals data and publishing them using OGC Standards
+###  Publishing environmental and biosignals data using OGC Standards
 
-Experiments with biosignals data in the scope of the eMOTIONAL Cities projects.
+This workshop presents the software architecture implemented in the [eMOTIONAL Cities research projects](https://emotionalcities-h2020.eu/), to store and publish experimental data collected through different types of offline sensors. The architecture is based on a stack of FOSS software, orchestrated using docker-compose.
 
-Technologies:
+On the first part of the workshop, we will introduce eMOTIONAL Cities and present our technology choices, which addressed the use cases we had in the project.
 
-Requirements:
+On the second part of the project, we will run our [server side orchestration](https://github.com/emotional-cities/openapi-sdi/tree/sta-workshop), which includes the ability to publish sensor data as both, [OGC API - Features](https://github.com/opengeospatial/ogcapi-features) and [OGC Sensor Things API](https://github.com/opengeospatial/sensorthings). Then we will show how to ingest sensor data into the server, using a [jupyter notebook](https://github.com/emotional-cities/sta-client), and finally how to access the published data through QGIS, using its native functionality and the SensorThings API Plugin.
 
-Stream leaders: Gonçalo Lopes, André Almeida, Antonio Cerciello
+![image](https://raw.githubusercontent.com/emotional-cities/openapi-sdi/master/frost/sta1.png)
+
+Technologies: pygeoapi, Frost, docker, docker-compose, python, QGIS
+
+Requirements: No knowledge about OGC standards is required for this workshop, although a basic knowledge of REST APIs is recommended. If you want to follow along the demonstration, you will need [docker](https://docs.docker.com/engine/install/) and [docker-compose](https://docs.docker.com/compose/install/) installed on your machine, along with [QGIS](https://www.qgis.org/en/site/forusers/download.html) and the [SensorThingsAPI plugin](https://plugins.qgis.org/plugins/SensorThingsAPI/).
+
+Stream leaders: Antonio Cerciello, Joana Simões, Gonçalo Lopes, André Almeida, 
 
 **Proposed schedule:** [30<sup>th</sup> of October, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
