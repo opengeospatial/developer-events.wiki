@@ -328,7 +328,7 @@ This sensor board has already travelled to different locations and uploaded obse
 
 We will finish the workshop with a visualization using the CREAF [TAPIS](https://www.tapis.grumets.cat/) development.
 
-[[/images/image_2023_10_23T16_39_06_861Z.png|width=400px|TAPIS screenshot]]
+[[/images/image_2023_10_23T16_39_06_861Z.png|width=800px|TAPIS screenshot]]
 
 Technologies: [FROST-Server](https://github.com/FraunhoferIOSB/FROST-Server), [FROST-Server STAplus plugin](https://github.com/securedimensions/FROST-Server-PLUS), [FROST-Server Oauth2 Auth Plugin](https://github.com/securedimensions/FROST-Server-OAuth), [STAplus SensorApp](https://github.com/securedimensions/STAplus-SCK-App), [Smart Citizen Kit](https://smartcitizen.me/), [TAPIS](https://www.tapis.grumets.cat/)
 
