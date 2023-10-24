@@ -286,13 +286,56 @@ Purpose of the tutorial:
 
 ###  STA and STAplus hands-on
 
-Experiments with air quality sensors.
+This workshop is about expriments with air quality sensors related to the work for the European Commision Horizon Europe project [CitiObs](https://citiobs.eu). One of the goals is to enable seamless collection of air quality data from different frontrunner cities to produce ARD and DRI. Among other approaches, we are evaluating the use of the new OGC Standard [STAplus](https://docs.ogc.org/is/22-022r1/22-022r1.html) which is a backwards-compatible extension to OGC's [SensorThings API Standard](https://docs.ogc.org/is/18-088/18-088.html), to already collect raw observations from low-cost sensors.
 
-Technologies:
+During this workshop, we are deomonstrting the use of a Smart-Citizen-Kit sensor board, as it can be obtained from [SmartCitizen](https://smartcitizen.me).
 
-Requirements:
+![Smart Citizen Kit by Fab Lab Barcelona](https://ars.electronica.art/center/files/2019/05/smartcitizenkit.jpg)
+_Credit to Fab Lab Barcelona_
 
-Stream leaders: Joan Masó
+This sensor is measuring 
+```
+    Air Temperature
+    Air Humidity
+    Atmospheric Pressure
+    Noise
+    Light intensity
+    PM 1
+    PM 2.5
+    PM 10
+```
+and is usually used to upload data into the smartcitizen.me infrastructure.
+
+To demonstrate the upload of raw observations into a [STAplus endpoint](https://citiobs.demo.secure-dimensions.de/staplus/v1.1), we are using a Raspberry PI, a serial connection cable and Wifi.
+
+On the Raspberry PI, we execute a simple [SensorApp](https://github.com/securedimensions/STAplus-SCK-App) _prototype_ written in Python that illustrates the use of STAplus:
+
+* The Python application uses [AUTHENIX](https://authenix.eu) to fetch an access token to interact with the [STAplus endpoint](https://citiobs.demo.secure-dimensions.de/staplus/v1.1)
+* First, the application sets up the required STAplus skelleton (STAplus entities) via HTTP. Basically, a Thing, a Sensor 8 Datastreams plus a FeatureOfInterest is created for the user (if it does not exist)
+* Next, the application connects to the MQTT broker (via TLS) using the AUTHENIX access token.
+* Finally, the application runs in an endless loop pulling data of the sensor and pushing the SensorThings observations every 10s via MQTT.
+
+During the workshop we will demonstrate how to setup the Raspberry PI, connect the sensor board and upload observations, step-by-step.
+
+This sensor board has already travelled to different locations and uploaded observations. Current [locations](https://citiobs.demo.secure-dimensions.de/staplus/v1.1/Locations) include
+
+* Munich
+* Cardener
+* Bolzano
+* Singapore
+* Birmingham
+* London
+
+We will finish the workshop with a visualization using the CREAF [TAPIS](https://www.tapis.grumets.cat/) development.
+
+
+![TAPIS screenshot](file:tapis.png)
+
+Technologies: [FROST-Server](https://github.com/FraunhoferIOSB/FROST-Server), [FROST-Server STAplus plugin](https://github.com/securedimensions/FROST-Server-PLUS), [FROST-Server Oauth2 Auth Plugin](https://github.com/securedimensions/FROST-Server-OAuth), [STAplus SensorApp](https://github.com/securedimensions/STAplus-SCK-App), [Smart Citizen Kit](https://smartcitizen.me/), [TAPIS](https://www.tapis.grumets.cat/)
+
+Requirements: Like to be a Citizen Scientist
+
+Stream leaders: Joan Masó, Andreas Matheus
 
 **Proposed schedule:** [30<sup>th</sup> of October, 15:20 - 16:00 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
