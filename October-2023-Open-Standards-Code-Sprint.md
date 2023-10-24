@@ -158,7 +158,7 @@ Please add your working group below.
 * [CityGML](https://github.com/opengeospatial/CityGML-3.0Encodings), breakout room https://discord.gg/R5crvzcMmR
 * [IndoorGML](https://github.com/opengeospatial/IndoorGML-SWG), breakout room https://discord.gg/Pbfnw6hTw6
 * [TrainingDML-AI](https://github.com/opengeospatial/TrainingDML-AI_SWG), breakout room https://discord.gg/G732auXd44
-* [GEOINT Imagery Media for ISR (GIMI)](https://github.com/opengeospatial/TrainingDML-AI_SWG), breakout room https://discord.gg/D9aghuNMGk
+* [GEOINT Imagery Media for ISR (GIMI)](https://github.com/opengeospatial/developer-events/wiki/GIMI%E2%80%90overview), breakout room https://discord.gg/D9aghuNMGk
 
 NOTE: A common thread across the OGC API Standards work during the code sprint will be Publish/Subscribe approaches for event-driven solutions
 
