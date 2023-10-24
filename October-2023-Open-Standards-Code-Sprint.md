@@ -181,6 +181,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 At the end the welcome session on the first day, projects and working groups will have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please add the name of the project and your name to the list below. See examples: 
 
+* MUDDI - Neil Brammall / Carsten Roensdorf 
 * OGC API - Records, Peter Vretanos / Tom Kralidis
 * OGC API - Processes, Benjamin Pross
 * Sensor Things API / STAplus - Joan Masó / Andreas Matheus
@@ -192,7 +193,6 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
 * OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
-* MUDDI - Neil Brammall / Carsten Roensdorf 
 * GeoPose - James Clarke / Rob Smith
     
 ## Mentor streams
