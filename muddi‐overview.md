@@ -12,9 +12,9 @@ The MUDDI Conceptual Model is designed as a common basis to create Logical Model
 * [GML encoding(tbd) (tbc) 
 * [PostGIS schema](tbd) (tbc) 
 
-We will provide a variety of underground asset data in the UK (from asset owners as well as synthetic data). A number of datasets a freely available on open data portals, operated by certain network utility operators, please download these directly  
-* Gas ([https://northerngasopendataportal.co.uk/dataset/1](opendata: Northern Gas Network Distribution Network))
-* Elec ([https://drive.google.com/drive/u/2/folders/1XbIVYPJERzc908lNn1vHH2Zj6PhYSwXB](opendata: SSEN GIS network data as shapefiles for the northern half of Scotland and central-southern England), [https://ukpowernetworks.opendatasoft.com/explore/dataset/33kv-overhead-lines/information/](opendata: UKPN 33kv overhead network - just pretend it would be underground))
+We will provide a variety of underground asset data in the UK (from asset owners, they can be downloaded [here](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Standards-Code-Sprint/muddi/Anonymised_SourceData_OGCCodeSprint_20231030.zip), this is a password protected file, the password will be made available to sprint participants via discord the afternoon of 30 Oct 2023). A number of datasets a freely available on open data portals, operated by certain network utility operators, please download these directly  
+* Gas [https://northerngasopendataportal.co.uk/dataset/1](opendata: Northern Gas Network Distribution Network)
+* Elec [https://drive.google.com/drive/u/2/folders/1XbIVYPJERzc908lNn1vHH2Zj6PhYSwXB](opendata: SSEN GIS network data as shapefiles for the northern half of Scotland and central-southern England), [https://ukpowernetworks.opendatasoft.com/explore/dataset/33kv-overhead-lines/information/](opendata: UKPN 33kv overhead network - just pretend it would be underground)
 * Water
 * Telco 
 We are putting a focus on the network utility characteristics of MUDDI, though if you are interested in other subsurface domains, such as underground transport infrastructure, other manmade buried object, groundwater, soils, shallow geology etc, you are welcome to work on these as well. 
