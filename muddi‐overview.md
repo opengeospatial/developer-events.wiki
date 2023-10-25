@@ -7,10 +7,10 @@ The MUDDI Conceptual Model is designed as a common basis to create Logical Model
 * [XMI file for Enterprise Architect](tbd)
 * [GML encoding](tbd) - to be developed for the codesprint
 * [JSON-FG encoding](tbd) - to be developed for the codesprint
-3. NUAR data model
-* [XMI file for Enterprise Architect](tbd)
-* [GML encoding(tbd) (tbc) 
-* [PostGIS schema](tbd) (tbc) 
+3. [NUAR data model](https://github.com/opengeospatial/developer-events/tree/master/2023/Open-Standards-Code-Sprint/muddi/NUAR%20logical%20model%20and%20encodings)
+* XMI file for Enterprise Architect](tbd)
+* XML encoding 
+* PostGIS schema]
 
 We will provide a variety of underground asset data in the UK (from asset owners, they can be downloaded [here](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Standards-Code-Sprint/muddi/Anonymised_SourceData_OGCCodeSprint_20231030.zip), this is a password protected file, the password will be made available to sprint participants via discord the afternoon of 30 Oct 2023). A number of datasets a freely available on open data portals, operated by certain network utility operators, please download these directly  
 * Gas - [opendata: Northern Gas Network Distribution Network](https://northerngasopendataportal.co.uk/dataset/1])
