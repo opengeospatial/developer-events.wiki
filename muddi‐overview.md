@@ -2,7 +2,7 @@
 
 The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities. The following data model resources are made available
 (note that the following links are currently placeholders - they will work by the time the codesprint starts)
-1. [draft MUDDI 1.0 Conceptual Model specification ](https://portal.ogc.org/files/106383)
+1. [draft MUDDI 1.0 Conceptual Model specification](https://portal.ogc.org/files/106383)
 2. draft MUDDI Generic Logical Model
 * [XMI file for Enterprise Architect](tbd)
 * [GML encoding](tbd) - to be developed for the codesprint
@@ -13,8 +13,8 @@ The MUDDI Conceptual Model is designed as a common basis to create Logical Model
 * [PostGIS schema](tbd) (tbc) 
 
 We will provide a variety of underground asset data in the UK (from asset owners, they can be downloaded [here](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Standards-Code-Sprint/muddi/Anonymised_SourceData_OGCCodeSprint_20231030.zip), this is a password protected file, the password will be made available to sprint participants via discord the afternoon of 30 Oct 2023). A number of datasets a freely available on open data portals, operated by certain network utility operators, please download these directly  
-* Gas - [https://northerngasopendataportal.co.uk/dataset/1](opendata: Northern Gas Network Distribution Network)
-* Elec - [https://drive.google.com/drive/u/2/folders/1XbIVYPJERzc908lNn1vHH2Zj6PhYSwXB](opendata: SSEN GIS network data as shapefiles for the northern half of Scotland and central-southern England), [https://ukpowernetworks.opendatasoft.com/explore/dataset/33kv-overhead-lines/information/](opendata: UKPN 33kv overhead network - just pretend it is underground)
+* Gas - [opendata: Northern Gas Network Distribution Network](https://northerngasopendataportal.co.uk/dataset/1])
+* Elec - [opendata: SSEN GIS network data as shapefiles for the northern half of Scotland and central-southern England](https://drive.google.com/drive/u/2/folders/1XbIVYPJERzc908lNn1vHH2Zj6PhYSwXB), [opendata: UKPN 33kv overhead network - just pretend it is underground](https://ukpowernetworks.opendatasoft.com/explore/dataset/33kv-overhead-lines/information/)
 * Water
 * Telco 
 We are putting a focus on the network utility characteristics of MUDDI, though if you are interested in other subsurface domains, such as underground transport infrastructure, other manmade buried object, groundwater, soils, shallow geology etc, you are welcome to work on these as well. 
