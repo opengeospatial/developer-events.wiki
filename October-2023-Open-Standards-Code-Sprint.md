@@ -363,13 +363,13 @@ This tutorial will introduce the OGC GeoPose standard to participants and showca
 
 Presenters during the tutorial will include, in sequence:
 
+* James Clarke
+    * An Introduction to the Hillyfields Bubble - a multipurpose dataset captured in support of the development of OGC prototypes.
+    * Impementation with Robot Operating System (ROS)
 * Carl Steve Smith
 * Rob Smith
     * Tracking a cyclist from a moving vehicle with LiDAR in Testbed-17
     * Tracking vehicles from roadside video cameras in Testbed-19 
-* James Clarke
-    * An Introduction to the Hillyfields Bubble - a multipurpose dataset captured in support of the development of OGC prototypes.
-    * Impementation with Robot Operating System (ROS)
 * Mikel Salazar
     * The GeoPose Sandbox - An Introduction and demonstration on how to install and work with it to create a rudimentary web-based project.
 
