@@ -357,7 +357,7 @@ Stream leaders: Antonio Cerciello, Joana Simões, Gonçalo Lopes, André Almeida
 **Proposed schedule:** [30<sup>th</sup> of October, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 
-###  GeoPose 1-on-1 Tutorial
+###  GeoPose 101 Tutorial
 
 This tutorial will introduce the OGC GeoPose standard to participants and showcase example implementations from the developer community.
 
