@@ -365,7 +365,7 @@ Presenters during the tutorial will include, in sequence:
 
 * James Clarke
     * An Introduction to the Hillyfields Bubble - a multipurpose dataset captured in support of the development of OGC prototypes.
-    * Impementation with Robot Operating System (ROS)
+    * Implementation with Robot Operating System (ROS)
 * Carl Steve Smith
 * Rob Smith
     * Tracking a cyclist from a moving vehicle with LiDAR in Testbed-17
