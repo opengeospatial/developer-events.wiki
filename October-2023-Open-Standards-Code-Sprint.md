@@ -352,7 +352,7 @@ Technologies: pygeoapi, Frost, docker, docker-compose, python, QGIS
 
 Requirements: No knowledge about OGC standards is required for this workshop, although a basic knowledge of REST APIs is recommended. If you want to follow along the demonstration, you will need [docker](https://docs.docker.com/engine/install/) and [docker-compose](https://docs.docker.com/compose/install/) installed on your machine, along with [QGIS](https://www.qgis.org/en/site/forusers/download.html) and the [SensorThingsAPI plugin](https://plugins.qgis.org/plugins/SensorThingsAPI/).
 
-Stream leaders: Antonio Cerciello, Joana Simões, Gonçalo Lopes, André Almeida, 
+Stream leaders: Antonio Cerciello, Joana Simões
 
 **Proposed schedule:** [30<sup>th</sup> of October, 16:15 - 16:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
