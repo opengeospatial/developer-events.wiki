@@ -193,6 +193,7 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
 * OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
+* OGC Pub/Sub - Tom Kralidis / Peter Vretanos / Clemens Portele / Steve Olson / Shane Mill / Chris Little / Mark Burgoyne
 * GeoPose - James Clarke / Rob Smith
     
 ## Mentor streams
