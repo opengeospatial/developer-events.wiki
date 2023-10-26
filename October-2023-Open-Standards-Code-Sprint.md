@@ -369,9 +369,14 @@ Presenters during the tutorial will include, in sequence:
     * Tracking vehicles from roadside video cameras in Testbed-19 
 * James Clarke
     * An Introduction to the Hillyfields Bubble - a multipurpose dataset captured in support of the development of OGC prototypes.
+    * Impementation with Robot Operating System (ROS)
 * Mikel Salazar
+    * The GeoPose Sandbox - An Introduction and demonstration on how to install and work with it to create a rudimentary web-based project.
 
 Technologies:
+Hillfields Bubble - Datasets, ROS, Python.
+Object Tracking - WebVMT
+GeoPose Sandbox - Typescript/JavaScript implantation
 
 Requirements:
 
