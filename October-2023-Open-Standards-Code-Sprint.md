@@ -381,7 +381,7 @@ GeoPose Sandbox - Typescript/JavaScript implantation
 
 Requirements:
 
-Stream leaders:  Steve Smyth, Rob Smith, James Clarke, Mikel Salazar
+Stream leaders:  Rob Smith, James Clarke, Mikel Salazar
 
 **Proposed schedule:** [30<sup>th</sup> of October, 18:15 - 18:55 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
