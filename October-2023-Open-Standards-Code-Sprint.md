@@ -185,13 +185,13 @@ At the end the welcome session on the first day, projects and working groups wil
 * OGC API - Records, Peter Vretanos / Tom Kralidis
 * OGC API - Processes, Benjamin Pross
 * Sensor Things API / STAplus - Joan Masó / Andreas Matheus
+* OGC API - Features - Clemens Portele / Peter Vretanos
 * JSON-FG - Clemens Portele / Peter Vretanos
 * OGC API - Maps, Joan Masó / Jerome St-Louis
 * OGC Styles & Symbology, Jerome St-Louis
 * OGC API - Coverages, Jerome St-Louis
 * OGC API - DGGS, Jerome St-Louis
 * OGC CDB 2.0 and related GeoPackage extensions, Jerome St-Louis
-* OGC API - Features - Clemens Portele / Peter Vretanos
 * OGC API - EDR (Environmental Data Retrieval) - Chris Little / Mark Burgoyne
 * OGC Pub/Sub - Tom Kralidis / Peter Vretanos / Clemens Portele / Steve Olson / Shane Mill / Chris Little / Mark Burgoyne
 * GeoPose - James Clarke / Rob Smith
