@@ -206,7 +206,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS), room Tenzing.
 
-**Proposed schedule:** [30<sup>th</sup> of October, 12:15 - 12:30 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 13:30 - 13:40 GMT (UTC+0)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 If you would like to present a tutorial, please add an entry below. Examples of content and formating can be found in mentor streams from past code sprints, for instance [here](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint#mentor-streams-mortar_board). All tutorials will run on room Tenzing.
 
@@ -222,7 +222,7 @@ Requirements: A basic understanding of OGC API is recommended.
 
 Stream leaders: Andreas Matheus, Hylke van der Schaaf
 
-**Proposed schedule:** [30<sup>th</sup> of October, 13:30 - 14:10 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
+**Proposed schedule:** [30<sup>th</sup> of October, 13:40 - 14:20 GMT (UTC)](https://www.timeanddate.com/worldclock/meetingtime.html?day=30&month=10&year=2023&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0)
 
 ### A closer look at the MiraMon Map Browser
 
