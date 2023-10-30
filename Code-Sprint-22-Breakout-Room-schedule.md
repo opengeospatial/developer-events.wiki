@@ -9,7 +9,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 14:00 - 15:30 | PubSub discussion | | Tenzing
 | | 15:30 - 17:00 | OGC API - Features discussion | | Tenzing
 2023-11-01 || **Day #3: Final Day**
-| | 13:00 - 17:00 | Open to all | | Tenzing
+| | 13:00 - 15:00 | Open to all | | Tenzing
 
 # Room Hilary
 
