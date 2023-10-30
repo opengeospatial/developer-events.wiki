@@ -114,6 +114,9 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 `| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
 
+[Breakout Room schedule](https://github.com/opengeospatial/developer-events/wiki/Code-Sprint-22-Breakout-Room-schedule)
+
+
 <!-- ## Organizers
 
 This code sprint is a joint effort of the [Open Geospatial Consortium](https://www.ogc.org/) (OGC), the [Open Source Geospatial Foundation](https://www.osgeo.org/) (OSGeo), the [Apache Software Foundation](https://www.apache.org/) (ASF) and [Camptocamp](https://www.camptocamp.com/en). -->
