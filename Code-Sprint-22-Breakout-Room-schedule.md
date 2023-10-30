@@ -6,12 +6,12 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 14:00 - 17:00 | Mentor Stream | | Tenzing
 2023-10-31 || **Day #2**
 | | 09:00 - 10:00 | JSON-FG breakout | | Tenzing
-| | 10:00 - 12:30 | OC API Processes breakout| | Tenzing
-| | 12:30 - 14:00 | OGC API - Records discussion | | Tenzing
+| | 10:00 - 12:30 | OGC API - Processes breakout| | Tenzing
+| | 12:30 - 14:00 | Open to all | | Tenzing
 | | 14:00 - 15:30 | PubSub discussion | | Tenzing
 | | 15:30 - 17:00 | OGC API - Features discussion | | Tenzing
 2023-11-01 || **Day #3: Final Day**
-| | 13:00 - 15:00 | Open to all | | Tenzing
+| | 13:00 - 15:00 | OGC API - Records | | Tenzing
 
 # Room Hilary
 
