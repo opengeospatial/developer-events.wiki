@@ -9,7 +9,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 14:00 - 15:30 | PubSub discussion | | Tenzing
 | | 15:30 - 17:00 | OGC API - Features discussion | | Tenzing
 2023-11-01 || **Day #3: Final Day**
-| | 13:00 - 17:00 |  | | Tenzing
+| | 13:00 - 17:00 | Open to all | | Tenzing
 
 # Room Hilary
 
@@ -21,7 +21,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 09:00 - 14:00 | COSI Innovation discussion | | Hilary
 | | 14:00 - 17:00 | COSI Innovation discussion | | Hilary
 2023-11-01 || **Day #3: Final Day**
-| | 13:00 - 17:00 |  | | Hilary
+| | 13:00 - 15:00 | COSI Innovation discussion | | Hilary
 
 
 # Room Shingareva
