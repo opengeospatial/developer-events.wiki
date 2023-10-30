@@ -5,8 +5,8 @@ Date |Time | Day/ Activity | Discord channel | Room
 2023-10-30 || **Day #1:** 
 | | 14:00 - 17:00 | Mentor Stream | | Tenzing
 2023-10-31 || **Day #2**
-| | 09:00 - 14:00 |  | | Tenzing
-| | 14:00 - 17:00 |  | | Tenzing
+| | 09:00 - 14:00 | Open to all | | Tenzing
+| | 14:00 - 17:00 | Open to all | | Tenzing
 2023-11-01 || **Day #3: Final Day**
 | | 13:00 - 17:00 |  | | Tenzing
 
