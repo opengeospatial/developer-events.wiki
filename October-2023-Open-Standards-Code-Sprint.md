@@ -372,8 +372,8 @@ Presenters during the tutorial will include, in sequence:
     * Implementation with Robot Operating System (ROS)
 * Rob Smith
 Use Cases with WebVMT
-    * Tracking a cyclist from a moving vehicle with LiDAR in Testbed-17
     * Tracking vehicles from roadside video cameras in Testbed-19 
+    * Calculating vehicle speed & distance using footage from [BBC Crash Detectives (series 4, episode 1)](https://www.bbc.co.uk/iplayer/episode/m001rcjt/the-crash-detectives-series-4-episode-1)
 * Mikel Salazar
     * The GeoPose Sandbox - An Introduction and demonstration on how to install and work with it to create a rudimentary web-based project.
 
