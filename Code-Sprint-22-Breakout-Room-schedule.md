@@ -31,5 +31,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 Date |Time | Day/ Activity | Discord channel | Room
 ------|------|------|------------------------|-----
 2023-10-31 || **Day #2**
-| | 09:00 - 14:00 | Open to all | | Shingareva
-| | 14:00 - 17:00 | Open to all | | Shingareva
+| | 09:00 - 13:30 | Open to all | | Shingareva
+| | 13:30 - 14:00 | Reserved | | Shingareva
+| | 14:00 - 15:00 | MUDDI breakout | | Shingareva
+| | 15:00 - 17:00 | Open to all | | Shingareva
