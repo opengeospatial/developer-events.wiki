@@ -7,6 +7,7 @@ The MUDDI Conceptual Model is designed as a common basis to create Logical Model
 * XMI file for Enterprise Architect
 * GML encoding 
 * JSON-FG encoding 
+
 Schemas are [here](https://github.com/opengeospatial/developer-events/tree/master/2023/Open-Standards-Code-Sprint/muddi/schemas)
 
 3. [NUAR data model](https://github.com/opengeospatial/developer-events/tree/master/2023/Open-Standards-Code-Sprint/muddi/NUAR%20logical%20model%20and%20encodings)
