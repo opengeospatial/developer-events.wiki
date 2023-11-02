@@ -111,7 +111,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 13:00 - 14:00 | Lunch | 🍜 | Quadrant
 | | 14:00 - 14:10 | Halloween Awards Announcement 🎃 | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| Quadrant
 | | 14:10 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing
-| | 15:00 - 17:00 | Demos & Wrap-up<!--(https://portal.ogc.org/files/?artifact_id=104401)--> | V::📣 [GotoMeet](http://www.gotomeeting.com/join/922781253) | Quadrant
+| | 15:00 - 17:00 | [Demos & Wrap-up](https://portal.ogc.org/files/?artifact_id=106498) | V::📣 [GotoMeet](http://www.gotomeeting.com/join/922781253) | Quadrant
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
