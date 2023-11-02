@@ -23,7 +23,7 @@ Code Sprint # | Venue | Date | Page
 [19](https://developer.ogc.org/sprints/19/) | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
 [20](https://developer.ogc.org/sprints/20/) | Hybrid | 25<sup>th</sup>-27<sup>th</sup> April 2023| [Open Standards and Open Source Software Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
 [21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
-[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint) :soon:
+[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint)
 
 #### Focused Code Sprints :mag_right:
 These code sprints focus in a limited group of standards and they are organised by the Working Groups. 
