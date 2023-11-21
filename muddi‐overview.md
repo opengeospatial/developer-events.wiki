@@ -1,3 +1,5 @@
+Some of the results of the codesprint, namely a databasse model with load files for gas and electicity data is available in a separate [repo](https://github.com/Geovation/muddi_compliance).  
+
 ### Model for Underground Data Definition and Integration (MUDDI)
 
 The MUDDI Conceptual Model is designed as a common basis to create Logical Models that make different types of sub-surface data interoperable in support of a variety of use cases and in different jurisdictions and user communities. The following data model resources are made available
