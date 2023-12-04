@@ -1,0 +1,1 @@
+# 2024 OGC API Coverages Virtual Code Sprint
