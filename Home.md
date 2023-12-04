@@ -32,6 +32,7 @@ Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 
+B2 | Virtual | TBC | [OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-OGC-API-Coverages-Virtual-Code-Sprint)
 
 
 ### Developer Workshops :mortar_board:
