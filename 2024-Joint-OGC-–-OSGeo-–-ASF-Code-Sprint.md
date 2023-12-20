@@ -4,7 +4,7 @@
 
 ## Hosted by
 
-[[/images/hosts-join-2024.png|width=200px|logos]]
+[[/images/hosts-join-2024.png|width=400px|logos]]
 
 ## Call for Sponsors :mega:
 
