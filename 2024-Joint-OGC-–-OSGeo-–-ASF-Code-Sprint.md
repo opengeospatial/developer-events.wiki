@@ -38,7 +38,7 @@ TBA
 
 ### Initiative Manager
 
-Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
 
 ### Organising Committee
 
@@ -46,7 +46,8 @@ Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (O
 
 ## Register
 
-Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/230425osos_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
+TBA
+<!-- Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/230425osos_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels. -->
 
 ## Which OGC standards working groups are going to participate?
 
