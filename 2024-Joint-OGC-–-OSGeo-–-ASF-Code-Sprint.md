@@ -30,3 +30,47 @@ Discord app download: https://discord.com/download
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
 ## Schedule
+
+The code sprint will be held on WET/UTC+0/GMT (Western European Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
+
+TBA
+
+### Initiative Manager
+
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
+
+### Organising Committee
+
+Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Brian Proffit (ASF), Martin Desruisseaux (ASF) and Emmanuel Belo (Camptocamp).
+
+## Register
+
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/230425osos_codesprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
+
+## Which OGC standards working groups are going to participate?
+
+* TBA
+
+## Which OSGeo projects are going to participate?
+
+* TBA
+
+## Which Apache projects are going to participate?
+
+* TBA
+
+## Which other Geospatial FOSS projects are going to participate?
+
+* TBA
+
+## Collaborate activities
+
+What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2023 joint code sprint?
+
+Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/127).
+
+## Mentor streams
+
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2023 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
+
