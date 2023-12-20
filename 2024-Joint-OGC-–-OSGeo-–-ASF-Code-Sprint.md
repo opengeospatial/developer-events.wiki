@@ -8,7 +8,7 @@
 
 ## Call for Sponsors :mega:
 
-Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check the [this](https://developer.ogc.org/sprints/sponsoring/) page for 
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check [this](https://developer.ogc.org/sprints/sponsoring/) page for 
 more information about sponsorship packages.
 
 ## Topics
