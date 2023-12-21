@@ -13,7 +13,7 @@ more information about sponsorship packages.
 
 ## Topics
 
-This sprint will cover [several OGC approved and candidate standards](#which-ogc-standards-working-groups-are going-to-participate). Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and [Apache](#which-apache-projects-are-going-to-participate) projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover [several OGC approved and candidate standards](#which-ogc-standards-working-groups-are-going-to-participate). Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and [Apache](#which-apache-projects-are-going-to-participate) projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
