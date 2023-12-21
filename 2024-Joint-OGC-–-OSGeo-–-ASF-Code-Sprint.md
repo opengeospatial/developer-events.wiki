@@ -23,13 +23,7 @@ The meeting will be **hybrid** and will take place at the [Casa Cordovil - Unive
 
 [<img src="./images/osm-cordovil.png" width="60%"/>](https://www.openstreetmap.org/way/162589110)
 
-Casa Cordovil
-
-R. Dom Augusto Eduardo Nunes 7
-
-7000-784 Évora
-
-Portugal
+Casa Cordovil: R. Dom Augusto Eduardo Nunes 7, 7000-784 Évora
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
