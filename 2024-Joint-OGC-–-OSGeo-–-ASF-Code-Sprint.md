@@ -36,8 +36,8 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 The code sprint will be held on Western European Time (WET/UTC/GMT). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
-Date |Time | Day/ Activity | Discord channel | Room
-------|------|------|------------------------|-----
+Date |Time | Day/ Activity | Discord channel
+------|------|------|-----------------------
 2024-02-20 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 15:00 | Pre-event webinar | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-02-26 || **Day #1: Kick-Off**
