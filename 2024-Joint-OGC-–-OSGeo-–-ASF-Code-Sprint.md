@@ -63,7 +63,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 | Early dinner | 🍜
 | | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | [Daily Brief Back] | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-02-28 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
@@ -73,7 +73,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:00 - 15:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/152182621)
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
