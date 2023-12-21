@@ -29,7 +29,7 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
-[Évora](https://en.wikipedia.org/wiki/%C3%89vora is a UNESCO World Heritage Site and was chosen to be European Capital of Culture in 2027).
+[Évora](https://en.wikipedia.org/wiki/%C3%89vora) is a UNESCO World Heritage Site and was chosen to be European Capital of Culture in 2027.
 
 ## Schedule
 
