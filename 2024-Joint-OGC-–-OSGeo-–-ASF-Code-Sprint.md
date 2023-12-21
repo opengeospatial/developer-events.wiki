@@ -13,7 +13,7 @@ more information about sponsorship packages.
 
 ## Topics
 
-This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and [Apache](#which-apache-projects-are-going-to-participate) projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover [several OGC approved and candidate standards](#which-ogc-standards-working-groups-are going-to-participate). Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and [Apache](#which-apache-projects-are-going-to-participate) projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
@@ -29,9 +29,11 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
+[Évora](https://en.wikipedia.org/wiki/%C3%89vora is a UNESCO World Heritage Site and was chosen to be European Capital of Culture in 2027).
+
 ## Schedule
 
-The code sprint will be held on WET/UTC+0/GMT (Western European Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on Western European Time (WET/UTC/GMT). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 TBA
@@ -42,7 +44,7 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ### Organising Committee
 
-Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Brian Proffit (ASF), Martin Desruisseaux (ASF) and Emmanuel Belo (Camptocamp).
+Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Martin Desruisseaux (ASF) and Ricardo Garcia (Geobeyond).
 
 ## Register
 
@@ -67,11 +69,11 @@ TBA
 
 ## Collaborate activities
 
-What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2023 joint code sprint?
+What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2024 joint code sprint?
 
 Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/127).
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2023 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2024 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
 
