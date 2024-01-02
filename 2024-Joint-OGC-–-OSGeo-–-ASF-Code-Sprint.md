@@ -89,7 +89,7 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ### Organising Committee
 
-Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Martin Desruisseaux (ASF) and Ricardo Garcia (Geobeyond).
+Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Martin Desruisseaux (ASF), Brian Proffit (ASF) and Ricardo Garcia (Geobeyond).
 
 ## Register
 
