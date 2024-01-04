@@ -10,7 +10,7 @@ Code sprints are three-day events, where all synergies are focused on one or mor
 * Fill out [this form]() if you wish to apply for funding to attend a code sprint.
 --->
 
-#### Universal Code Sprints :stars:
+#### Generic Code Sprints :stars:
 These sprints are open to all OGC Standards. All Standards Working Groups and Domain Working Groups are in scope. They are organised by OGC staff, along with alliance partners.
 
 Code Sprint # | Venue | Date | Page
@@ -34,6 +34,9 @@ Code Sprint # | Venue | Date | Page
 B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-OGC-API-Coverages-Virtual-Code-Sprint) :soon:
 
+#### Past Code Sprints :mag_right:
+
+Other past code sprints are listed [separately](https://github.com/opengeospatial/developer-events/wiki/Past-Code-Sprints/).
 
 ### Developer Workshops :mortar_board:
 
