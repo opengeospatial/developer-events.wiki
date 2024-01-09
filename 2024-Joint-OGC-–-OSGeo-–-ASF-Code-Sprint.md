@@ -8,7 +8,7 @@
 
 ## Catering sponsored by
 
-[[/images/catering-sponsors.png|width=400px|logos]]
+[[/images/catering-sponsors.png|width=300px|logos]]
 
 ## Call for Sponsors :mega:
 
