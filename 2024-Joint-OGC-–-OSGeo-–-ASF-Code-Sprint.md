@@ -29,7 +29,7 @@ For a glance at the topics of previous Joint OGC ASF OSGeo Code Sprints, please 
 
 The code sprint will take place from 26<sup>th</sup> to 28<sup>th</sup> of February, 2024.
 
-The meeting will be **hybrid** and will take place at the [Casa Cordovil - Universidade de Évora (Évora, Portugal)](https://www.google.com/maps/place/Casa+Cordovil-Universidade+de+%C3%89vora/@38.5698588,-7.9073644,17z/data=!3m1!4b1!4m6!3m5!1s0xd19e4c35324e0cf:0xc2bad88ac45fa0f8!8m2!3d38.5698588!4d-7.9047895!16s%2Fg%2F11ckw28qz4?entry=ttu) and at the **OGC events discord server**.
+The meeting will be **hybrid** and will take place at the [Casa Cordovil - Universidade de Évora (Évora, Portugal)](https://www.google.com/maps/place/Casa+Cordovil-Universidade+de+%C3%89vora/@38.5698588,-7.9073644,17z/data=!3m1!4b1!4m6!3m5!1s0xd19e4c35324e0cf:0xc2bad88ac45fa0f8!8m2!3d38.5698588!4d-7.9047895!16s%2Fg%2F11ckw28qz4?entry=ttu) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
 
 [<img src="./images/osm-cordovil.png" width="60%"/>](https://www.openstreetmap.org/way/162589110)
 
@@ -42,6 +42,19 @@ Discord app download: https://discord.com/download
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
 [Évora](https://en.wikipedia.org/wiki/%C3%89vora) is a UNESCO World Heritage Site and was chosen to be European Capital of Culture in 2027.
+
+## Travel Info
+
+Here is a list of recommended hotels:
+
+* The Noble House: https://thenoblehouse.pt/en/home
+* ADC - Albergaria do Calvário - Boutique Hotel: https://adcevora.com/en/home
+* Évora Hotel: https://www.evorahotel.pt/en/
+* Vila Galé Évora: https://www.vilagale.com/en/hotels/alentejo/vila-gale-evora 
+
+You can arrive to Évora by public transport, using the Intercidades(IC) train. The Journey from "Lisboa - Oriente" to "Évora" station is only about 1,5 hours, but we recommend you to check the [train times](https://www.cp.pt/passageiros/en/train-times) in advance, as there are only a few trains per day. If you arrive by plane to Lisbon, "Lisboa - Oriente" station is 3 stops away on the [metro line](https://www.metrolisboa.pt/en/travel/plan_a_journey/) or a 10 min Uber/Taxi drive.
+
+If you prefer to drive, Évora is under 1,5 hours from Lisbon on the motorway.
 
 ## Schedule
 
