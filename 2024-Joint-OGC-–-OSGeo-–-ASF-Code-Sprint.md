@@ -6,6 +6,10 @@
 
 [[/images/hosts-join-2024-trans.png|width=400px|logos]]
 
+## Catering sponsored by
+
+[[/images/catering-sponsors.png|width=400px|logos]]
+
 ## Call for Sponsors :mega:
 
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check [this](https://developer.ogc.org/sprints/sponsoring/) page for 
