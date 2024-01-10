@@ -154,3 +154,6 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2024 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
 
+## More
+
+This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
