@@ -130,6 +130,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Which OGC standards working groups are going to participate?
 
+* [GeoAPI](http://www.geoapi.org/)
 * TBA
 
 ## Which OSGeo projects are going to participate?
@@ -138,6 +139,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Which Apache projects are going to participate?
 
+* [Apache Spatial Information System (SIS)](https://sis.apache.org/)
 * TBA
 
 ## Which other Geospatial FOSS projects are going to participate?
