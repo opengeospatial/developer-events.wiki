@@ -32,7 +32,7 @@ These code sprints focus in a limited group of standards and they are organised 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
-B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-OGC-API-Coverages-Virtual-Code-Sprint) :soon:
+B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint) :soon:
 
 #### Past Code Sprints :mag_right:
 
