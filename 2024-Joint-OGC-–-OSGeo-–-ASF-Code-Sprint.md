@@ -131,7 +131,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Which OGC standards working groups are going to participate?
 
 * [GeoAPI](http://www.geoapi.org/)
-* TBA
+* [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
 
 ## Which OSGeo projects are going to participate?
 
