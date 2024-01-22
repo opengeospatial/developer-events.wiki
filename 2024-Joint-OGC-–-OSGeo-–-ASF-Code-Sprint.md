@@ -132,7 +132,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
-* [OGC API - Moving Features](https://github.com/opengeospatial/mf-swg/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint,-OGC-API--%E2%80%93-Moving-Features-Activity)
+* [OGC API - Moving Features](https://github.com/opengeospatial/mf-swg/tree/main/codesprint/2024_joint_ogc_osgeo_asf_code_sprint)
 
 ## Which OSGeo projects are going to participate?
 
