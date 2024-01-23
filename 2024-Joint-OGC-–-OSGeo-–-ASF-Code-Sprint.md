@@ -137,6 +137,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 ## Which OSGeo projects are going to participate?
 
 * [pygeoapi](https://pygeoapi.io)
+* [ZOO-Project](http://zoo-project.org)
 
 ## Which Apache projects are going to participate?
 
