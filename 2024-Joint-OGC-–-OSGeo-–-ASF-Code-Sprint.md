@@ -145,6 +145,8 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * [pygeoapi](https://pygeoapi.io)
 * [ZOO-Project](http://zoo-project.org)
+* [GeoNetwork](https://geonetwork-opensource.org/)
+* [Openlayers](https://openlayers.org/)
 
 ## Which Apache projects are going to participate?
 
