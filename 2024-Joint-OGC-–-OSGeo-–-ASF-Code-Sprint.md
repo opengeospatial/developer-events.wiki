@@ -192,7 +192,7 @@ Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
 
 Requirements: Basic knowledge about web APIs, docker and frontend.
 
-**Stream leader:** Joana Simoes
+**Stream leader:** Joana Simoes and Antonio Cerciello
 
 
 
