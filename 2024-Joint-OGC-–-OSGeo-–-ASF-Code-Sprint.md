@@ -169,6 +169,8 @@ In this section, projects and working groups have the chance to do a five minute
 
 * [Sample pitch](https://portal.ogc.org/files/?artifact_id=106954)
 
+[![Video](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU/maxresdefault.jpg)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## Mentor streams
