@@ -183,8 +183,8 @@ This is a mentored walk through of the entire process of getting your [pygeoapi]
 
 <table>
   <tr>
-    <td>[[/images/tiles-ws-ec.png |width=300px|client screenshot]]</td>
-    <td>[[/images/tiles-ws-ec2.png |width=300px|client screenshot]]</td>
+    <td>[[/images/tiles-ws-ec.png |width=30%|client screenshot]]</td>
+    <td>[[/images/tiles-ws-ec2.png |width=30%|client screenshot]]</td>
   </tr>
 </table>
 
