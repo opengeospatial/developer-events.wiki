@@ -175,6 +175,21 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2024 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
 
+### Publish Vector Data with #OGCAPI
+
+This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector data. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as OGC API - Features(https://github.com/opengeospatial/ogcapi-features) [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles). Then we are going to explore this dataset, by using a HTML/JS client, created with leaflet. At the end of this session, you should be able publish a vector dataset as tiles and features, and consume it using a web browser, QGIS or any other http client.
+
+[[/images/tiles-ws-ec.png |width=300px|client screenshot]]
+
+Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
+
+Requirements: Basic knowledge about web APIs, docker and frontend.
+
+**Stream leader:** Joana Simoes
+
+**Proposed schedule:** 26<sup>th</sup> of February, 13:45 - 14:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
+
 ## More
 
 This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
