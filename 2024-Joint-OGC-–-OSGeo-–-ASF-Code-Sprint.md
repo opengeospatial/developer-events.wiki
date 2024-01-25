@@ -169,7 +169,7 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://i9.ytimg.com/vi_webp/vlpU1a4P--I/mq1.webp?sqp=CJymya0G-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLBDcMMFgZzzyZRwkwotxmhIVyi50g)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
-Sample pitch
+Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
 ## Mentor streams
 
