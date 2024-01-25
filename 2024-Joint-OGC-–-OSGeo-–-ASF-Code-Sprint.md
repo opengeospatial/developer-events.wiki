@@ -179,7 +179,12 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector data. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as [OGC API - Features(https://github.com/opengeospatial/ogcapi-features) [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles). Then we are going to explore this dataset, by using a HTML/JS client, created with leaflet. At the end of this session, you should be able publish a vector dataset as tiles and features, and consume it using a web browser, QGIS or any other http client.
 
-[[/images/tiles-ws-ec.png |width=300px|client screenshot]]
+<table>
+  <tr>
+    <td>[[/images/tiles-ws-ec.png |width=300px|client screenshot]]</td>
+    <td>[[/images/tiles-ws-ec2.png |width=300px|client screenshot]]</td>
+  </tr>
+</table>
 
 Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
 
