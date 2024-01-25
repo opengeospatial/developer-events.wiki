@@ -173,7 +173,9 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have mentors to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. If you would like to be a mentor, please add your name and project bellow. More guidance about mentoring at the code sprint was provided at the "Mentors onboarding session", on the 2024 Joint Code Sprint. If you could not attend, you can check out the [recording](https://portal.ogc.org/files/?artifact_id=104361) and [slide deck](https://github.com/opengeospatial/developer-events/blob/master/2023/Open-Software-Open-Standards-Code-Sprint/open_software_mentors.pdf).
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. In day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
+
+If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#schedule).
 
 ### Publish Vector Data with #OGCAPI
 
@@ -191,6 +193,8 @@ Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
 Requirements: Basic knowledge about web APIs, docker and frontend.
 
 **Stream leader:** Joana Simoes
+
+
 
 **Proposed schedule:** 26<sup>th</sup> of February, 13:45 - 14:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
