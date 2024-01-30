@@ -4,7 +4,8 @@
 
 ## Hosted by
 
-[[/images/hosts-join-2024-trans.png|width=400px|logos]]
+[[/images/hosts-join-2024-1.png|width=400px|logos]]
+[[/images/hosts-join-2024-2.png|width=400px|logos]]
 
 ## Catering sponsored by
 
