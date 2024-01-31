@@ -196,9 +196,21 @@ Requirements: Basic knowledge about web APIs, docker and frontend.
 
 **Stream leader:** Joana Simoes and Antonio Cerciello
 
-
-
 **Proposed schedule:** 26<sup>th</sup> of February, 13:45 - 14:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
+### Testing implementations of OGC API - Tiles for Compliance to the Standard
+
+This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Tiles standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
+
+Technologies: TEAM Engine, Java, Maven
+
+Requirements: 
+
+* TBA
+
+**Stream leader:** Gobe Hobona
+
+**Proposed schedule:** 26<sup>th</sup> of February, 14:45 - 15:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
 
 ## More
