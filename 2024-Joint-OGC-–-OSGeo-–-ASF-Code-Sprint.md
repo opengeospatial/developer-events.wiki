@@ -202,7 +202,7 @@ Requirements: Basic knowledge about web APIs, docker and frontend.
 
 This tutorial will walk through the compliance testing process to demonstrate how to check whether a product correctly implements the OGC API - Tiles standard. Two approaches will be demonstrated: through the hosted TEAM Engine web application, and through the Eclipse IDE (using Maven).
 
-<img src="(https://ogcapi-workshop.ogc.org/assets/images/Certified_OGC_Compliant_Logo_Example.gif" alt="compliance badge" width="30%"/>
+<img src="https://ogcapi-workshop.ogc.org/assets/images/Certified_OGC_Compliant_Logo_Example.gif" alt="compliance badge" width="30%"/>
 
 
 Technologies: TEAM Engine, Java, Maven
