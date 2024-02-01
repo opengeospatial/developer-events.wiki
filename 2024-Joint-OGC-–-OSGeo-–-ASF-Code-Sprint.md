@@ -181,6 +181,12 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
 
+###  Mentor Stream Onboarding Session
+
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+
+26<sup>th</sup> of February, 11:30 - 12:00 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#schedule).
 
 ### Publish Vector Data with #OGCAPI
