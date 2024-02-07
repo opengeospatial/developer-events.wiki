@@ -239,7 +239,7 @@ Requirements: Basic knowledge about Web services and APIs
 
 **Stream leader:** Peter Baumann
 
-**Proposed schedule:** 26<sup>th</sup> of February, 15:40 - 17:30 UTC
+**Proposed schedule:** 26<sup>th</sup> of February, 15:45 - 17:30 UTC
 
 ## More
 
