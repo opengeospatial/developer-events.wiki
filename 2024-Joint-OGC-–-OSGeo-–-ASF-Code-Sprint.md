@@ -226,16 +226,16 @@ Requirements:
 
 **Proposed schedule:** 26<sup>th</sup> of February, 14:45 - 15:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
-### Spatio-Temporal Datacubes: How OGC/ISO Coverages Accompl: Modeling, Accessing, and Processing of 
+### Spatio-Temporal Datacubes: How OGC/ISO Coverages Accomplish Modeling, Accessing, and Processing 
 
 This tutorial will introduce the datacube concept, modelled through the joint OGC / ISO coverage standard.
 We look into the data structures for regular and irregular grids, see where space & time are defined, how the pixel semantics is encoded, and more. Further, we discuss operations and how services can be built on top of datacubes, which is a hot topic of discussion within OGC currently.
 
 Sample services are available for experimenting, running the OGC WCS datacube reference implementation, rasdaman. All material will be made available, including links to further detail information as well as public sandboxes.
 
-Technologies: Web, python
+**Technologies:** Web, python
 
-Requirements: Basic knowledge about Web services and APIs
+**Requirements:** Basic knowledge about Web services and APIs
 
 **Stream leader:** Peter Baumann
 
