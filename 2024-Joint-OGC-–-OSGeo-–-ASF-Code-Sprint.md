@@ -226,11 +226,6 @@ Requirements:
 
 **Proposed schedule:** 26<sup>th</sup> of February, 14:45 - 15:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
-
-## More
-
-This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
-
 ### Spatio-Temporal Datacubes: How OGC/ISO Coverages Accompl: Modeling, Accessing, and Processing of 
 
 This tutorial will introduce the datacube concept, modelled through the joint OGC / ISO coverage standard.
@@ -244,6 +239,8 @@ Requirements: Basic knowledge about Web services and APIs
 
 **Stream leader:** Peter Baumann
 
-**Proposed schedule:** 26<sup>th</sup> of February, 13:30 - 17:00 UTC
+**Proposed schedule:** 26<sup>th</sup> of February, 15:40 - 17:30 UTC
 
+## More
 
+This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
