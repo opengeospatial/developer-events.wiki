@@ -231,16 +231,16 @@ Requirements:
 
 This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
 
-### OGC/ISO Coverages: Modeling, Accessing, and Processing of Spatio-Temporal Datacubes
+### Spatio-Temporal Datacubes: How OGC/ISO Coverages Accompl: Modeling, Accessing, and Processing of 
 
-This tutorial will introduce to the datacube concept, modelled through the OGC and ISO coverage standard.
+This tutorial will introduce the datacube concept, modelled through the joint OGC / ISO coverage standard.
+We look into the data structures for regular and irregular grids, see where space & time are defined, how the pixel semantics is encoded, and more. Further, we discuss operations and how services can be built on top of datacubes, which is a hot topic of discussion within OGC currently.
 
+Sample services are available for experimenting, running the OGC WCS datacube reference implementation, rasdaman. All material will be made available, including links to further detail information as well as public sandboxes.
 
 Technologies: Web, python
 
-Requirements: 
-
-* TBA
+Requirements: Basic knowledge about Web services and APIs
 
 **Stream leader:** Peter Baumann
 
