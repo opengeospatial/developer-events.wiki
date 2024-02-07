@@ -230,3 +230,20 @@ Requirements:
 ## More
 
 This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
+
+### OGC/ISO Coverages: Modeling, Accessing, and Processing of Spatio-Temporal Datacubes
+
+This tutorial will introduce to the datacube concept, modelled through the OGC and ISO coverage standard.
+
+
+Technologies: Web, python
+
+Requirements: 
+
+* TBA
+
+**Stream leader:** Peter Baumann
+
+**Proposed schedule:** 26<sup>th</sup> of February, 13:30 - 17:00 UTC
+
+
