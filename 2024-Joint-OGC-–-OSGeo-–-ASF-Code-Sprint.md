@@ -224,7 +224,7 @@ Requirements:
 
 **Stream leader:** Gobe Hobona
 
-**Proposed schedule:** 26<sup>th</sup> of February, 14:45 - 15:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+**Proposed schedule:** 26<sup>th</sup> of February, 14:40 - 15:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
 ### Spatio-Temporal Datacubes: How OGC/ISO Coverages Accomplish Modeling, Accessing, and Processing 
 
@@ -239,7 +239,7 @@ Sample services are available for experimenting, running the OGC WCS datacube re
 
 **Stream leader:** Peter Baumann
 
-**Proposed schedule:** 26<sup>th</sup> of February, 15:45 - 17:30 UTC
+**Proposed schedule:** 26<sup>th</sup> of February, 15:30 - 16:10 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
 ### OGC API - Environmental Data Retrieval (EDR) Viewer: View and analyse EDR datasets quickly. 
 
@@ -249,7 +249,6 @@ This tutorial is a quick overview of [OGCAPI - EDR](https://ogcapi.ogc.org/edr/)
 * the main resources offered by implementations of OGC API - Environmental Data Retrieval
 * how to retrieve a description of the capabilities of an implementation of OGC API - Environmental Data Retrieval
 
-
 We'll be explaining our newest Open Source project ([edr-viewer](https://github.com/Rotten-Grapes-Pvt-Ltd/edr-viewer)) which can allow you to see any EDR data or construct query easily 
 
 **Technologies:** Web, OGC APIs - EDR, React.js, Next.js, leaflet.js
@@ -257,6 +256,8 @@ We'll be explaining our newest Open Source project ([edr-viewer](https://github.
 **Requirements:** Basic knowledge about React.js and OGCAPIs
 
 **Stream leader:** Krishna Lodha
+
+**Proposed schedule:** 26<sup>th</sup> of February, 16:20 - 17:00 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
 ## More
 
