@@ -241,6 +241,23 @@ Sample services are available for experimenting, running the OGC WCS datacube re
 
 **Proposed schedule:** 26<sup>th</sup> of February, 15:45 - 17:30 UTC
 
+### OGC API - Environmental Data Retrieval (EDR) Viewer: View and analyse EDR datasets quickly. 
+
+This tutorial is a quick overview of [OGCAPI - EDR](https://ogcapi.ogc.org/edr/) . We'll give simple walkthrough of 
+
+* what can be done with OGC API - Environmental Data Retrieval implementations
+* the main resources offered by implementations of OGC API - Environmental Data Retrieval
+* how to retrieve a description of the capabilities of an implementation of OGC API - Environmental Data Retrieval
+
+
+We'll be explaining our newest Open Source project ([edr-viewer](https://github.com/Rotten-Grapes-Pvt-Ltd/edr-viewer)) which can allow you to see any EDR data or construct query easily 
+
+**Technologies:** Web, OGC APIs - EDR, React.js, Next.js, leaflet.js
+
+**Requirements:** Basic knowledge about React.js and OGCAPIs
+
+**Stream leader:** Krishna Lodha
+
 ## More
 
 This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
