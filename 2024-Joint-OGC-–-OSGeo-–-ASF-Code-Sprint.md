@@ -233,6 +233,8 @@ We look into the data structures for regular and irregular grids, see where spac
 
 Sample services are available for experimenting, running the OGC WCS datacube reference implementation, rasdaman. All material will be made available, including links to further detail information as well as public sandboxes.
 
+This session, led by the main coverage specification editor, is an excellent primer to learn about coverages as served by a variety of APIs addressed at this code sprint.
+
 **Technologies:** Web, python
 
 **Requirements:** Basic knowledge about Web services and APIs
