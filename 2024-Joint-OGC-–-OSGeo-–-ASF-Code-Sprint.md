@@ -205,7 +205,7 @@ This is a mentored walk through of the entire process of getting your [pygeoapi]
 
 Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
 
-Requirements: Basic knowledge about web APIs, docker and frontend.
+Requirements: Basic knowledge about web APIs, docker and frontend. command line.
 
 ``` bash
 git clone -b vector-ws https://github.com/emotional-cities/openapi-sdi
