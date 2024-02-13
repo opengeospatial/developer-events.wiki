@@ -271,6 +271,34 @@ We'll be explaining our newest Open Source project ([edr-viewer](https://github.
 
 **Proposed schedule:** 26<sup>th</sup> of February, 16:20 - 17:00 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
+### How to secure pygeoapi and streamline protected OGC APIs
+
+TBA
+
+Technologies: pygeoapi, FastAPI, python
+
+Requirements: TBA
+
+Stream leader: [Francesco bartoli](https://github.com/francbartoli)
+
+**Proposed schedule:** 26<sup>th</sup> of February, 18:10 - 18:50 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
+### Metadata management, publishing and discovery using OGC API - Records
+
+This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
+
+![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+
+Technologies: QGIS, pygeoapi, pycsw, pygeometa
+
+Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
+
+Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
+
+**Proposed schedule:** 26<sup>th</sup> of February, 19:00 - 19:40 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
+
 ## More
 
 This event will be succeeded by the [pygeoapi code sprint](https://github.com/geopython/pygeoapi/wiki/Code-Sprint-2024-02-29-to-2024-03-01).
+
