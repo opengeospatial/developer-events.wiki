@@ -207,6 +207,14 @@ Technologies: docker, pygeoapi, elasticsearch, html, java script, leaflet
 
 Requirements: Basic knowledge about web APIs, docker and frontend.
 
+``` bash
+git clone -b vector-ws https://github.com/emotional-cities/openapi-sdi
+```
+
+``` bash
+git clone -b vector-ws https://github.com/emotional-cities/vtiles-example
+```
+
 **Stream leader:** Joana Simoes and Antonio Cerciello
 
 **Proposed schedule:** 26<sup>th</sup> of February, 13:45 - 14:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
