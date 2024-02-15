@@ -301,6 +301,14 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 **Proposed schedule:** 26<sup>th</sup> of February, 19:00 - 19:40 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
+### What Apache SIS can bring to yours application
+
+[Apache Spatial Information System](https://sis.apache.org/) (SIS) is a Java library for building geospatial applications.
+Apache SIS supports [a dozen of OGC/ISO standards](https://sis.apache.org/standards.html),
+including ISO 19115 metadata, an advanced implementation of referencing services, and GeoTIFF.
+This tutorial will use [a JavaFX application](https://sis.apache.org/javafx.html) and JShell
+for showing what Apache SIS can do, together with code snippets giving entry points for using those features.
+
 
 ## More
 
