@@ -176,6 +176,10 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://i.ytimg.com/vi/vlpU1a4P--I/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=\u0026rs=AOn4CLBkF1K-FhftnRtDAWj_AicSB17QEg)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
+### OGC API - EDR viewer 
+
+[![Video](https://img.youtube.com/vi/Tf4Y7ORg_Xs/0.jpg)](https://www.youtube.com/watch?v=Tf4Y7ORg_Xs)
+
 Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
 ## Mentor streams
