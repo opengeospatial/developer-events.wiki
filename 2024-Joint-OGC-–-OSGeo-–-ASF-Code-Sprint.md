@@ -212,6 +212,9 @@ Martin Desruisseaux
 
 [RISCO](https://github.com/rpcavaco/risco) Web Maps is a generic browser-based 2D GIS data visualisation and editing solution oriented for responsiveness and mobile support.
 
+On this workshop, we'll begin building / running a RISCO containerized solution (comprising PostGIS database with sample data, Golang feature server and FastAPI webapp using RISCO JS API) showing a Évora city explorer. Next, we'll add layers, change feature styles, configure info popups and map tips, etc.
+
+If we have enough time, we will explore some edit functionality. At the end, with the help from JavaScript-minded people in the audience, we'll briefly discuss the addition of support for OGC API layers to RISCO JS API.
 
 Technologies: Docker, PostGIS, PL/pgSQL, Golang (FastHTTP), Python (FastAPI), JavaScript
 
