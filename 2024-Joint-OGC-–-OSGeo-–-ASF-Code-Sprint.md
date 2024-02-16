@@ -208,17 +208,16 @@ Martin Desruisseaux
 
 **Proposed schedule:** 26<sup>th</sup> of February, 10:40 - 11:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
-### TBA
+### RISCO Web Map solution
 
-TBA
+[RISCO](https://github.com/rpcavaco/risco) Web Maps is a generic browser-based 2D GIS data visualisation and editing solution oriented for responsiveness and mobile support.
 
-Technologies: TBA
 
-Requirements: 
+Technologies: Docker, PostGIS, PL/pgSQL, Golang (FastHTTP), Python (FastAPI), JavaScript
 
-* TBA
+Requirements: Basic knowledge of spatial databases and web API's 
 
-**Stream leader:** TBA
+**Stream leader:** Rui Cavaco Barrosa
 
 **Proposed schedule:** 26<sup>th</sup> of February, 11:30 - 12:10 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
