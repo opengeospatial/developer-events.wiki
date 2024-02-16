@@ -191,9 +191,37 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-26<sup>th</sup> of February, 11:30 - 12:00 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+26<sup>th</sup> of February, 10:10 - 10:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#schedule).
+
+### What Apache SIS can bring to yours application
+
+[Apache Spatial Information System](https://sis.apache.org/) (SIS) is a Java library for building geospatial applications.
+Apache SIS supports [a dozen of OGC/ISO standards](https://sis.apache.org/standards.html),
+including ISO 19115 metadata, an advanced implementation of referencing services, and GeoTIFF.
+This tutorial will use [a JavaFX application](https://sis.apache.org/javafx.html) and JShell
+for showing what Apache SIS can do, together with code snippets giving entry points for using those features.
+
+**Stream leader:** Joana Simoes and Antonio Cerciello
+Martin Desruisseaux
+
+**Proposed schedule:** 26<sup>th</sup> of February, 10:40 - 11:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
+### TBA
+
+TBA
+
+Technologies: TBA
+
+Requirements: 
+
+* TBA
+
+**Stream leader:** TBA
+
+**Proposed schedule:** 26<sup>th</sup> of February, 11:30 - 12:10 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+
 
 ### Publish Vector Data with #OGCAPI
 
@@ -301,14 +329,6 @@ Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is re
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 **Proposed schedule:** 26<sup>th</sup> of February, 19:00 - 19:40 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
-
-### What Apache SIS can bring to yours application
-
-[Apache Spatial Information System](https://sis.apache.org/) (SIS) is a Java library for building geospatial applications.
-Apache SIS supports [a dozen of OGC/ISO standards](https://sis.apache.org/standards.html),
-including ISO 19115 metadata, an advanced implementation of referencing services, and GeoTIFF.
-This tutorial will use [a JavaFX application](https://sis.apache.org/javafx.html) and JShell
-for showing what Apache SIS can do, together with code snippets giving entry points for using those features.
 
 
 ## More
