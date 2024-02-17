@@ -308,7 +308,12 @@ We'll be explaining our newest Open Source project ([edr-viewer](https://github.
 
 ### How to secure pygeoapi and streamline protected OGC APIs
 
-Securing a modern API in an effective way is critical to prevent unauthorized access and ensure the privacy and integrity of data. In general, there are three common mechanisms that can be used for API security: API keys, OAuth2/OpenID Connect, and JSON Web Tokens (JWT). Each of these mechanisms provides a different level of security and flexibility, depending on the requirements of the API. Modern OGC APIs are agnostic and rely completely on the adoption of OpenAPI security schemes so the implementers can use the mechanism that perfectly fits with their requirements.
+Securing a modern API in an effective way is critical to prevent unauthorized access and ensure the privacy and integrity of data. In general, there are three common mechanisms that can be used for API security:
+- API keys
+- OAuth2/OpenID Connect
+- JSON Web Tokens (JWT)
+
+Each of these mechanisms provides a different level of security and flexibility, depending on the requirements of the API. Modern OGC APIs are agnostic and rely completely on the adoption of OpenAPI security schemes so the implementers can use the mechanism that perfectly fits with their requirements.
 
 [fastgeoapi](https://github.com/geobeyond/fastgeoapi) is a new project designed to provide authentication and authorization on top of a vanilla pygeoapi. It uses pygeoapi as a python dependency in a FastAPI application aiming to offer, out-of-the-box, a secured infrastructure in the cloud for OGC APIs which is easily pluggable and developer-friendly.
 This tutorial gives a basic introduction to API security and describes some recipes to configure and protect a regular pygeoapi with open-source security tools in order to publish protected OGC APIs in a standard manner.
