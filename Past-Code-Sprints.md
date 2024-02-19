@@ -1,6 +1,6 @@
 A list of previous code sprints is below:
 
--   2023: OGC Open Standards Code Sprint, Hybrid event held at the Geovation Hub in London. Sponsored by Ordnance Survey, Dstl, NGA, and EU SatCen. [More info here](https://developer.ogc.org/sprints/22/).
+-   2023: OGC Open Standards Code Sprint, Hybrid event held at the Geovation Hub in London. Sponsored by Ordnance Survey, Dstl, NGA, and EU SatCen. [More info here](https://developer.ogc.org/sprints/22/). The Summary Engineering Report is [here](https://docs.ogc.org/per/23-025.html).
 
 -   2023: OGC Tiling Interfaces Code Sprint, focusing on Tiling
     standards. Hybrid event held at NGA
@@ -16,8 +16,7 @@ A list of previous code sprints is below:
 -   2022: OGC API Code Sprint covering OGC API Maps, OGC API Tiles, and
     OGC API Styles, as well as Styles & Symbology Encodings. This was a
     Hybrid event with the face-to-face element in Brussels, Belgium
-    ([<span class="underline">More info
-    here</span>](https://developer.ogc.org/sprints/19/)).
+    ([<span class="underline">More info here</span>](https://developer.ogc.org/sprints/19/)). The Summary Engineering Report is [<span class="underline">here</span>](https://docs.ogc.org/per/22-054r1.html).
 
 -   2022: The 17th OGC API Code Sprint – The Vector Data Code Code
     Sprint covering OGC API Moving Features, OGC API Routes, OGC API
@@ -32,7 +31,7 @@ A list of previous code sprints is below:
 -   2022: Joint OGC and ISO/TC211 Code Sprint – covering OGC API
     Records, ISO 19115, JSON-FG, and STAC. Hybrid event with
     face-to-face element in London, UK. ([<span class="underline">More
-    info here</span>](https://developer.ogc.org/sprints/18/))
+    info here</span>](https://developer.ogc.org/sprints/18/)). The Summary Engineering Report is [<span class="underline">here</span>](https://docs.ogc.org/per/22-043r1.html).
 
 -   2022: Space Partitions Code Sprint covering OGC API DGGS, OGC API
     Tiles, OGC API Coverages, OGC API Environmental Data Retrieval.
@@ -41,10 +40,10 @@ A list of previous code sprints is below:
 
 -   2022: Joint OGC OSGeo ASF Code Sprint – covering all OGC Standards.
     Register [<span
-    class="underline">here</span>](https://developer.ogc.org/sprints/15/).
+    class="underline">here</span>](https://developer.ogc.org/sprints/15/). The Summary Engineering Report is [<span class="underline">here</span>](https://docs.ogc.org/per/22-004.html).
 
 -   2021: OGC Routing Pilot Sprint. The Call for Participation is [<span
-    class="underline">here</span>](https://portal.ogc.org/files/?artifact_id=99237).
+    class="underline">here</span>](https://portal.ogc.org/files/?artifact_id=99237). 
 
 -   2021: Geospatial API Virtual Code Sprint focusing on OGC API –
     Features and ISO 19168-1 (virtual event). Jointly organised with
@@ -56,11 +55,13 @@ A list of previous code sprints is below:
     class="underline">here</span>](https://portal.ogc.org/public_ogc/register/211026api_codesprint.php).
 
 -   2021: OGC API Virtual Code Sprint focusing on Processes, Records,
-    and Coverages APIs. Call for Participation here.
+    and Coverages APIs. Call for Participation [here](https://www.ogc.org/press-release/developers-invited-to-the-july-2021-ogc-api-virtual-code-sprint/). The Summary Engineering Report is [<span class="underline">here</span>](https://docs.ogc.org/per/21-055.html).
 
 -   2021: OGC API Virtual Code Sprint focusing on Maps, Tiles, and
     Styles APIs. Call for Participation [<span
-    class="underline">here</span>](https://www.ogc.org/ogcevents/may-2021-ogc-api-virtual-code-sprint).
+    class="underline">here</span>](https://www.ogc.org/ogcevents/may-2021-ogc-api-virtual-code-sprint). The
+    Summary Engineering Report is [<span
+    class="underline">here</span>](https://docs.ogc.org/per/21-042.html).
 
 -   2021: Joint ASF – OGC – OSGeo Code Sprint (virtual event). Call for
     Participation [<span
@@ -126,11 +127,11 @@ A list of previous code sprints is below:
     goal of advancing the development of OGC API specifications, by
     providing an environment and an opportunity for the geospatial
     community to collaborate. A blog outlining the hackathon is [<span
-    class="underline">here</span>](https://www.ogc.org/blog/3025).
+    class="underline">here</span>](https://www.ogc.org/blog/3025). The Summary Engineering Report is [here](https://docs.ogc.org/per/19-062.html).
 
 -   2018: [<span class="underline">OGC Earth Observation Exploitation
     Platform Hackathon
     2018</span>](http://docs.opengeospatial.org/per/18-046.html) was
     conducted to evaluate the standards-based architecture for deploying
     and executing arbitrary applications close to the physical location
-    of the data in heterogeneous cloud environments.
+    of the data in heterogeneous cloud environments. The Summary Engineering Report is [here](https://docs.ogc.org/per/18-046.html).
