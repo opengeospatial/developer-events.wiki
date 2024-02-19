@@ -144,7 +144,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
-* [Features API](https://github.com/opengeospatial/ogcapi-features)
+* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json)
 
 ## Which OSGeo projects are going to participate?
