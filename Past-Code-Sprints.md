@@ -1,7 +1,9 @@
 A list of previous code sprints is below:
 
+-   2023: OGC Open Standards Code Sprint, Hybrid event held at the Geovation Hub in London. Sponsored by Ordnance Survey, Dstl, NGA, and EU SatCen. [More info here](https://developer.ogc.org/sprints/22/).
+
 -   2023: OGC Tiling Interfaces Code Sprint, focusing on Tiling
-    standards. More information coming soon. Hybrid event held at NGA
+    standards. Hybrid event held at NGA
     Moonshot Labs, St. Louis, Missouri, USA. [More info
     here](https://developer.ogc.org/sprints/21/).
 
