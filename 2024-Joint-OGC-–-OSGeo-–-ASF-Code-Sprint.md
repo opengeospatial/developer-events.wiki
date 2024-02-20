@@ -181,6 +181,10 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://img.youtube.com/vi/Tf4Y7ORg_Xs/0.jpg)](https://www.youtube.com/watch?v=Tf4Y7ORg_Xs)
 
+### OGC API - Moving Features
+
+[![Video](https://img.youtube.com/vi/bFOj7U44CpU/0.jpg)](https://www.youtube.com/embed/bFOj7U44CpU?si=FJfYgJOxcNpYeI9u)
+
 Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
 ## Mentor streams
