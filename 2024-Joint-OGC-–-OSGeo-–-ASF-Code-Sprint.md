@@ -76,7 +76,7 @@ This is the schedule for the main track. For the mentor stream, please check the
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2024-02-20 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:10 | [Welcome remarks - Joana Simoes  - audio for the whole session](https://portal.ogc.org/files/?artifact_id=107073) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:25 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:25 - 14:40 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:55 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
