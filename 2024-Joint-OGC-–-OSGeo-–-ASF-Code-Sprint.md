@@ -207,8 +207,7 @@ including ISO 19115 metadata, an advanced implementation of referencing services
 This tutorial will use [a JavaFX application](https://sis.apache.org/javafx.html) and JShell
 for showing what Apache SIS can do, together with code snippets giving entry points for using those features.
 
-**Stream leader:** Joana Simoes and Antonio Cerciello
-Martin Desruisseaux
+**Stream leader:** Martin Desruisseaux
 
 **Proposed schedule:** 26<sup>th</sup> of February, 10:40 - 11:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
