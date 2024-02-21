@@ -153,6 +153,7 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 * [ZOO-Project](http://zoo-project.org)
 * [GeoNetwork](https://geonetwork-opensource.org/)
 * [Openlayers](https://openlayers.org/)
+* [TEAM Engine](https://github.com/opengeospatial/teamengine)
 
 ## Which Apache projects are going to participate?
 
