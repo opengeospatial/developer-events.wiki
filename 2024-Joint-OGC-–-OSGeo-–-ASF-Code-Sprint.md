@@ -220,6 +220,8 @@ On this workshop, we'll begin building / running a RISCO containerized solution 
 
 If we have enough time, we will explore some edit functionality. At the end, with the help from JavaScript-minded people in the audience, we'll briefly discuss the addition of support for OGC API layers to RISCO JS API.
 
+Please, follow this [link](https://github.com/rpcavaco/risco?tab=readme-ov-file#risco-workshop) to find workshop materials.
+
 Technologies: Docker, PostGIS, PL/pgSQL, Golang (FastHTTP), Python (FastAPI), JavaScript
 
 Requirements: Basic knowledge of spatial databases and web API's 
