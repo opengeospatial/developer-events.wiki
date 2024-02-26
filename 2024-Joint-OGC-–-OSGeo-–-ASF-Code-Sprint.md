@@ -335,15 +335,21 @@ Stream leader: [Francesco bartoli](https://github.com/francbartoli)
 
 **Proposed schedule:** 26<sup>th</sup> of February, 18:10 - 18:50 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
 
-### Metadata management, publishing and discovery using OGC API - Records
+### Metadata management, publishing and discovery using OGC API - Records, Pub/Sub and GitHub
 
-This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
+This tutorial will cover how to manage, verify and publish metadata using GitHub as a management platform.  Metadata files are managed as pygeometa MCF records, and GitHub Actions are used to verify, transform and publish notification messages to an MQTT broker.
+
+From here, a metadata registrar is subscribed to the same MQTT broker and, on notification, verifies new/updated metadata and publishes to an OGC API - Records endpoint (powered by pygeoapi) using OGC API - Records - Part 4.  The QGIS desktop application is then used to query the OGC API - Records endpoint using its MetaSearch search client.
+
+This session highlights the use of OGC standards with OSGeo software, as well as "no-code" workflow for low barrier metadata management.
 
 ![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
 
-Technologies: QGIS, pygeoapi, pycsw, pygeometa
+![image](https://github.com/opengeospatial/developer-events/assets/910430/54d6498f-15c4-4249-91ac-3d53873f7b8c)
 
-Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
+Technologies: OGC API - Records, OGC API - Features - Part 4, QGIS, pygeoapi, pygeometa, GitHub, MQTT, Python
+
+Requirements: A basic understanding of OGC APIs and GitHub is recommended.
 
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
