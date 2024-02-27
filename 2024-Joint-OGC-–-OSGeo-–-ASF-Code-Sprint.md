@@ -100,7 +100,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 18:00 - 18:30 | OGC API Features Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:30 - 18:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 18:30 - 19:30 | Early dinner | 🍜
 | | 19:30 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
@@ -113,7 +114,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 13:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 13:00 - 14:00 | Lunch | 🍜
-| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:00 - 15:00 | OGC API Features and JSON-FG Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:00 - 15:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
 
