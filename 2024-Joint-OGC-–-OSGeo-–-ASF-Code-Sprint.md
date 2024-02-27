@@ -101,10 +101,10 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 17:00 - 18:00 | Early dinner | 🍜
-| | 18:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
+| | 13:30 - 18:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
+| | 18:30 - 19:30 | Early dinner | 🍜
+| | 19:30 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 19:30 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 2024-02-28 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
