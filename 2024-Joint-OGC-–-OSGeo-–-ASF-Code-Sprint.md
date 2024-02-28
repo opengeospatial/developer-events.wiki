@@ -82,7 +82,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:40 - 14:55 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:55 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-02-26 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | [Welcome session](https://portal.ogc.org/files/?artifact_id=107113) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
@@ -92,11 +92,11 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 19:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 19:00 - 20:00 | OGC API Features Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=107114) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 2024-02-27 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=107115) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
@@ -106,7 +106,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:30 - 19:30 | Early dinner | 🍜
 | | 19:30 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 19:30 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=107116) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 2024-02-28 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
