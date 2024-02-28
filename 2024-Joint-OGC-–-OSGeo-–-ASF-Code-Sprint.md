@@ -110,7 +110,7 @@ Date |Time | Day/ Activity | Discord channel
 2024-02-28 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=107117) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:30 - 13:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 13:00 - 14:00 | Lunch | 🍜
