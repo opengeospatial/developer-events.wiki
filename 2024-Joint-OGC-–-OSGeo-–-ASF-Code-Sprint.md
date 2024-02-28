@@ -340,7 +340,7 @@ Stream leader: [Francesco bartoli](https://github.com/francbartoli)
 
 This tutorial will cover how to manage, verify and publish metadata using GitHub as a management platform.  Metadata files are managed as pygeometa MCF records, and GitHub Actions are used to verify, transform and publish notification messages to an MQTT broker.
 
-From here, a metadata registrar is subscribed to the same MQTT broker and, on notification, verifies new/updated metadata and publishes to an OGC API - Records endpoint (powered by pygeoapi) using OGC API - Records - Part 4.  The QGIS desktop application is then used to query the OGC API - Records endpoint using its MetaSearch search client.
+From here, a metadata registrar is subscribed to the same MQTT broker and, on notification, verifies new/updated metadata and publishes to an OGC API - Records endpoint (powered by pygeoapi) using OGC API - Features - Part 4.  The QGIS desktop application is then used to query the OGC API - Records endpoint using its MetaSearch search client.
 
 This session highlights the use of OGC standards with OSGeo software, as well as "no-code" workflow for low barrier metadata management.
 
