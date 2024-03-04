@@ -235,7 +235,7 @@ Requirements: Basic knowledge of spatial databases and web API's
 
 ### Publish Vector Data with #OGCAPI
 
-This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector data. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as [OGC API - Features](https://github.com/opengeospatial/ogcapi-features) and [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles). Then we are going to explore this dataset, by using a HTML/JS client, created with leaflet. At the end of this session, you should be able publish a vector dataset as tiles and features, and consume it using a web browser, QGIS or any other http client.
+This is a mentored walk through of the entire process of getting your [pygeoapi](https://pygeoapi.io/) server up & running to serve vector data. We will ingest vector data into an [elasticsearch](https://www.elastic.co/elasticsearch/) index and leverage the modular architecture of pygeoapi and OGC API to publish it simultaneously as [OGC API - Features](https://github.com/opengeospatial/ogcapi-features) and [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles). Then we are going to explore this dataset, by using a HTML/JS client, created with leaflet. At the end of this session, you should be able publish a vector dataset as tiles and features, and consume it using a web browser, QGIS or any other http client. The data and software used in this presentation are a result of the [eMOTIONAL Cities project](https://emotionalcities-h2020.eu/).
 
 <table>
   <tr>
