@@ -1,1 +1,122 @@
-TODO
+## Organized by
+
+[[/images/Blue_Horizontal_Lockup.png|width=400px|logos]]
+
+## Hosted by
+
+[[/images/geovation-logo.png|height=50px|logos]]
+
+## Call for Sponsors :mega:
+
+Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check [this](https://developer.ogc.org/sprints/sponsoring/) page for 
+more information about sponsorship packages.
+
+## Topics
+
+This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+
+## Period and location
+
+The code sprint will take place from July 10<sup>th</sup>-12<sup>th</sup>, 2024.
+
+The meeting will be **hybrid** and will take place at [Geovation Hub (London, UK)](https://geovation.uk/) and at the **OGC discord server**.
+
+[<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
+
+Here is a list of recommended hotels:
+
+* Premier Inn London Farringdon (Smithfield) hotel: https://maps.app.goo.gl/ZBmNgG9TRkJwjeoTA
+* Hotel nhow London: https://maps.app.goo.gl/ifxPWtggXaUxuimWA
+* Marrable's Hotel (formerly The Zetter Hotel): https://maps.app.goo.gl/sbw9qZAfsdu6vjW29 
+
+Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+## Schedule
+
+The code sprint will be held on British Summer Time (BST/UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|-----------------------
+2024-06-X || **Day #0 (pre-event): Welcome Webinar**
+| | 14:00 - 14:10 | [Welcome remarks - Joana Simoes  - audio for the whole session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:25 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:25 - 14:40 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2024-07-10 || **Day #1: Kick-Off**
+| | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+2024-02-27 || **Day #2**
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+2024-02-28 || **Day #3: Final Day**
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:00 | Lunch | 🍜
+| | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 17:00 | [Demos & Wrap-up]() | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
+
+[Breakout Room schedule](https://github.com/opengeospatial/developer-events/wiki/Code-Sprint-22-Breakout-Room-schedule)
+
+### Initiative Manager
+
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
+
+### Organising Committee
+
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte#8420
+
+## Register
+
+Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
+
+## Which OGC standards working groups are going to participate?
+
+* TODO
+
+## Project and Working Group Pitches
+
+In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the X of June at 14 UTC**. We will refer to the pitches during the webinar.
+
+[![Video](https://i.ytimg.com/vi/vlpU1a4P--I/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=\u0026rs=AOn4CLBkF1K-FhftnRtDAWj_AicSB17QEg)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
+
+### OGC API - EDR viewer 
+
+[![Video](https://img.youtube.com/vi/Tf4Y7ORg_Xs/0.jpg)](https://www.youtube.com/watch?v=Tf4Y7ORg_Xs)
+
+### OGC API - Moving Features
+
+[![Video](https://img.youtube.com/vi/bFOj7U44CpU/0.jpg)](https://www.youtube.com/embed/bFOj7U44CpU?si=FJfYgJOxcNpYeI9u)
+
+Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
+
+## Mentor streams
+
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
+
+###  Mentor Stream Onboarding Session
+
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+
+10<sup>th</sup> of February, 10:10 - 10:30 BST - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events]().
