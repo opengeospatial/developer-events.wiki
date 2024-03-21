@@ -50,7 +50,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
@@ -74,8 +74,6 @@ Date |Time | Day/ Activity | Discord channel
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
 `| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
-
-[Breakout Room schedule](https://github.com/opengeospatial/developer-events/wiki/Code-Sprint-22-Breakout-Room-schedule)
 
 ### Initiative Manager
 
