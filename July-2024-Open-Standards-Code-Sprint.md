@@ -1,6 +1,6 @@
 ## Organized by
 
-[[/images/Blue_Horizontal_Lockup.png|width=400px|logos]]
+[[/images/Blue_Horizontal_Lockup.png|height=50px|logos]]
 
 ## Hosted by
 
