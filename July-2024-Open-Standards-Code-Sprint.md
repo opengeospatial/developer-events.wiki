@@ -115,6 +115,8 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-10<sup>th</sup> of February, 10:10 - 10:30 BST - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+More details to be added soon.
 
-If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint#schedule).
+<!-- 10<sup>th</sup> of February, 10:10 - 10:30 BST - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
+
+If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint#schedule). -->
