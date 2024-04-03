@@ -54,7 +54,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
-2024-02-27 || **Day #2**
+2024-07-11 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
@@ -63,7 +63,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
-2024-02-28 || **Day #3: Final Day**
+2024-07-12 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
