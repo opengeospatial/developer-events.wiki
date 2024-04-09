@@ -15,25 +15,25 @@ These sprints are open to all OGC Standards. All Standards Working Groups and Do
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
-[15](https://developer.ogc.org/sprints/15/) | Virtual | 8<sup>th</sup>-10<sup>th</sup> March 2022| [2022 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2022-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
-[16](https://developer.ogc.org/sprints/16/) | Virtual | 8<sup>th</sup>-10<sup>th</sup> May 2022| [Space Partitions Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Space-Partitions-Code-Sprint)
-[17](https://developer.ogc.org/sprints/17/) | Virtual | 12<sup>th</sup>-14<sup>th</sup> July 2022| [Vector Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Vector-Data-Code-Sprint)
-[18](https://developer.ogc.org/sprints/18/) | Hybrid | 14<sup>th</sup>-16<sup>th</sup> September 2022| [Metadata Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Metadata-Code-Sprint)
-[19](https://developer.ogc.org/sprints/19/) | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
-[20](https://developer.ogc.org/sprints/20/) | Hybrid | 25<sup>th</sup>-27<sup>th</sup> April 2023| [Open Standards and Open Source Software Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
-[21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
-[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint)
-[23](https://developer.ogc.org/sprints/23/) | Hybrid | 26<sup>th</sup>-28<sup>th</sup> February 2024| [2024 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
 [24](https://developer.ogc.org/sprints/24/) | Hybrid | 10<sup>th</sup>-12<sup>th</sup> July 2024| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint) :soon:
+[23](https://developer.ogc.org/sprints/23/) | Hybrid | 26<sup>th</sup>-28<sup>th</sup> February 2024| [2024 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
+[22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint)
+[21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
+[20](https://developer.ogc.org/sprints/20/) | Hybrid | 25<sup>th</sup>-27<sup>th</sup> April 2023| [Open Standards and Open Source Software Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
+[19](https://developer.ogc.org/sprints/19/) | Hybrid | 29<sup>th</sup> November - 1<sup>st</sup> December 2022| [Web Mapping Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Web-Mapping-Code-Sprint)
+[18](https://developer.ogc.org/sprints/18/) | Hybrid | 14<sup>th</sup>-16<sup>th</sup> September 2022| [Metadata Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Metadata-Code-Sprint)
+[17](https://developer.ogc.org/sprints/17/) | Virtual | 12<sup>th</sup>-14<sup>th</sup> July 2022| [Vector Data Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Vector-Data-Code-Sprint)
+[16](https://developer.ogc.org/sprints/16/) | Virtual | 8<sup>th</sup>-10<sup>th</sup> May 2022| [Space Partitions Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Space-Partitions-Code-Sprint)
+[15](https://developer.ogc.org/sprints/15/) | Virtual | 8<sup>th</sup>-10<sup>th</sup> March 2022| [2022 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2022-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
+14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
 
 #### Focused Code Sprints :mag_right:
 These code sprints focus in a limited group of standards and they are organised by the Working Groups. 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint)
+B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 
 #### Past Code Sprints :mag_right:
 
@@ -45,10 +45,11 @@ Developer Workshops are held during OGC member meetings. They focus on a few sel
 
 Developer workshop # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-121-Member-Meeting)
-123 | Hybrid | 17<sup>th</sup> June 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-123-Member-Meeting)
-124 | Hybrid | 4<sup>th</sup> October 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-124-Member-Meeting)
 125 | Hybrid | 21<sup>th</sup> February 2023 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-125-Member-Meeting)
+124 | Hybrid | 4<sup>th</sup> October 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-124-Member-Meeting)
+123 | Hybrid | 17<sup>th</sup> June 2022 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-123-Member-Meeting)
+121 | Virtual | 8<sup>th</sup> December 2021 | [Developer Workshop](https://github.com/opengeospatial/developer-events/wiki/Developer-Workshop-at-the-121-Member-Meeting)
+
 
 
 ### Outreach Days :mega:
