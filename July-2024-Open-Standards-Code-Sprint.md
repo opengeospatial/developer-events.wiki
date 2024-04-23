@@ -85,7 +85,7 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ## Register
 
-Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels. Registration for in-person participation closes at 05:00 PM UTC+1 on July 3rd. Registration for remote participation will remain open throughout the code sprin
 
 ## Which OGC standards working groups are going to participate?
 
