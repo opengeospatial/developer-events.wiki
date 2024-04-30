@@ -91,6 +91,16 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * TODO
 
+### Data Quality
+
+TODO
+
+## Collaborate activities
+
+What activities or tasks do you plan to work in code sprint?
+
+Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/133).
+
 ## Project and Working Group Pitches
 
 In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the June 13 at 14 UTC+1**. We will refer to the pitches during the webinar.
