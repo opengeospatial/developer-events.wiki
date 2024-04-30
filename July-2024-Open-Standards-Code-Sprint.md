@@ -115,6 +115,23 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://img.youtube.com/vi/bFOj7U44CpU/0.jpg)](https://www.youtube.com/embed/bFOj7U44CpU?si=FJfYgJOxcNpYeI9u)
 
+### OGC API - Maps, Tiles or Features with Map Markup Language integration
+
+[![Video](https://img.youtube.com/vi/nezOpAQUVTM/0.jpg)](https://www.youtube.com/embed/nezOpAQUVTM?si=erxP1n_NM86fmqP4)
+
+MapML resources from the video:
+
+* [MapML viewer documentation](https://maps4html.org/web-map-doc/)
+* [MapML viewer source code repository](https://github.com/Maps4HTML/Web-Map-Custom-Element)
+* [GeoServer MapML plugin documentation](https://docs.geoserver.org/latest/en/user/extensions/mapml/index.html)
+* [MapML browser extension repository - Manifest v3 (Chromium-only)](https://github.com/Maps4HTML/mapml-extension)
+* [MapML Experiments and use cases](https://maps4html.org/experiments/)
+* [MapML home page on geo.ca](https://geo.ca/initiatives/canadian-geospatial-data-infrastructure/mapml/)
+* [W3C Maps for HTML Community homepage](https://www.w3.org/community/maps4html/)
+
+***
+
+
 Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
 ## Mentor streams
