@@ -91,9 +91,9 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 * TODO
 
-### Data Quality
+### Data Quality and Artificial Intelligence 
 
-The Data Quality track of the Code Sprint will include activities towards implementing support for the [Training Data Markup Language for Artificial Intelligence (TrainingDML-AI)](https://docs.ogc.org/is/23-008r3/23-008r3.html) Standard and for a [Data Quality Measures Register](https://eurogeographics.org/app/uploads/2023/05/6.-ISO-19157-3_QualityMeasureRegister_DQW2023.pdf) based on the ISO 19157 series of standards. The TrainingDML-AI Standard aims to develop encodings for geospatial machine learning training data ([OGC 23-008r3](https://docs.ogc.org/is/23-008r3/23-008r3.html)). OGC published the conceptual model of the Standard in September 2023 and is considering a proposal for the JSON and XML encodings of the Standard. 
+The Data Quality and Artificial Intelligence track of the Code Sprint will include activities towards implementing support for the [Training Data Markup Language for Artificial Intelligence (TrainingDML-AI)](https://docs.ogc.org/is/23-008r3/23-008r3.html) Standard and for a [Data Quality Measures Register](https://eurogeographics.org/app/uploads/2023/05/6.-ISO-19157-3_QualityMeasureRegister_DQW2023.pdf) based on the ISO 19157 series of standards. The TrainingDML-AI Standard aims to develop encodings for geospatial machine learning training data ([OGC 23-008r3](https://docs.ogc.org/is/23-008r3/23-008r3.html)). OGC published the conceptual model of the Standard in September 2023 and is considering a proposal for the JSON and XML encodings of the Standard. 
 
 ## Collaborate activities
 
