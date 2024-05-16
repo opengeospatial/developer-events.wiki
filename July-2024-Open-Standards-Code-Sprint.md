@@ -2,7 +2,7 @@
 
 [[/images/Blue_Horizontal_Lockup.png|height=50px|logos]]
 
-## Hosted by
+<!-- ## Hosted by
 
 [[/images/geovation-logo.png|height=50px|logos]]
 
@@ -22,7 +22,33 @@
     <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a>
     </td>
 </tr>
+</table> -->
+
+
+<table>
+<tr style="background-color:#FFFFFF">
+  <tr>
+    <th>Hosted by</th>
+    <th>Strategic Member support by</th>
+    <th>Sponsored by</th>
+  </tr>
+</tr>
+<tr>
+    <td>
+    <a href="https://geovation.uk/">
+    <img src="./images/geovation-logo.png" height="50"/></a>
+    </td>
+    <td>
+    <a href="https://natural-resources.canada.ca/home">
+    <img src="./images/nrcan_logo.jpeg" height="50"/></a>
+    </td>
+    <td>
+    <a href="https://google.com"">
+    <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a>
+    </td>
+</tr>
 </table>
+
 
 ## Call for Sponsors :mega:
 
