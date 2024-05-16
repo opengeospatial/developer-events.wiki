@@ -102,7 +102,7 @@ The Data Quality and Artificial Intelligence track of the Code Sprint will inclu
 TODO
 
 ### MapML
-TODO
+The code sprint will prototype integration of a MapML viewer with implementations of the OGC API Features, Maps and Tiles Standards.
 
 ## Collaborate activities
 
