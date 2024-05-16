@@ -6,6 +6,24 @@
 
 [[/images/geovation-logo.png|height=50px|logos]]
 
+## Strategic Member support by
+
+[[/images/nrcan_logo.jpeg|height=50px|logos]]
+
+## Sponsored by
+
+<table>
+<tr style="background-color:#FFFFFF">
+    <span style="color:black;font-weight:bold">Silver-level Sponsor</span>
+</tr>
+<tr>
+    <td>
+    <a href="https://www.google.com/">
+    <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a>
+    </td>
+</tr>
+</table>
+
 ## Call for Sponsors :mega:
 
 Organizations are invited to sponsor the Code Sprint. A range of packages are available offering different opportunities for organizations to support the geospatial development community while promoting their products or services. Please check [this](https://developer.ogc.org/sprints/sponsoring/) page for 
