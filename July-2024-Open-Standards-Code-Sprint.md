@@ -45,7 +45,7 @@
     <td align="center">
     <a href="https://google.com"">
     <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a><br>
-    <span style="color:grey;font-weight:bold">Silver-level Sponsor</span>
+    <span style="color:LightGray;">Silver-level Sponsor</span>
     </td>
 </tr>
 </table>
