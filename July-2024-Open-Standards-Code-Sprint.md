@@ -43,6 +43,7 @@
     <img src="./images/nrcan_logo.jpeg" height="100"/></a>
     </td>
     <td align="center">
+    <span style="color:black;font-weight:bold">Silver-level Sponsor</span>
     <a href="https://google.com"">
     <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a>
     </td>
