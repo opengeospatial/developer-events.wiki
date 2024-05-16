@@ -102,7 +102,7 @@ The Data Quality and Artificial Intelligence track of the Code Sprint will inclu
 TODO
 
 ### MapML
-The code sprint will prototype integration of a MapML viewer with implementations of the OGC API Features, Maps and Tiles Standards.
+The code sprint will prototype integration of a MapML viewer with implementations of the OGC API Features, Maps and Tiles Standards. The Map Markup Language (MapML) extends the semantics of several HTML Standard elements, and specifies a small set of new, mapping-specific elements, in the HTML namespace ("http://www.w3.org/1999/xhtml")
 
 ## Collaborate activities
 
