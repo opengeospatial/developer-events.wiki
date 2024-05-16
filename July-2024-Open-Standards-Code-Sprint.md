@@ -58,7 +58,7 @@ more information about sponsorship packages.
 
 ## Topics
 
-This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate standards. It will also feature three special tracks, for which you can find the details [here](#special-tracks). If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
+This sprint will cover all [OGC API](https://ogcapi.ogc.org/) approved and candidate Standards. It will also feature three special tracks, for which you can find the details [here](#special-tracks). If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
 ## Period and location
 
@@ -89,7 +89,7 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2024-06-13 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:10 | [Welcome remarks - Joana Simoes  - audio for the whole session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:50 | Overview and Sprint Goals for special tracks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-07-10 || **Day #1: Kick-Off**
@@ -125,15 +125,13 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
 
-### Organising Committee
-
-Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte
-
 ## Register
 
-Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/2407_code_sprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels. Registration for in-person participation closes at 05:00 PM UTC+1 on July 3rd. Registration for remote participation will remain open throughout the code sprin
+Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/2407_code_sprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels. Registration for in-person participation closes at 05:00 PM UTC+1 on July 3rd. Registration for remote participation will remain open throughout the code sprint.
 
-## Which OGC standards working groups are going to participate?
+Travel Support Funding is available for some participants. Participants interested in receiving travel support funding should indicate their interest on the registration form.
+
+## Which OGC Standards working groups are going to participate?
 
 * TODO
 
@@ -141,17 +139,20 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ### Data Quality and Artificial Intelligence 
 
-The Data Quality and Artificial Intelligence track of the Code Sprint will include activities towards implementing support for the [Training Data Markup Language for Artificial Intelligence (TrainingDML-AI)](https://docs.ogc.org/is/23-008r3/23-008r3.html) Standard and for a [Data Quality Measures Register](https://eurogeographics.org/app/uploads/2023/05/6.-ISO-19157-3_QualityMeasureRegister_DQW2023.pdf) based on the ISO 19157 series of standards. The TrainingDML-AI Standard aims to develop encodings for geospatial machine learning training data ([OGC 23-008r3](https://docs.ogc.org/is/23-008r3/23-008r3.html)). OGC published the conceptual model of the Standard in September 2023 and is considering a proposal for the JSON and XML encodings of the Standard. 
+The Data Quality and Artificial Intelligence track of the Code Sprint will include activities towards implementing support for the [Training Data Markup Language for Artificial Intelligence (TrainingDML-AI)](https://docs.ogc.org/is/23-008r3/23-008r3.html) Standard and for a [Data Quality Measures Register](https://eurogeographics.org/app/uploads/2023/05/6.-ISO-19157-3_QualityMeasureRegister_DQW2023.pdf) based on the ISO 19157 series of Standards. The TrainingDML-AI Standard aims to develop encodings for geospatial machine learning training data ([OGC 23-008r3](https://docs.ogc.org/is/23-008r3/23-008r3.html)). OGC published the conceptual model of the Standard in September 2023 and is considering a proposal for the JSON and XML encodings of the Standard. 
+
+This track will be led by Ivana Ivanova and Sam Meek.
 
 ### Validators 
-TODO
+
+This track will be led by Frank Terpstra and Joost Farla.
 
 ### MapML
 The code sprint will prototype integration of a Map Markup Language (MapML) viewer with implementations of the OGC API Features, Maps and Tiles Standards. The MapML extends the semantics of several HTML Standard elements, and specifies a small set of new, mapping-specific elements, in the HTML namespace ("http://www.w3.org/1999/xhtml"). You can find a video explaining what MapML is and links on the [Project and Working Group Pitches Section](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint#project-and-working-group-pitches).
 
-## Collaborate activities
+## Collaborative activities
 
-What activities or tasks do you plan to work in code sprint?
+What activities or tasks do you plan to work on during the code sprint?
 
 Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/133).
 
