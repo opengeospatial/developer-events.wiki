@@ -34,7 +34,7 @@
   </tr>
 </tr>
 <tr>
-    <td>
+    <td align="center">
     <a href="https://geovation.uk/">
     <img src="./images/geovation-logo.png" height="50"/></a>
     </td>
@@ -42,7 +42,7 @@
     <a href="https://natural-resources.canada.ca/home">
     <img src="./images/nrcan_logo.jpeg" height="100"/></a>
     </td>
-    <td>
+    <td align="center">
     <a href="https://google.com"">
     <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a>
     </td>
