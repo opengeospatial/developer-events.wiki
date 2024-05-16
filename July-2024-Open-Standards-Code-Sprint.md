@@ -38,7 +38,7 @@
     <a href="https://geovation.uk/">
     <img src="./images/geovation-logo.png" height="50"/></a>
     </td>
-    <td style="text-align: center">
+    <td align="center">
     <a href="https://natural-resources.canada.ca/home">
     <img src="./images/nrcan_logo.jpeg" height="100"/></a>
     </td>
