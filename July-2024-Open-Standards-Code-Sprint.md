@@ -8,7 +8,7 @@
 
 ## Strategic Member support by
 
-[[/images/nrcan_logo.jpeg|height=50px|logos]]
+[[/images/nrcan_logo.jpeg|height=100px|logos]]
 
 ## Sponsored by
 
