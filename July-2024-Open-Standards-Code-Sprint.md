@@ -88,36 +88,36 @@ This is the schedule for the main track. For the mentor stream, please check the
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2024-06-13 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:10 | [Welcome remarks - Joana Simoes  - audio for the whole session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:10 | Welcome remarks - Joana Simoes  - audio for the whole session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:30 | Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for the Validators Track | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:50 | Overview and Sprint Goals for the MapML Track - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-07-10 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 2024-07-11 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 2024-07-12 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | [Demos & Wrap-up]() | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
