@@ -30,7 +30,7 @@
   <tr>
     <th>Hosted by</th>
     <th>Strategic Member support by</th>
-    <!-- <th>Sponsored by</th> -->
+    <th>Sponsored by</th>
   </tr>
 </tr>
 <tr>
@@ -42,11 +42,11 @@
     <a href="https://natural-resources.canada.ca/home">
     <img src="./images/nrcan_logo.jpeg" height="100"/></a>
     </td>
-    <!-- <td align="center">
-    <a href="https://google.com"">
-    <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" height="50"/></a><br>
+    <td align="center">
+    <a href="https://opensource.google/"">
+    <img src="./images/logo_Google_FullColor_hdpi_830x271px.png" height="50"/></a><br>
     <span style="color:#bebebe;">Silver-level Sponsor</span>
-    </td> -->
+    </td>
 </tr>
 </table>
 
