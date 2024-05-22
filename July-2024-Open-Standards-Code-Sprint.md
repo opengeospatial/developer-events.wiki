@@ -30,7 +30,7 @@
   <tr>
     <th>Hosted by</th>
     <th>Strategic Member support by</th>
-    <th>Sponsored by</th>
+    <!-- <th>Sponsored by</th> -->
   </tr>
 </tr>
 <tr>
