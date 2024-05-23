@@ -146,7 +146,7 @@ The Data Quality and Artificial Intelligence track of the Code Sprint will inclu
 This track will be led by Ivana Ivanova and Sam Meek.
 
 ### Validators 
-In a previous codesprint a linter was developed for JSON-FG. A linter checks the correctness of code or encoding format inside your editor while you are writing or editing. In this track we want to expand on the previous work creating a linter for at least one standard: OGC API features. From Geonovum we will be working on the API features linter and invite other participants to work on linters for other standards where we will support with the expertise we have already gained. The lessons learned from this codesprint can be input on creating generic components that can be reused for other linters.
+In a previous codesprint a linter was developed for JSON-FG https://geonovum-labs.github.io/json-fg-linter/. A linter checks the correctness of code or encoding format inside your editor while you are writing or editing. In this track we want to expand on the previous work creating a linter for at least one standard: OGC API features as well as improving the JSON-FG linter where possible. From Geonovum we will be working on the API features linter and invite other participants to work on linters for other standards where we will support with the expertise we have already gained. The lessons learned from this codesprint can be input on creating generic components that can be reused for other linters.
 
 This track will be led by Frank Terpstra and Joost Farla. 
 
