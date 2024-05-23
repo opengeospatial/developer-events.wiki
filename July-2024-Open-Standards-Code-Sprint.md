@@ -90,7 +90,7 @@ Date |Time | Day/ Activity | Discord channel
 2024-06-13 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:20 - 14:30 | Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:20 - 14:30 | Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track - Ivana Ivanova | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for the Validators Track - Frank Terpstra and Joost Farla| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:50 | Overview and Sprint Goals for the MapML Track - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
