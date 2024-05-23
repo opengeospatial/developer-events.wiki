@@ -146,8 +146,9 @@ The Data Quality and Artificial Intelligence track of the Code Sprint will inclu
 This track will be led by Ivana Ivanova and Sam Meek.
 
 ### Validators 
+In a previous codesprint a linter was developed for JSON-FG. A linter checks the correctness of code or encoding format inside your editor while you are writing or editing. In this track we want to expand on the previous work creating a linter for at least one standard: OGC API features. From Geonovum we will be working on the API features linter and invite other participants to work on linters for other standards where we will support with the expertise we have already gained. The lessons learned from this codesprint can be input on creating generic components that can be reused for other linters.
 
-This track will be led by Frank Terpstra and Joost Farla.
+This track will be led by Frank Terpstra and Joost Farla. 
 
 ### MapML
 The code sprint will prototype integration of a Map Markup Language (MapML) viewer with implementations of the OGC API Features, Maps and Tiles Standards. The MapML extends the semantics of several HTML Standard elements, and specifies a small set of new, mapping-specific elements, in the HTML namespace ("http://www.w3.org/1999/xhtml"). You can find a video explaining what MapML is and links on the [Project and Working Group Pitches Section](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint#project-and-working-group-pitches).
