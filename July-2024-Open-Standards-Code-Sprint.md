@@ -206,3 +206,18 @@ More details to be added soon.
  -->
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 10th), that does not conflict with any of the [scheduled events](#schedule).
+
+### Adding Support to a new OGC API in pygeoapi
+
+pygeoapi is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
+
+This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
+
+Technologies: OGC API, pygeoapi, GitHub, Python
+
+Requirements: A basic understanding of OGC APIs, Python and GitHub is recommended.
+
+Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
+
+**Proposed schedule:** 10<sup>th</sup> of July, 10:40 - 11:20 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
