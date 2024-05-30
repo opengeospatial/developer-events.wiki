@@ -211,7 +211,7 @@ If you would like to present a hands-on, entry level, tutorial, just add an entr
 
 pygeoapi is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
 
-This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
+pygeoapi currently supports: OGC API - Features/Records, OGC API - EDR, OGC API - Tiles, OGC API - Maps and OGC API - Processes. This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
 
 <img src="https://github.com/opengeospatial/developer-events/assets/1038897/05a416fc-4b6e-4ee2-95b5-77c51ab5f33a" width="80%" >
 
