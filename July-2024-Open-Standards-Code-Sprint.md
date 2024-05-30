@@ -213,7 +213,7 @@ pygeoapi is a Python server implementation of the OGC API suite of standards. Th
 
 This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
 
-<img src="https://github.com/opengeospatial/developer-events/assets/1038897/6dc0b227-c3ab-4954-862f-d78552aac16f" width="30%" >
+<img src="https://github.com/opengeospatial/developer-events/assets/1038897/6dc0b227-c3ab-4954-862f-d78552aac16f" width="50%" >
 
 Technologies: OGC API, pygeoapi, GitHub, Python
 
