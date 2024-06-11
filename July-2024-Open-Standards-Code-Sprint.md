@@ -92,7 +92,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:30 | [Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track](https://github.com/i2vana/ISO19157-3/blob/main/OGC-CodeSprint/DQMregister_TrainingDML-AI.pptx) - Ivana Ivanova | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for the Validators Track - Frank Terpstra and Joost Farla| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:40 - 14:50 | Overview and Sprint Goals for the MapML Track - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:40 - 14:50 | [Overview and Sprint Goals for the MapML Track](https://github.com/user-attachments/files/15793558/MapML-API-July-2024-Code-Sprint.pptx) - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2024-07-10 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
