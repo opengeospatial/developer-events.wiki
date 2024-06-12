@@ -200,10 +200,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-More details to be added soon.
-
-<!-- 10<sup>th</sup> of February, 10:10 - 10:30 BST - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
- -->
+10<sup>th</sup> of July, 10:10 - 10:30 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 10th), that does not conflict with any of the [scheduled events](#schedule).
 
@@ -223,3 +220,18 @@ Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 10:40 - 11:20 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
+### Adding Support to a new OGC API in pygeoapi
+
+pygeoapi is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
+
+pygeoapi currently supports numerous OGC API standards (OGC API - Features/Records, OGC API - EDR, OGC API - Tiles, OGC API - Maps and OGC API - Processes). This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
+
+<img src="https://github.com/opengeospatial/developer-events/assets/1038897/05a416fc-4b6e-4ee2-95b5-77c51ab5f33a" width="80%" >
+
+Technologies: OGC API, pygeoapi, GitHub, Python
+
+Requirements: A basic understanding of OGC APIs and GitHub is recommended.  An intermediate understanding of Python is recommended.
+
+Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
+
+**Proposed schedule:** 10<sup>th</sup> of July, 11:30 - 12:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
