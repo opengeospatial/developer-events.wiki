@@ -220,18 +220,16 @@ Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 10:40 - 11:20 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-### Adding Support to a new OGC API in pygeoapi
+### Consuming OGC API - Connected Systems through OWSLIB
 
-pygeoapi is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
+OWSLib is a Python package for client programming with OGC interface standards, including the newer OGC APIs. It provides a convenient way to connect to OGC services from a python application or a jupyter notebook.
 
-pygeoapi currently supports numerous OGC API standards (OGC API - Features/Records, OGC API - EDR, OGC API - Tiles, OGC API - Maps and OGC API - Processes). This tutorial will cover how to introduce a new OGC API in [pygeoapi](https://github.com/geopython/pygeoapi).
+In this tutorial we will explore how to access data on a OGC API - Connected Systems service using OWSLib. The API is intended to act as a bridge between static data (geographic and other domain features) and dynamic data (observations of these feature properties, and commands/actuations that change these feature properties).
 
-<img src="https://github.com/opengeospatial/developer-events/assets/1038897/05a416fc-4b6e-4ee2-95b5-77c51ab5f33a" width="80%" >
+Technologies: OGC API, Python, OWSLib
 
-Technologies: OGC API, pygeoapi, GitHub, Python
+Requirements: A basic understanding of OGC APIs recommended.  An intermediate understanding of Python is recommended.
 
-Requirements: A basic understanding of OGC APIs and GitHub is recommended.  An intermediate understanding of Python is recommended.
+Stream leader: [Ian Patterson](https://www.linkedin.com/in/ian-patterson-767aa553/)
 
-Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
-
-**Proposed schedule:** 10<sup>th</sup> of July, 11:30 - 12:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+**Proposed schedule:** 10<sup>th</sup> of July, 13:40 - 14:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
