@@ -233,3 +233,17 @@ Requirements: A basic understanding of OGC APIs recommended.  An intermediate un
 Stream leader: [Ian Patterson](https://www.linkedin.com/in/ian-patterson-767aa553/)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 13:40 - 14:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
+### Applying TrainingDML-AI
+
+In this tutorial, we will explore the [Training Data Markup Language for Artificial Intelligence (TrainingDML-AI)](https://docs.ogc.org/is/23-008r3/23-008r3.html) Standard and its application to storing/retrieving Machine Learning training data.
+
+Technologies: TrainingDML-AI, Python, STAC
+
+Requirements: A basic understanding of Python is recommended but not critical if you're happy to play with some existing code in a Jupyter Notebook.
+
+Stream leader: [Sam Lavender](https://github.com/pixalytics)
+
+**Proposed schedule:** 10<sup>th</sup> of July, 14:30 - 15:00 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
+
