@@ -135,7 +135,7 @@ Travel Support Funding is available for some participants. Participants interest
 
 ## Which OGC Standards working groups are going to participate?
 
-* TODO
+* [Styles and Symbology SWG]()
 
 ## Special Tracks
 
