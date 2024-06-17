@@ -135,7 +135,7 @@ Travel Support Funding is available for some participants. Participants interest
 
 ## Which OGC Standards working groups are going to participate?
 
-* [Styles and Symbology SWG]()
+* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 
 ## Special Tracks
 
