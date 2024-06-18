@@ -136,6 +136,12 @@ Travel Support Funding is available for some participants. Participants interest
 ## Which OGC Standards working groups are going to participate?
 
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
+* [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
+* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
+* [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles)
+* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
+
 
 ## Special Tracks
 
