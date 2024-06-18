@@ -279,4 +279,14 @@ Stream leader: []()
 
 **Proposed schedule:** 10<sup>th</sup> of July, 15:10 - 15:50 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
+### Introduction to EDR
 
+Description
+
+Technologies: TODO
+
+Requirements: TODO
+
+Stream leader: [Chris Little](https://www.linkedin.com/in/chrislit/)
+
+**Proposed schedule:** 10<sup>th</sup> of July, 16:00 - 16:40 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
