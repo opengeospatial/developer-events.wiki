@@ -226,13 +226,15 @@ Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 10:40 - 11:20 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-### Placeholder
+### SensorThings API WebSub Extension
 
-Description
+Motivation: Millions of sensors record very many different aspects of the environment. Imagine you want to build a Monitoring or Decision Support System of particular purpose, you are facing the challenge to fetch a proper set of base data and then to receive appropriate updates. You for sure should not use polling, as you would request all data each time and regardless how fast or slow the polling time is set, it is never fit for purpose.
 
-Technologies: TODO
+For sure, you need the possibility to fetch base data and receive fit-for-purpose live updates potentially across different organizations (platforms) using APIs. One possible solution can be based on OGC’s SensorThings API and the use of W3C WebSub. The combination of SensorThings API and WebSub will allow to fetch base data and receive live updates when it happens via HTTP(S) Webhook.
 
-Requirements: TODO
+Technologies: [OGC SensorThings API](https://docs.ogc.org/is/18-088/18-088.html), [W3C WebSub](https://www.w3.org/TR/websub/)
+
+Requirements: The proposal is to create an extension to the SensorThings API called WebSub. Potentially this WebSub extension will have two conformance classes: (i) Core - support for the W3C WebSub discovery, (ii) ODATA - support to add ODATA query to MQTT topic.
 
 Stream leader: [Andreas Matheus](https://www.linkedin.com/in/andreas-matheus-606094a/)
 
