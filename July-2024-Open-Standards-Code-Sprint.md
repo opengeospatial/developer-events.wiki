@@ -220,6 +220,18 @@ Stream leader: [Tom Kralidis](https://noc.social/@tomkralidis)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 10:40 - 11:20 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
+### Placeholder
+
+Description
+
+Technologies: TODO
+
+Requirements: TODO
+
+Stream leader: [Andreas Matheus](https://www.linkedin.com/in/andreas-matheus-606094a/)
+
+**Proposed schedule:** 10<sup>th</sup> of July, 11:30 - 12:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
 ### Consuming OGC API - Connected Systems through OWSLIB
 
 OWSLib is a Python package for client programming with OGC interface standards, including the newer OGC APIs. It provides a convenient way to connect to OGC services from a python application or a jupyter notebook.
@@ -245,5 +257,17 @@ Requirements: A basic understanding of Python is recommended but not critical if
 Stream leader: [Sam Lavender](https://github.com/pixalytics)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 14:30 - 15:00 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
+### MapML
+
+Description
+
+Technologies: TODO
+
+Requirements: TODO
+
+Stream leader: []()
+
+**Proposed schedule:** 10<sup>th</sup> of July, 15:10 - 15:50 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
 
