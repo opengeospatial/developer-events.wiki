@@ -271,7 +271,7 @@ Stream leader: [Sam Lavender](https://github.com/pixalytics)
 
 Description  This tutorial session will review the concepts, markup and API exposed by the \<mapml-viewer> and the rest of the MapML polyfill.
 
-Technologies: You can [install and use the MapML polyfill via npm](https://maps4html.org/web-map-doc/docs/installation). To obtain your own MapML content, it is possible to install and use the [GeoServer open source project](https://docs.geoserver.org/latest/en/user/extensions/mapml/index.html) across a variety of data sources and formats.
+Technologies: You can [install and use the MapML polyfill via npm](https://maps4html.org/web-map-doc/docs/installation). To obtain your own MapML content, it is possible to install and use the [GeoServer open source project](https://docs.geoserver.org/latest/en/user/extensions/mapml/index.html) across a variety of data sources and formats.  There may be some useful information for you on the [geo.ca MapML portal](https://geo.ca/initiatives/canadian-geospatial-data-infrastructure/mapml/).
 
 Requirements: Some knowledge of HTML and HTML DOM.  Your own API knowledge.  Maybe look at the docs for some ideas of what we'll discuss, you may have questions ahead of time.
 
