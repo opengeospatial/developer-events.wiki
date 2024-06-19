@@ -269,13 +269,13 @@ Stream leader: [Sam Lavender](https://github.com/pixalytics)
 
 ### MapML
 
-Description
+Description  This tutorial session will review the concepts, markup and API exposed by the \<mapml-viewer> and the rest of the MapML polyfill.
 
-Technologies: TODO
+Technologies: You can [install and use the MapML polyfill via npm](https://maps4html.org/web-map-doc/docs/installation). To obtain your own MapML content, it is possible to install and use the [GeoServer open source project](https://docs.geoserver.org/latest/en/user/extensions/mapml/index.html) across a variety of data sources and formats.
 
-Requirements: TODO
+Requirements: Some knowledge of HTML and HTML DOM.  Your own API knowledge.  Maybe look at the docs for some ideas of what we'll discuss, you may have questions ahead of time.
 
-Stream leader: []()
+Stream leaders: Peter Rushforth, Aliyan Haq, Natural Resources Canada
 
 **Proposed schedule:** 10<sup>th</sup> of July, 15:10 - 17:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
