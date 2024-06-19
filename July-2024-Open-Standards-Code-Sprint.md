@@ -141,8 +141,8 @@ Travel Support Funding is available for some participants. Participants interest
 * [OGC API - Tiles](https://github.com/opengeospatial/ogcapi-tiles)
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
-* [OGC STA - SensorThings API](https://github.com/opengeospatial/sensorthings/)
-
+* [OGC SensorThings API](https://github.com/opengeospatial/sensorthings/)
+* [OGC API - Connected Systems](https://github.com/opengeospatial/ogcapi-connected-systems)
 
 ## Special Tracks
 
