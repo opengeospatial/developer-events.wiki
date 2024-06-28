@@ -40,7 +40,7 @@
     </td>
     <td align="center">
     <a href="https://natural-resources.canada.ca/home">
-    <img src="./images/nrcan_logo.jpeg" height="100"/></a>
+    <img src="./images/nrcan_logo.png" height="100"/></a>
     </td>
     <td align="center">
     <a href="https://opensource.google/"">
