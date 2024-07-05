@@ -277,7 +277,7 @@ Technologies: You can [install and use the MapML polyfill via npm](https://maps4
 
 Requirements: Some knowledge of HTML and HTML DOM.  Your own API knowledge.  Maybe look at the docs for some ideas of what we'll discuss, you may have questions ahead of time.
 
-Stream leaders: Peter Rushforth, Aliyan Haq, Natural Resources Canada
+Stream leaders: [Peter Rushforth](https://github.com/prushforth), [Aliyan Haq](https://github.com/aliyanh), Natural Resources Canada
 
 **Proposed schedule:** 10<sup>th</sup> of July, 15:10 - 17:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
