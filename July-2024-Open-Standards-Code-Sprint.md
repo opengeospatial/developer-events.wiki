@@ -85,39 +85,39 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 The code sprint will be held on British Summer Time (BST/UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
-Date |Time | Day/ Activity | Discord channel
-------|------|------|-----------------------
-2024-06-13 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:10 | Welcome remarks - Joana Simoes [audio recording for the whole session](https://portal.ogc.org/files/?artifact_id=108228) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:20 - 14:30 | [Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track](https://github.com/i2vana/ISO19157-3/blob/main/OGC-CodeSprint/DQMregister_TrainingDML-AI.pptx) - Ivana Ivanova | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:30 - 14:40 | Overview and Sprint Goals for the Validators Track - Frank Terpstra and Joost Farla| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+Date |Time | Day/ Activity | Discord channel | Room
+------|------|------|------------------------|-----
+2024-06-13 || **Day #0 (pre-event): Welcome Webinar** ||
+| | 14:00 - 14:10 | Welcome remarks - Joana Simoes [audio recording for the whole session](https://portal.ogc.org/files/?artifact_id=108228) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:20 - 14:30 | [Overview and Sprint Goals for the Data Quality and Artificial Intelligence Track](https://github.com/i2vana/ISO19157-3/blob/main/OGC-CodeSprint/DQMregister_TrainingDML-AI.pptx) - Ivana Ivanova | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
+| | 14:30 - 14:40 | Overview and Sprint Goals for the Validators Track - Frank Terpstra and Joost Farla| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)| n/a
 | | 14:40 - 14:50 | [Overview and Sprint Goals for the MapML Track](https://github.com/user-attachments/files/15793558/MapML-API-July-2024-Code-Sprint.pptx) - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
 2024-07-10 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 19:00 | Early dinner | 🍜
-| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Amundsen
+| | 12:30 - 13:30 | Lunch | 🍜 |  ||
+| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Amundsen
+| | 18:00 - 19:00 | Early dinner | 🍜 | ||
+| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Amundsen
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
 2024-07-11 || **Day #2**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 19:00 | Early dinner | 🍜
-| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 12:30 - 13:30 | Lunch | 🍜 | ||
+| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 18:00 - 19:00 | Early dinner | 🍜 ||
+| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
 2024-07-12 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:00 - 14:00 | Lunch | 🍜
-| | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
+| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 13:00 - 14:00 | Lunch | 🍜 ||
+| | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997) | Quadrant
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
@@ -203,11 +203,11 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room] and at the Shingrareva room (GeoVation). 
 
 ###  Mentor Stream Onboarding Session
 
-On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS)/ Shingrareva room (GeoVation).
 
 10<sup>th</sup> of July, 10:10 - 10:30 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
