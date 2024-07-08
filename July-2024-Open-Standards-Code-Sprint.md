@@ -283,11 +283,11 @@ Stream leaders: [Peter Rushforth](https://github.com/prushforth), [Aliyan Haq](h
 
 ### Introduction to EDR
 
-This will be an introduction to OGC API - Environmental Data Retrieval (EDR).
+This will be an introduction to the [OGC API - Environmental Data Retrieval (EDR)](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval) Standard.
 
- EDR supports distribution of collections of geospatial data in particular ways. An EDR collection can contain virtually any data about the natural or built environment that needs to be sampled using a spatio-temporal query pattern.
+ OGC API - EDR provides a family of lightweight query interfaces to access spatio-temporal data resources by requesting data at a position, within an area, along a trajectory or through a corridor. A spatio-temporal data resource is a collection of spatio-temporal data that can be sampled using the EDR query pattern geometries.
 
-[[/images/environmental-data-retrieval-query-corridor.png|height=100px|edr query]]
+[[/images/environmental-data-retrieval-query-corridor.png|height=200px|edr query]]
 
 Stream leader: [Chris Little](https://www.linkedin.com/in/chrislit/)
 
