@@ -283,11 +283,11 @@ Stream leaders: [Peter Rushforth](https://github.com/prushforth), [Aliyan Haq](h
 
 ### Introduction to EDR
 
-Description
+This will be an introduction to OGC API - Environmental Data Retrieval (EDR).
 
-Technologies: TODO
+ EDR supports distribution of collections of geospatial data in particular ways. An EDR collection can contain virtually any data about the natural or built environment that needs to be sampled using a spatio-temporal query pattern.
 
-Requirements: TODO
+[[/images/environmental-data-retrieval-query-corridor.png|height=100px|edr query]]
 
 Stream leader: [Chris Little](https://www.linkedin.com/in/chrislit/)
 
