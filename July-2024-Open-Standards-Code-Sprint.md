@@ -213,7 +213,7 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 10th), that does not conflict with any of the [scheduled events](#schedule).
 
-### Adding Support to a new OGC API in pygeoapi
+### Adding a new OGC API to pygeoapi
 
 [pygeoapi](https://pygeoapi.io) is a Python server implementation of the OGC API suite of standards. The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML.
 
@@ -243,9 +243,9 @@ Stream leader: [Andreas Matheus](https://www.linkedin.com/in/andreas-matheus-606
 
 **Proposed schedule:** 10<sup>th</sup> of July, 11:30 - 12:10 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-### Consuming OGC API - Connected Systems through OWSLIB
+### Consuming OGC API - Connected Systems through OWSLib
 
-OWSLib is a Python package for client programming with OGC interface standards, including the newer OGC APIs. It provides a convenient way to connect to OGC services from a python application or a jupyter notebook.
+OWSLib is a Python package for client programming with OGC interface standards, including the newer OGC APIs. It provides a convenient way to connect to OGC services from a Python application or a Jupyter notebook.
 
 In this tutorial we will explore how to access data on a OGC API - Connected Systems service using OWSLib. The API is intended to act as a bridge between static data (geographic and other domain features) and dynamic data (observations of these feature properties, and commands/actuations that change these feature properties).
 
