@@ -116,7 +116,8 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
 | | 13:00 - 14:00 | Lunch | 🍜 ||
-| | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
+| | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
+| | 14:00 - 15:00 | Digital Twins breakout |  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)  | Tenzing, Hilary
 | | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997) | Quadrant
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
