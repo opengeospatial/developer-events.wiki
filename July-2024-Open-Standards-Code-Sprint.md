@@ -221,6 +221,9 @@ pygeoapi currently supports numerous OGC API standards (OGC API - Features/Recor
 
 <img src="https://github.com/opengeospatial/developer-events/assets/1038897/05a416fc-4b6e-4ee2-95b5-77c51ab5f33a" width="80%" >
 
+- presentation: https://docs.google.com/presentation/d/16IP1g_MNjNRsvHEDkbrdSpU2VR5uZi9l4a8sgFC2VcA/edit#slide=id.g2eb3fbbbb41_0_0
+- branch: https://github.com/tomkralidis/pygeoapi/tree/add-new-api
+
 Technologies: OGC API, pygeoapi, GitHub, Python
 
 Requirements: A basic understanding of OGC APIs and GitHub is recommended.  An intermediate understanding of Python is recommended.
