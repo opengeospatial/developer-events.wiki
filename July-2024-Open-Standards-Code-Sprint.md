@@ -95,7 +95,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 14:40 - 14:50 | [Overview and Sprint Goals for the MapML Track](https://github.com/user-attachments/files/15793558/MapML-API-July-2024-Code-Sprint.pptx) - Peter Rushforth | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:50 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | n/a
 2024-07-10 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 09:00 - 10:00 | [Welcome session](https://portal.ogc.org/files/?artifact_id=108858) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Hilary
 | | 12:30 - 13:30 | Lunch | 🍜 |  ||
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Hilary
