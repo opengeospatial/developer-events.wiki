@@ -262,11 +262,14 @@ Stream leader: [Ian Patterson](https://www.linkedin.com/in/ian-patterson-767aa55
 
 ### Adding Security to a pygeoapi setup
 
-In this tutorial, we will explore a loose couple architecture to protect a pygeoapi instance with authorisation and authentication.
+In this tutorial, we will explore a loose couple architecture to protect a pygeoapi instance with authentication and authorization.
 
-Technologies: pygeoapi, docker
+Technologies: pygeoapi, docker, caddy, authelia
 
-Stream leader: [Youssef Harby]()
+Stream leader: [Youssef Harby](https://youssefharby.com/)
+- [pygeoapi-auth](https://github.com/cartologic/pygeoapi-auth)
+
+- [Presentation](https://docs.google.com/presentation/d/1FVHaDnoKocdiWdC9VoxwFTl1D9duqJ1d/edit?usp=sharing&ouid=103409160534948141182&rtpof=true&sd=true)
 
 **Proposed schedule:** 10<sup>th</sup> of July, 14:30 - 15:00 UTC+1 - https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=7&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
