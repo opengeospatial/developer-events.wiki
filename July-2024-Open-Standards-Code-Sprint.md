@@ -101,7 +101,7 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Hilary
 | | 18:00 - 19:00 | Early dinner | 🍜 | ||
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Hilary
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
+| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=108871) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
 2024-07-11 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
 | | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
