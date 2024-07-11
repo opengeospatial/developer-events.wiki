@@ -108,7 +108,8 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
 | | 12:30 - 13:30 | Lunch | 🍜 | ||
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
-| | 15:00 - 16:00 | SensorThings API and Connected Systems API discussion | [Gotomeeting](https://www4.gotomeeting.com/join/264684245) | Tenzing, Hilary
+| | 15:00 - 16:00 | SensorThings API and Connected Systems API discussion | [Gotomeeting](https://www4.gotomeeting.com/join/264684245) | Hilary
+| | 15:30 - 16:30 | Data Quality & TrainingDML-AI Discussion |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
 | | 18:00 - 19:00 | Early dinner | 🍜 ||
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
