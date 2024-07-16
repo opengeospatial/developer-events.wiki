@@ -112,15 +112,15 @@ Date |Time | Day/ Activity | Discord channel | Room
 | | 15:30 - 16:30 | Data Quality & TrainingDML-AI Discussion |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Tenzing
 | | 18:00 - 19:00 | Early dinner | 🍜 ||
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
+| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=108889) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC | Quadrant
 2024-07-12 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
+| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=108891) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) | Quadrant
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant, Tenzing, Hilary
 | | 13:00 - 14:00 | Lunch | 🍜 ||
 | | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN) | Quadrant
 | | 14:00 - 14:55 | Digital Twins breakout discussion |  V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)  | Hilary
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](https://meet.goto.com/748961853) | Quadrant
+| | 15:00 - 17:00 | [Demos & Wrap-up](https://portal.ogc.org/files/?artifact_id=108890) | V::📣 [GotoMeet](https://meet.goto.com/748961853) | Quadrant
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
