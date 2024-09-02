@@ -15,7 +15,7 @@ These sprints are open to all OGC Standards. All Standards Working Groups and Do
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-[24](https://developer.ogc.org/sprints/24/) | Hybrid | 10<sup>th</sup>-12<sup>th</sup> July 2024| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint) :soon:
+[24](https://developer.ogc.org/sprints/24/) | Hybrid | 10<sup>th</sup>-12<sup>th</sup> July 2024| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint) 
 [23](https://developer.ogc.org/sprints/23/) | Hybrid | 26<sup>th</sup>-28<sup>th</sup> February 2024| [2024 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
 [22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint)
 [21](https://developer.ogc.org/sprints/21/) | Hybrid | 12<sup>th</sup>-14<sup>th</sup> June 2023| [Tiling Interfaces Code Sprint](https://github.com/opengeospatial/developer-events/wiki/Tiling-Interfaces-Code-Sprint)
@@ -32,7 +32,7 @@ These code sprints focus in a limited group of standards and they are organised 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/)
+B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/) :soon:
 B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint)
 B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 
