@@ -61,7 +61,7 @@ Date |Time | Day/ Activity | Discord channel
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
-`| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
+`| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room](https://meet.jit.si/pygeoapi)`
 
 ### Initiative Manager
 
