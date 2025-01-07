@@ -15,7 +15,7 @@ These sprints are open to all OGC Standards. All Standards Working Groups and Do
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-[25](https://developer.ogc.org/sprints/25/) | Virtual | 25<sup>th</sup>-27<sup>th</sup> March 2025| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint) 
+[25](https://developer.ogc.org/sprints/25/) | Virtual | 25<sup>th</sup>-27<sup>th</sup> March 2025| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint) :soon:
 [24](https://developer.ogc.org/sprints/24/) | Hybrid | 10<sup>th</sup>-12<sup>th</sup> July 2024| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint) 
 [23](https://developer.ogc.org/sprints/23/) | Hybrid | 26<sup>th</sup>-28<sup>th</sup> February 2024| [2024 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
 [22](https://developer.ogc.org/sprints/22/) | Hybrid | 30<sup>th</sup> October-1<sup>st</sup> November 2023| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2023-Open-Standards-Code-Sprint)
@@ -33,8 +33,8 @@ These code sprints focus on a limited group of standards and they are organised 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-B4 | Hybrid | 18<sup>th</sup>-19<sup>th</sup> November 2024 | [2024 OGC & ISO/TC 211 Metadata Code Sprint](https://github.com/opengeospatial/GeoDCAT-SWG/wiki/OGC-Metadata-Codesprint-2024-%E2%80%90-Sydney) :soon:
-B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/) :soon:
+B4 | Hybrid | 18<sup>th</sup>-19<sup>th</sup> November 2024 | [2024 OGC & ISO/TC 211 Metadata Code Sprint](https://github.com/opengeospatial/GeoDCAT-SWG/wiki/OGC-Metadata-Codesprint-2024-%E2%80%90-Sydney)
+B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/)
 B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint)
 B1 | Virtual | 18<sup>th</sup>-20<sup>th</sup> September 2023| [2023 OGC API - Processes Virtual Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2023-OGC-API-Processes-Virtual-Code-Sprint)
 
