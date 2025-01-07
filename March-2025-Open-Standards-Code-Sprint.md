@@ -25,7 +25,7 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule
 
-The code sprint will be held on UTC. You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) (UTC). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel 
