@@ -30,10 +30,10 @@ This is the schedule for the main track. For the mentor stream, please check the
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
-2025-03-20 || **Day #0 (pre-event): Welcome Webinar** ||
+2025-03-13 || **Day #0 (pre-event): Welcome Webinar** ||
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC Standards Working Groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:20 - 14:20 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:45 | Overview and Sprint Goals for participating OGC Standards Working Groups | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:45 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-03-25 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
@@ -83,7 +83,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 ## Project and Working Group Pitches
 
-In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the March 20 at 14 UTC**. We will refer to the pitches during the webinar.
+In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the March 13 at 14 UTC**. We will refer to the pitches during the webinar.
 
 ### OGC API - EDR viewer 
 
