@@ -69,7 +69,7 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ## Register
 
-Registration is free for everyone. You may register [here](https://forms.zoho.com/ogcportal/form/RegistrationFormfortheMarch2025OGCCodeSprint). At the time of the event, only registered participants will have access to the relevant Discord channels. Registration will remain open throughout the code sprint.
+Registration is free for everyone. You may register [here](https://zfrmz.com/vApKI80KNX5seGnS2ITZ). At the time of the event, only registered participants will have access to the relevant Discord channels. Registration will remain open throughout the code sprint.
 
 ## Which OGC Standards working groups are going to participate?
 
