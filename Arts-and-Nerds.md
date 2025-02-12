@@ -7,9 +7,9 @@ The [Arts & Nerds Cultural Association](https://arts-nerds.org/) is hosting a no
 
 You can join the sprint at:
 
-> Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012
+> Rua de Xabregas 2, 1900-277 Lisboa
 
-[<img src="./images/bangalore-node.png" width="60%"/>](https://www.openstreetmap.org/way/37974511)
+[<img src="./images/map-arts-nerds.png" width="60%"/>](https://maps.app.goo.gl/m9UCdNQPyFF5iWi76)
 
 ## Opening Times
 
