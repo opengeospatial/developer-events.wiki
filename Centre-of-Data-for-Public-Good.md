@@ -52,7 +52,7 @@ One or more activities that the host wants to promote during the code sprint.
 
 ## Registration
 
-If you want to attend this node, please indicate that in the [code sprint registration](https://forms.zohopublic.com/ogcportal/form/RegistrationFormfortheMarch2025OGCCodeSprint/formperma/njzeWj_kr-XVmvtYGc4rw8ygG8kyUiggWNBkb7dNBZw). As places are limited, we will contact you afterwards to confirm your acceptance.
+If you want to attend this node, please indicate so in the [code sprint registration](https://forms.zohopublic.com/ogcportal/form/RegistrationFormfortheMarch2025OGCCodeSprint/formperma/njzeWj_kr-XVmvtYGc4rw8ygG8kyUiggWNBkb7dNBZw). As places are limited, we will contact you afterwards to confirm your acceptance.
 
 ## Contact
 
