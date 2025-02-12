@@ -13,13 +13,34 @@ You can join the sprint at:
 
 ## Opening Times
 
-This node will remain open during the three days of the sprint (March 25-27), between 09:00 and 18:00 GMT+5:30.
+This node will remain open during the three days of the sprint (March 25-27), between 09:00 and 21:00 GMT+5:30.
 
 ## Logistics information
 
 List of important things to know (e.g.: how to get there, where to get coffee or lunch)
 
 ## Schedule
+
+This code sprint will follow a subset of the [main schedule](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint#schedule) That falls into the node's timezone (GMT+5:30).
+
+Date |Time | Day/ Activity | Discord channel 
+------|------|------|------------------------
+2025-03-13 || **Day #0 (pre-event): Welcome Webinar (virtual only)** ||
+| | 19:30 - 19:40 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 19:40 - 20:15 | Overview and Sprint Goals for participating OGC Standards Working Groups | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 20:15 - 20:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2025-03-25 || **Day #1: Kick-Off**
+| | 09:00 - 14:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:30 - 15:30 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:30 - 21:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+2025-03-26 || **Day #2**
+| | 09:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:30 - 16:00 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+2025-03-26 || **Day #3: Final Day**
+| | 09:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:30 - 16:00 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 
 ## Curated Activities
 
@@ -31,4 +52,4 @@ If you want to attend this node, please indicate that in the [code sprint regist
 
 ## Contact
 
-Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
+You can reach the CDPG at [✉️](mailto:support@cdpg.org.in).
