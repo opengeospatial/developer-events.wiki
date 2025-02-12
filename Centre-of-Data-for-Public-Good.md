@@ -13,7 +13,7 @@ You can join the sprint at:
 
 ## Opening Times
 
-This node will remain open during the three days of the sprint (March 25-27), between 09:00 and 21:00 GMT+5:30.
+This node will remain open through the sprint (March 25-27), between 09:00 and 21:00 GMT+5:30.
 
 ## Logistics information
 
