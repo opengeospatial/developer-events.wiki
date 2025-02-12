@@ -1,4 +1,4 @@
-[[[https://arts-nerds.org/lami_logo.jpeg](https://arts-nerds.org/lami_logo.jpeg)|width=300px|logos]]
+<img src="https://arts-nerds.org/lami_logo.jpeg" alt="alt text" width="300">
 
 The [Arts & Nerds Cultural Association](https://arts-nerds.org/) is hosting a node for the
 [OGC March 2025 - Open Standards Code Sprint](https://developer.ogc.org/sprints/25/). Find more information about code sprint nodes [here](https://ogcincubator.github.io/hub-nd-spoke/).
