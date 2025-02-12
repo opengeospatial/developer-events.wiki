@@ -15,4 +15,10 @@ You can join the sprint at:
 
 This node will remain open during the three days of the sprint (March 25-27), between 09:00 and 18:00 GMT+5:30.
 
+## Curated Activities
 
+TODO
+
+## Registration
+
+If you want to attend this node, please indicate that in the [code sprint registration](https://forms.zohopublic.com/ogcportal/form/RegistrationFormfortheMarch2025OGCCodeSprint/formperma/njzeWj_kr-XVmvtYGc4rw8ygG8kyUiggWNBkb7dNBZw). As places are limited, we will contact you afterwards to confirm your acceptance.
