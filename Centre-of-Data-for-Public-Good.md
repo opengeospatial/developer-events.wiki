@@ -9,4 +9,4 @@ You can join the sprint at:
 
 > Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012
 
-[<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
+[<img src="./images/bangalore-node.png" width="60%"/>](https://www.openstreetmap.org/way/37974511)
