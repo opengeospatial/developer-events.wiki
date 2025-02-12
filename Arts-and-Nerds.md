@@ -22,7 +22,6 @@ List of important things to know (e.g.: how to get there, where to get coffee or
 ## Schedule
 
 This node will follow the [main schedule](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint#schedule) of the code sprint.
-.jit.si/pygeoapi)`
 
 ## Curated Activities
 
