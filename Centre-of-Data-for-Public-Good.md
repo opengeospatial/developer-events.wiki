@@ -7,10 +7,6 @@ The [Centre of Data for Public Good](https://dataforpublicgood.org.in/) is hosti
 
 You can join the sprint at:
 
-> Ground Floor, Entrepreneurship Centre, 
+> Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012
 
-> Entrepreneurship Centre Road, Bengaluru, 
-
-> Indian Institute of Science, Karnataka 560012
-
-> India
+[<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
