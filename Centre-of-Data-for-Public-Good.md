@@ -21,7 +21,7 @@ List of important things to know (e.g.: how to get there, where to get coffee or
 
 ## Schedule
 
-This code sprint will follow a subset of the [main schedule](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint#schedule) That falls into the node's timezone (GMT+5:30).
+This node will follow a subset of the [main schedule](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint#schedule) That falls into the node's timezone (GMT+5:30).
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
