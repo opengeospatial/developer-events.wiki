@@ -8,6 +8,8 @@ The [Centre of Data for Public Good](https://dataforpublicgood.org.in/) is hosti
 You can join the sprint at:
 
 Ground Floor, Entrepreneurship Centre, 
+
 Entrepreneurship Centre Road, Bengaluru, 
+
 Indian Institute of Science, Karnataka 560012
 India
