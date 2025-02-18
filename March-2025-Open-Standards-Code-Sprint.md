@@ -23,6 +23,8 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
+This code sprint will pilot the Hub & Spoke model, where participants will be able to join the sprint from local nodes. Find more about this concept on the nodes website: https://developer.ogc.org/sprints/nodes/
+
 ## Schedule
 
 The code sprint will be held on [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) (UTC). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
