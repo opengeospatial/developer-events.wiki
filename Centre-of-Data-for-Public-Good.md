@@ -7,17 +7,17 @@ The [Centre of Data for Public Good](https://dataforpublicgood.org.in/) is hosti
 
 You can join the sprint at:
 
-> Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012
+> Ground Floor, Opposite JN Tata Auditorium Parking, Entrepreneurship Centre Road, Indian Institute of Science, Bengaluru,  Karnataka 560012
 
 [<img src="./images/map-cdpg.png" width="60%"/>](https://maps.app.goo.gl/U1UwFcUDZcezVjDe8)
 
 ## Opening Times
 
-This node will remain open through the sprint (March 25-27), between 09:00 and 21:00 GMT+5:30.
+This node will remain open through the sprint (March 25-27), between 09:00 and 18:00 GMT+5:30.
 
 ## Logistics information
 
-List of important things to know (e.g.: how to get there, where to get coffee or lunch)
+Lunch and Tea/Coffee will be provided at the venue, people need to enter through Maramma Circle Gate of IISc. As part of the procedure, we will be issuing a formal letter to all confirmed participants, which they can show at the gate to enter the campus.
 
 ## Schedule
 
@@ -56,4 +56,4 @@ If you want to attend this node, please indicate so in the [code sprint registra
 
 ## Contact
 
-You can reach the CDPG at [✉️](mailto:support@cdpg.org.in).
+You can reach the CDPG at [✉️](mailto:info@cdpg.org.in).
