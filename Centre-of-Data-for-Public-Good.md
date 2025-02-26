@@ -25,22 +25,46 @@ This node will follow a subset of the [main schedule](https://github.com/opengeo
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
-2025-03-13 || **Day #0 (pre-event): Welcome Webinar (virtual only)** ||
-| | 19:30 - 19:40 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 19:40 - 20:15 | Overview and Sprint Goals for participating OGC Standards Working Groups | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 20:15 - 20:30 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-03-25 || **Day #1: Kick-Off**
-| | 09:00 - 14:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 14:30 - 15:30 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:30 - 21:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+
+| | 09:00 - 10:00 | Check-in & Networking with Tea/ Coffee | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:15 | Opening Session: Geospatial Data Exchange and OGC Standards Opening Remarks (Dr. Inder) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:15 - 10:20 | Opening Session: Welcome Remarks (Harsha, OGC) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:20 - 10:35 | Opening Session: Evolving Geospatial Ecosystem in India | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:35 - 10:50 | Opening Session: Breaking the Data Silos: Data Sharing and Data Ecosystems | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:50 - 11:10 | Opening Session: Deep Dive into GDI's Technical Architecture and Role Standards | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:10 - 11:30 | Opening Session: Q&A | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 11:45 | Tea break | ☕ |  ||
+| | 11:45 - 13:00 | Open Discussions around Identifying Topics & Problem statements & Practical work for the India Node: a) Evolving Client tools for GDI 
+Feedback on standards from an implementation perspective b) Testing the implementations| V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:30 | Lunch break & Networking| 🍜 |  ||
+| | 14:30 - 15:30 | Connecting with Main Hub: Opening Session of the OGC Code Sprint: _Lead from the India Node to speak and update on the Hub objectives and activities_ | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:30 - 15:45 | Tea break | ☕ |  ||
+| | 15:45 - 16:45 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:45 - 17:00 | Wrap-up for the day | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 2025-03-26 || **Day #2**
-| | 09:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:30 - 16:00 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 16:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:15 | Stand-up | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:15 - 11:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 11:45 | Tea break | ☕ |  ||
+| | 11:45 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:00 | Lunch break | 🍜|  ||
+| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 15:30 | Tea break | ☕ |  ||
+| | 15:30 - 16:00 | Connecting with Main Hub: Opening Session of the OGC Code Sprint: _Lead from the India Node to speak and update on the Hub objectives and activities_ | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 16:00 - 16:45 | Practical work & Open Discussions | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:45 - 17:00 | Wrap-up for the day | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 2025-03-26 || **Day #3: Final Day**
-| | 09:00 - 15:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:30 - 16:00 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 16:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:00 - 10:15 | Stand-up | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:15 - 11:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 11:30 - 11:45 | Tea break | ☕ |  ||
+| | 11:45 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 13:00 - 14:00 | Lunch break | 🍜|  ||
+| | 14:00 - 15:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 15:30 | Tea break | ☕ |  ||
+| | 15:30 - 16:00 | Connecting with Main Hub: Opening Session of the OGC Code Sprint: _Lead from the India Node to speak and update on the Hub objectives and activities_ | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) 
+| | 16:00 - 16:45 | Practical work & Open Discussions | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 16:45 - 17:00 | Closing Remarks | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 10:30 - 22:30 | Demos and Wrap-up: Connecting online with the main Hub: _Lead from the India Node to join online and present on the Hub activities and outcomes_ | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
