@@ -75,7 +75,7 @@ Registration is free for everyone. You may register [here](https://zfrmz.com/vAp
 
 ## Which OGC Standards working groups are going to participate?
 
-* [Add your WG here]()
+* [OGC  API - Joins](https://github.com/opengeospatial/ogcapi-joins)
 
 ## Collaborative activities
 
