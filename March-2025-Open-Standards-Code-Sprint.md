@@ -76,7 +76,8 @@ Registration is free for everyone. You may register [here](https://zfrmz.com/vAp
 ## Which OGC Standards working groups are going to participate?
 
 * [OGC  API - Joins](https://github.com/opengeospatial/ogcapi-joins)
-
+* [OGC Training Data Markup Language for AI](https://github.com/opengeospatial/TrainingDML-AI_SWG)
+  
 ## Collaborative activities
 
 What activities or tasks do you plan to work on during the code sprint?
