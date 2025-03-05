@@ -129,15 +129,29 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 25th of March), that does not conflict with any of the [scheduled events](#schedule).
 
-### Sample Tutorial
+### Using OGC API - Joins
 
-This shows the format of a tutorial summary.
+This tutorial will show an implementation of OGC API - Joins.
 
-Technologies: You can add the technologies here.
+Technologies: Java
 
-Requirements: You can add the requirements here.
+Requirements: A basic understanding of OGC APIs relational models is recommended.
 
-Stream leader: [doublebyte](https://noc.social/@doublebyte)
+Stream leader: [Pekka Latvala]()
 
-**Proposed schedule:** 25<sup>th</sup> of March, 10:40 - 11:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+**Proposed schedule:** [25<sup>th</sup> of March, 11:30 - 12:15 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
+### Metadata management, publishing and discovery using OGC API - Records
+
+This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
+
+![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+
+Technologies: QGIS, pygeoapi, pycsw, pygeometa
+
+Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
+
+Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
+
+**Proposed schedule:** [25<sup>th</sup> of March,  UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
