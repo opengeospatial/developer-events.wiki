@@ -78,7 +78,8 @@ Registration is free for everyone. You may register [here](https://zfrmz.com/vAp
 * [OGC  API - Joins](https://github.com/opengeospatial/ogcapi-joins)
 * [OGC Training Data Markup Language for AI](https://github.com/opengeospatial/TrainingDML-AI_SWG)
 * [OGC API - Discrete Global Grid Systems](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
-  
+* [OGC  API - Records](https://github.com/opengeospatial/ogcapi-records)
+
 ## Collaborative activities
 
 What activities or tasks do you plan to work on during the code sprint?
