@@ -119,7 +119,7 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room] and at the Tenzing room (Geovation). 
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
 
 ###  Mentor Stream Onboarding Session
 
@@ -139,7 +139,31 @@ Requirements: A basic understanding of OGC APIs relational models is recommended
 
 Stream leader: [Pekka Latvala]()
 
-**Proposed schedule:** [25<sup>th</sup> of March, 11:30 - 12:15 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+**Proposed schedule:** [25<sup>th</sup> of March, 11:15 - 12:00 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
+### Introduction to PyTDML
+
+This tutorial will introduce an implementation of OGC Training Data Markup Language for AI.
+
+Technologies: python
+
+GitHub repo: https://github.com/openrsgis/pytdml
+
+Requirements: A basic understanding of python and JSON is recommended.
+
+Stream leader: [Daniel Moreno]()
+
+**Proposed schedule:** [25<sup>th</sup> of March, 12:15 - 13:00 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
+### An OGC API SDI
+
+This tutorial will walk us through the Spatial Data Infrastructure of the Spanish National Mapping Agency.
+
+Requirements: A basic understanding of OGC API is recommended.
+
+Stream leader: [Cecilia Poyatos Hernández]()
+
+**Proposed schedule:** [25<sup>th</sup> of March, 14:15 - 14:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
 ### Metadata management, publishing and discovery using OGC API - Records
 
