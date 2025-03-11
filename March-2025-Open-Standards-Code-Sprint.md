@@ -34,8 +34,12 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|------------------------
 2025-03-13 || **Day #0 (pre-event): Welcome Webinar** ||
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:45 | Overview and Sprint Goals for participating OGC Standards Working Groups | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:45 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:20 | Host remarks from participating nodes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:20 - 14:30 | Overview and Sprint Goals for OGC API - Joins (Panu Muhli)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 14:40 | Overview and Sprint Goals for TrainingDML-AI | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - DGGS | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:50 - 15:00 | Overview and Sprint Goals for OGC API - Records | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:00 - 15:10 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-03-25 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
