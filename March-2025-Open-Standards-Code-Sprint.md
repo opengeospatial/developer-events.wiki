@@ -38,7 +38,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:20 - 14:30 | Overview and Sprint Goals for OGC API - Joins (Panu Muhli) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for TrainingDML-AI (Ruixiang Liu) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - DGGS | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:50 - 15:00 | Overview and Sprint Goals for OGC API - Records | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:50 - 15:00 | Overview and Sprint Goals for OGC API - Records (P. Vretanos)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:00 - 15:10 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-03-25 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
