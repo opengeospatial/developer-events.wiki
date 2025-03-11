@@ -175,7 +175,7 @@ This tutorial will demonstrate some capabilities of OGC API - DGGS through pract
 
 Requirements: A basic understanding of OGC API is recommended.
 
-Stream leader: [João, Manuel](https://github.com/joaocsmanuel)
+Stream leader: [João Manuel](https://github.com/joaocsmanuel)
 
 **Proposed schedule:** [25<sup>th</sup> of March, 15:00 - 15:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
