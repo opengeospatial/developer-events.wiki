@@ -169,6 +169,16 @@ Stream leader: [Cecilia Poyatos Hernández]()
 
 **Proposed schedule:** [25<sup>th</sup> of March, 14:15 - 14:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
+### Intro to OGC API - DGGS
+
+This tutorial will demonstrate some capabilities of OGC API - DGGS through practical examples.
+
+Requirements: A basic understanding of OGC API is recommended.
+
+Stream leader: [João, Manuel](https://github.com/joaocsmanuel)
+
+**Proposed schedule:** [25<sup>th</sup> of March, 15:00 - 15:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
 ### Metadata management, publishing and discovery using OGC API - Records
 
 This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
