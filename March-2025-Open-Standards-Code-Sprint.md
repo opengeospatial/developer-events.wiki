@@ -118,7 +118,7 @@ MapML resources from the video:
 
 ### OGC API - Joins
 
-[![Video](/images/joins-frame.png)](https://www.youtube.com/watch?v=n_97n6RVZzk)
+[![Video](https://www.youtube.com/watch?v=n_97n6RVZzk/0.jpg)](https://www.youtube.com/watch?v=n_97n6RVZzk)
 
 ***
 
