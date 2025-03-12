@@ -116,6 +116,10 @@ MapML resources from the video:
 * [MapML home page on geo.ca](https://geo.ca/initiatives/canadian-geospatial-data-infrastructure/mapml/)
 * [W3C Maps for HTML Community homepage](https://www.w3.org/community/maps4html/)
 
+### OGC API - Joins
+
+[![Video](https://www.youtube.com/watch?v=n_97n6RVZzk)](https://www.youtube.com/watch?v=n_97n6RVZzk))
+
 ***
 
 
