@@ -33,7 +33,7 @@ This is the schedule for the main track. For the mentor stream, please check the
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
 2025-03-13 || **Day #0 (pre-event): Welcome Webinar** ||
-| | 14:00 - 14:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:10 | Welcome remarks - Joana Simoes [recording for the entire session](https://portal.ogc.org/files/?artifact_id=110930) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:10 - 14:20 | Host remarks from participating nodes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:20 - 14:30 | Overview and Sprint Goals for OGC API - Joins (Panu Muhli) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for TrainingDML-AI (Ruixiang Liu) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
