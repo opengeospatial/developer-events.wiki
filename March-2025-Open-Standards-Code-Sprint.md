@@ -194,5 +194,5 @@ Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is re
 
 Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
-**Proposed schedule:** [25<sup>th</sup> of March,  UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+**Proposed schedule:** [25<sup>th</sup> of March, 16:00-16:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
