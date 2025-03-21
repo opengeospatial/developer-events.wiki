@@ -51,7 +51,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 15:30 - 16:00 | Connecting with Main Hub: Opening Session of the OGC Code Sprint: _Lead from the India Node to speak and update on the Hub objectives and activities_ | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 16:00 - 16:45 | Practical work & Open Discussions | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 16:45 - 17:00 | Wrap-up for the day | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-2025-03-26 || **Day #3: Final Day** |
+2025-03-27 || **Day #3: Final Day** |
 | | 10:00 - 10:15 | Stand-up | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:15 - 11:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 11:30 - 11:45 | Tea break | ☕ |  ||
