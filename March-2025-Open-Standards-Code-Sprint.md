@@ -168,7 +168,7 @@ This tutorial will walk us through the Spatial Data Infrastructure of the Spanis
 
 Requirements: A basic understanding of OGC API is recommended.
 
-Stream leader: [Cecilia Poyatos Hernández]()
+Stream leader: [Eduardo Martín Agúndez]() [Cecilia Poyatos Hernández]()
 
 **Proposed schedule:** [25<sup>th</sup> of March, 14:15 - 14:45 UTC](https://www.timeanddate.com/worldclock/meetingtime.html?day=25&month=3&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
