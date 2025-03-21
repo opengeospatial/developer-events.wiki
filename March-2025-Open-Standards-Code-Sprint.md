@@ -57,7 +57,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2025-03-26 || **Day #3: Final Day**
+2025-03-27 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
