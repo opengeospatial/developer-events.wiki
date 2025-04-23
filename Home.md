@@ -29,7 +29,7 @@ Code Sprint # | Venue | Date | Page
 14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
 
 #### Focused Code Sprints :mag_right:
-These code sprints focus on a limited group of standards and they are organised by the Working Groups. 
+These code sprints focus on a limited group of standards and they can organised by non OGC staff. 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
