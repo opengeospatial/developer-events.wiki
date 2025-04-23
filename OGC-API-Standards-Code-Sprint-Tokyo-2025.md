@@ -50,38 +50,21 @@ The code sprint will be held on [GMT+9](https://en.wikipedia.org/wiki/Greenwich_
 
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
-2025-03-13 || **Day #0 (pre-event): Welcome Webinar** ||
-| | 14:00 - 14:10 | Welcome remarks - Joana Simoes [recording for the entire session](https://portal.ogc.org/files/?artifact_id=110930) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:20 | Host remarks from participating nodes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:20 - 14:30 | Overview and Sprint Goals for OGC API - Joins (Panu Muhli) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:30 - 14:40 | Overview and Sprint Goals for TrainingDML-AI (Ruixiang Liu) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - DGGS | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:50 - 15:00 | Overview and Sprint Goals for OGC API - Records (P. Vretanos)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:00 - 15:10 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2025-03-25 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome session [audio recording](https://portal.ogc.org/files/?artifact_id=110965)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2025-05-24 || **Day #1**
+| | 09:00 - 10:00 | Welcome session| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜 
 | | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 18:00 - 19:00 | Early dinner | 🍜 
 | | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2025-03-26 || **Day #2**
+2025-03-27 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up [audio recording](https://portal.ogc.org/files/?artifact_id=110966)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 19:00 | Early dinner | 🍜
-| | 19:00 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 20:00 - 21:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2025-03-27 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up [audio recording](https://portal.ogc.org/files/?artifact_id=110967)| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | Stand-up| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 13:00 - 14:00 | Lunch | 🍜
 | | 14:00 - 15:00 | Practical Work |  V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | Demos & Wrap-up [video recording](https://portal.ogc.org/files/?artifact_id=110968)| V::📣 [GotoMeet](https://app.goto.com/meeting/528338941)
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [GotoMeet](https://app.goto.com/meeting/528338941)
 
 ### Organisers
 
