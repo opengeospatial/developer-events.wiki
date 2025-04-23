@@ -45,7 +45,7 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Schedule
 
-The code sprint will be held on [GMT+9](https://24timezones.com/time-zone/gmt+9#:~:text=GMT%2B09%20is%20a%20time,months%20(Daylight%20saving%20time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20250524&p1=224&p2=179&p3=16&p4=248&p5=133) the time in other locations.  
+The code sprint will be held on [GMT+9](https://en.wikipedia.org/wiki/Greenwich_Mean_Time). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20250524&p1=224&p2=179&p3=16&p4=248&p5=133) the time in other locations.  
 
 
 Date |Time | Day/ Activity | Discord channel 
