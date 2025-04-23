@@ -21,17 +21,23 @@ This sprint will cover a selection of [OGC API](https://ogcapi.ogc.org/) approve
 
 ## Period and location
 
-The code sprint will take place from March 25<sup>th</sup>-27<sup>th</sup>, 2025.
+The code sprint will take place from May 24<sup>th</sup>-25<sup>th</sup>, 2025.
 
-The meeting will be **virtual** and will take place at online, at the **OGC discord server**. 
+The code sprint will run from May 24<sup>th</sup>-25<sup>th</sup> 2025, in an **hybrid** format.
+
+The in-person component of the meeting will take place at the [Tokyo Innovation Base](https://tib.metro.tokyo.lg.jp/#access) 
+
+> Japan, 〒100-0005 Tokyo, Chiyoda City, Marunouchi, 3 Chome−8−3 2F SusHi Tech Square
+
+[<img src="./images/sushi-tech.png" width="60%"/>](https://www.openstreetmap.org/way/149372641#map=19/35.675840/139.765055)
+
+The virtual component of the code sprint will take place at the **OGC events discord server**. 
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
 Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
-
-This code sprint will pilot the Hub & Spoke model, where participants will be able to join the sprint from local nodes. Find more about this concept on the nodes website: https://developer.ogc.org/sprints/nodes/
 
 ## Schedule
 
