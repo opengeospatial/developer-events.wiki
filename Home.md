@@ -29,11 +29,11 @@ Code Sprint # | Venue | Date | Page
 14 | Virtual | 15<sup>th</sup>-17<sup>th</sup> November 2021| [Geospatial API Code Sprint](https://github.com/opengeospatial/developer-events/wiki/November-2021-Geospatial-API-Code-Sprint)
 
 #### Focused Code Sprints :mag_right:
-These code sprints focus on a limited group of standards and they can organised by non OGC staff. 
+These code sprints may focus on a limited group of standards and they can be organised without the intervention of OGC staff. They can also experiment with variations on the format of the code sprint (e.g.: duration, schedule). 
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-B5 | Hybrid | 24<sup>th</sup>-25<sup>th</sup> May 2025 | [OGC API Standards Code Sprint Tokyo 25]() :soon:
+[B5](https://ogc-codesprint-tokyo25.peatix.com/) | Hybrid | 24<sup>th</sup>-25<sup>th</sup> May 2025 | [OGC API Standards Code Sprint Tokyo 25]() :soon:
 B4 | Hybrid | 18<sup>th</sup>-19<sup>th</sup> November 2024 | [2024 OGC & ISO/TC 211 Metadata Code Sprint](https://github.com/opengeospatial/GeoDCAT-SWG/wiki/OGC-Metadata-Codesprint-2024-%E2%80%90-Sydney)
 B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/)
 B2 | Virtual | 13<sup>th</sup>-15<sup>th</sup> February 2024 | [2024 OGC API - Coverages Virtual Code Sprint](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint)
