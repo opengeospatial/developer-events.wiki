@@ -67,7 +67,7 @@ Date |Time | Day/ Activity | Discord channel
 
 ### Organisers
 
-Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte and Hiroyuki Miyazaki (GLODAL), [✉️](miyazaki@glodal-inc.com)
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte and Hiroyuki Miyazaki (GLODAL), [✉️](mailto:miyazaki@glodal-inc.com)
 
 ## Register
 

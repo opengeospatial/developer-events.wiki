@@ -29,4 +29,4 @@ If you want to attend this node, please indicate so in the [code sprint registra
 
 ## Contact
 
-You can reach the Hosts at [✉️](mailto:miyazaki@glodal inc.com).
+You can reach the host at [✉️](mailto:miyazaki@glodal-inc.com) .
