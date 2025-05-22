@@ -51,7 +51,7 @@ The code sprint will be held on [GMT+9](https://en.wikipedia.org/wiki/Greenwich_
 Date |Time | Day/ Activity | Discord channel 
 ------|------|------|------------------------
 2025-05-24 || **Day #1**
-| | 09:00 - 10:00 | Welcome Remarks, Introduction to the code sprint, Short introduction to geospatial technologies, information, and services, Introduction to OGC API, Q&A| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | Welcome Remarks, Introduction to the code sprint, Short introduction to geospatial technologies, information, and services, Introduction to OGC API [presentation slides](https://github.com/opengeospatial/developer-events/blob/master/2025/Tokyo-Code-Sprint/OGCAPI_Tokyo.pdf), Q&A| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 11:00 | Workshop: Integrating data from OGC API in your applications | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 11:00 - 12:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:00 - 13:00 | Lunch | 🍜 
@@ -62,7 +62,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 10:30 | Stand-up| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:00 - 13:30 | Lunch | 🍜
-| | 13:30 - 15:30 | Introductory lectures: Introduction to Open Geospatial Consortium (OGC) and Open Geospatial Foundation (OSGeo) (Joana Simoes), Introduction of Geospatial for Innovations (Hiroyuki Miyazaki, OGC JP) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:30 - 15:30 | Introductory lectures: Introduction to Open Geospatial Consortium (OGC)[presentation slides](https://github.com/opengeospatial/developer-events/blob/master/2025/Tokyo-Code-Sprint/Intro_Standards.pdf) and Open Geospatial Foundation (OSGeo) [presentation slides](https://github.com/opengeospatial/developer-events/blob/master/2025/Tokyo-Code-Sprint/Overview_OSGeo_2025_Japan.pdf) (Joana Simoes), Introduction of Geospatial for Innovations (Hiroyuki Miyazaki, OGC JP) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:30 - 18:30 | Demos & Wrap-up | V::📣 [GotoMeet]()
 
 ### Organisers
