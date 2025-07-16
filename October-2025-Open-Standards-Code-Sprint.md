@@ -145,7 +145,7 @@ Registration is free for everyone. You may register [here](). At the time of the
 
 ## Project and Working Group Pitches
 
-In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 20th of February at 14 UTC**. We will refer to the pitches during the webinar.
+<!-- In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 20th of February at 14 UTC**. We will refer to the pitches during the webinar.
 
 [![Video](https://i.ytimg.com/vi/vlpU1a4P--I/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=\u0026rs=AOn4CLBkF1K-FhftnRtDAWj_AicSB17QEg)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
@@ -157,7 +157,7 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://img.youtube.com/vi/bFOj7U44CpU/0.jpg)](https://www.youtube.com/embed/bFOj7U44CpU?si=FJfYgJOxcNpYeI9u)
 
-Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
+Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU) -->
 
 ## Mentor streams
 
