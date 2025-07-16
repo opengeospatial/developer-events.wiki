@@ -1,12 +1,10 @@
 ## Organized by
 
-[[/images/ogc_osgeo_asf_logos.png|width=400px|logos]]
+[[/images/logos-ogc-geonovum.png|width=400px|logos]]
 
 ## Hosted by
 
-[[/images/hosts-join-2024-1.png|width=300px|logos]]
-
-[[/images/hosts-join-2024-2.png|width=300px|logos]]
+[[/images/logo-rotterdam.png|width=300px|logos]]
 
 
 ## Call for Sponsors :mega:
@@ -34,8 +32,6 @@ Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3
 Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
-
-Rotterdam is the second-largest city in the Netherlands
 
 [Rotterdam](https://www.rotterdam.nl/) is the second-largest city in the Netherlands. Its [architectural landscape](https://www.3drotterdam.nl/) includes skyscrapers designed by architects such as Rem Koolhaas, Piet Blom and Ben van Berkel.
 
