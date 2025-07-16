@@ -43,10 +43,11 @@ Rotterdam is the second-largest city in the Netherlands
 
 Here is a list of recommended hotels:
 
-* The Noble House: https://thenoblehouse.pt/en/home
-* ADC - Albergaria do Calvário - Boutique Hotel: https://adcevora.com/en/home
-* Évora Hotel: https://www.evorahotel.pt/en/
-* Vila Galé Évora: https://www.vilagale.com/en/hotels/alentejo/vila-gale-evora 
+* Hotel NH Atlanta Rotterdam: https://www.nh-hotels.com/en/hotel/nh-atlanta-rotterdam
+* Hotel The James Rotterdam: https://www.thejames.nl/
+* DoubleTree by Hilton Rotterdam Centre: https://www.hilton.com/en/hotels/rtmdtdi-doubletree-rotterdam-centre/
+* Hotel nhow Rotterdam: https://www.nhow-hotels.com/en/nhow-rotterdam
+* ibis Rotterdam City Centre (Hotel in Rotterdam - ibis Rotterdam City Centre- ALL - ALL)
 
 <!-- When arriving in Portugal via airplane to Lisbon, you can reach Évora by public transport, using either train or express bus. In both cases you need to start by coming from the airport to the "Gare do Oriente" transportation hub. Either take a [metro from Lisbon airport to the "Oriente" station (three stops from the airport)](https://www.metrolisboa.pt/en/travel/plan_a_journey/) or take a taxi/uber/bolt (should be about 10 min.) and then either:
 
