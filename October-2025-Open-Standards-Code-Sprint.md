@@ -69,7 +69,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:25 - 14:55 | Overview and Sprint Goals for special tracks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:55 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-10-20 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | [Welcome session] | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
