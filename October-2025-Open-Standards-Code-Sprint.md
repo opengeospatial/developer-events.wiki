@@ -58,7 +58,7 @@ There is also Rotterdam airport, a small airport offering flights from/to some E
 
 ## Schedule
 
-The code sprint will be held on Central European Summer Time (CEST/UTC+2). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on Central European Summer Time (CEST/UTC+2). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel
@@ -145,10 +145,10 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ###  Mentor Stream Onboarding Session
 
-<!-- On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-20<sup>th</sup> of February, 10:10 - 10:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+20<sup>th</sup> of October, 10:10 - 10:30 UTC+2 - https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
-If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#schedule). -->
+If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 20th), that does not conflict with any of the [scheduled events](#schedule).
 
 
