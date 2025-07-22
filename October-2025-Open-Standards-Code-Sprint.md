@@ -45,19 +45,12 @@ Here is a list of recommended hotels:
 * Hotel nhow Rotterdam: https://www.nhow-hotels.com/en/nhow-rotterdam
 * ibis Rotterdam City Centre (Hotel in Rotterdam - ibis Rotterdam City Centre- ALL - ALL)
 
-<!-- When arriving in Portugal via airplane to Lisbon, you can reach Évora by public transport, using either train or express bus. In both cases you need to start by coming from the airport to the "Gare do Oriente" transportation hub. Either take a [metro from Lisbon airport to the "Oriente" station (three stops from the airport)](https://www.metrolisboa.pt/en/travel/plan_a_journey/) or take a taxi/uber/bolt (should be about 10 min.) and then either:
+If you are flying to Schiphol airport, you can find direct trains from Schiphol train station to Rotterdam central station every 15 minutes. From Rotterdam central station it is a 15 minute walk to the VONK innovation center, or a few minutes by metro (line E or D).
 
-- Board the "Intercidades(IC)" train bound for "Évora". The Journey from "Lisboa - Oriente" to "Évora" station is only about 1,5 hours, but we recommend you to check the [train times](https://www.cp.pt/passageiros/en/train-times) in advance, as there are only a few trains per day - price is around 15 €.
+There is also Rotterdam airport, a small airport offering flights from/to some European cities (mostly holiday destinations). From Rotterdam airport you can take a bus to the city center.
 
-- Take an express bus to "Évora". Journey time is also around 1,5 hours and prices in the 5 - 10 € range. Some reliable operators:
-
-  - [Rede expressos](https://rede-expressos.pt/en)
-  - [Alsa](https://www.alsa.com/en/)
-  - [flixbus](https://www.flixbus.pt)
-
-If you prefer to drive, Évora is under 1,5 hours from Lisbon on the motorway.
-
-Évora is also reachable from the Faro airport, in the south of Portugal, albeit a bit further, with journey times of about 3,5 hours by either train or bus. -->
+* Check the train schedules and buy tickets in advance: https://www.ns.nl/en/journeyplanner/#/. 
+* Other public transport information (e.g.: bus, tram, metro): https://9292.nl/en/
 
 ## Schedule
 
