@@ -21,15 +21,11 @@ The code sprint will take place from 20<sup>th</sup> to 22<sup>nd</sup> of Octob
 
 The meeting will be **hybrid** and will take place at the [VONK innovation center (Rotterdam, the Netherlands)](https://maps.app.goo.gl/j4WZg5EJYnJFUuhBA) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
 
-VONK innovation center
-
-Het Timmerhuis
-
-Halvemaanpassage 90
-
-3011 DL Rotterdam
-
-Nederland
+  VONK innovation center
+  Het Timmerhuis
+  Halvemaanpassage 90
+  3011 DL Rotterdam
+  Nederland
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
