@@ -111,6 +111,7 @@ Registration is free for everyone. You may register [here](). At the time of the
 
 ## Which OGC standards working groups are going to participate?
 
+* [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes)
 <!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
 * [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
