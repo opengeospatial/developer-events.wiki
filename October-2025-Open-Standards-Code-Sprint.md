@@ -23,13 +23,7 @@ The meeting will be **hybrid** and will take place at the [VONK innovation cente
 
   [VONK innovation center](https://www.vonkrotterdam.nl/)
 
-  Het Timmerhuis
-  
-  Halvemaanpassage 90
-  
-  3011 DL Rotterdam
-  
-  Nederland
+  > Het Timmerhuis, Halvemaanpassage 90, 3011 DL Rotterdam, Nederland
 
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
