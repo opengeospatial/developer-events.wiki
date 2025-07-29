@@ -101,7 +101,7 @@ Gobe Hobona (OGC), Scott Simmons (OGC), and Linda van den Brink (Geonovum).
 
 ## Register
 
-Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](https://developer.ogc.org/sprints/26/soon.html). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Which OGC standards working groups are going to participate?
 
