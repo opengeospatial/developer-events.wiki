@@ -145,3 +145,5 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 20<sup>th</sup> of October, 10:10 - 10:30 UTC+2 - https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 20th), that does not conflict with any of the [scheduled events](#schedule).
+
+
