@@ -107,8 +107,8 @@ Registration is free for everyone. You may register [here](https://developer.ogc
 
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes)
 * [OGC SensorThings API](https://github.com/opengeospatial/sensorthings)
-<!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
+<!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
