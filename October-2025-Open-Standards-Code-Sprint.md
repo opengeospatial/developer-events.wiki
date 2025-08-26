@@ -154,7 +154,7 @@ If you would like to present a hands-on, entry level, tutorial, just add an entr
 
 This mentor session aims to introduce what STA-WebSub is and to illustrate how to use STA-WebSub for achieving asynchronous messaging over HTTP with the SensorThings API v1.1 service based on an air quality use case. More information [here](https://github.com/opengeospatial/developer-events/wiki/Introduction-to-STA%E2%80%90WebSub).
 
-**Technologies:** Node.js, Postman
+**Technologies:** JavaScript, C, Node.js, Postman, FROST-Server
 
 **Requirements:** If you just like to follow along, there are no pre-requisites. During the hands-on session, we will explain how to get from W3C WebSub to OGC STA-WebSub. However, we recommend that you read the 4 part series [Learning WebSub by Ayesh Almeida](https://ayesh9303.medium.com/learning-websub-part-1-introduction-to-websub-94ee99a09a70).
 
