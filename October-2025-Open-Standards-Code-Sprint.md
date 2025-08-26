@@ -75,7 +75,6 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | STA-WebSub - (see issue [#173]) | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
@@ -149,4 +148,24 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 20th), that does not conflict with any of the [scheduled events](#schedule).
 
+###  Introduction to STA-WebSub
+
+This mentor session aims to introduce what STA-WebSub is and to illustrate how to use STA-WebSub for achieving asynchronous messaging over HTTP with the SensorThings API v1.1 service based on an air quality use case. More information [here](https://github.com/opengeospatial/developer-events/wiki/Introduction-to-STA%E2%80%90WebSub).
+
+**Technologies:** Node.js, Postman
+
+**Requirements:** If you just like to follow along, there are no pre-requisites. During the hands-on session, we will explain how to get from W3C WebSub to OGC STA-WebSub. However, we recommend that you read the 4 part series [Learning WebSub by Ayesh Almeida](https://ayesh9303.medium.com/learning-websub-part-1-introduction-to-websub-94ee99a09a70).
+
+If you like to try to implement a STA-WebSub subscriber during the practical work sessions and receive real updates from a STA-WbSub Hub (from a STA service), you have two options: a) you have access to a server that can be reached from the Internet. You could then deploy the STA-WebSub subscriber on that server and use the already deployed STA-WebSub Hub on the Internet 2) we will deploy a STA-WebSub hub in the local network. So you can become a STA-WebSub subscriber from your laptop, connected to the local network
+  
+**Stream leaders:**
+This mentor stream is brought to you by the following STA innovation champions:
+* Andreas Matheus (Secure Dimensions ) is the editor of the STA-WebSub standard and implementer of the open source reference implementation STA-WebSub Hub and STA-WebSub Subscriber
+* Joan Maso and Núria Julià (CREAF) are the implementers of client software that demonstrates the use of STA-WebSub from a Web-Application perspective
+* Hylke can der Schaaf (Fraunhofer IOSB) is the implementer of FROST-Server, the SensorThings (STA) reference implementation FROST-Server (Hylke will join during the mentor session on day 1 but will be at the Code Sprint during day 2 and 3)
+
+**Acknowledgements:**
+Work on STA-WebSub has received funding by the European Union via the Horizon Europe project [CitiObs](https://citiobs.eu).
+
+**Proposed schedule:** [20<sup>th</sup> of October, 13:45-14:45 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
