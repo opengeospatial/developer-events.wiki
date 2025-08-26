@@ -110,14 +110,16 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [OGC API - Processes](https://github.com/opengeospatial/ogcapi-processes)
 * [OGC SensorThings API](https://github.com/opengeospatial/sensorthings)
 * [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
-* [OGC API - joins](https://github.com/opengeospatial/ogcapi-joins)
+* [OGC API - Joins](https://github.com/opengeospatial/ogcapi-joins)
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
+* [OGC Pub/Sub](https://github.com/opengeospatial/pubsub)
+
 <!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
 * [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
-* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json) -->
 
