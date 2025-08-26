@@ -85,7 +85,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 15:00 |  Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | [Demos & Wrap-up]() | V::📣 [TBD]()
+| | 15:00 - 17:00 | [Demos & Wrap-up](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTliODJhNDAtMGVmYS00NDc0LTk0NzktMjRlNTc3NTg4YWI3%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d) | V::📣 [TBD]()
 
 [#173]: https://github.com/opengeospatial/developer-events/issues/173
 
