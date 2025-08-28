@@ -134,7 +134,7 @@ This track will be led by Linda van den Brink
 * [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
 * [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json) -->
 
-## Project and Working Group Pitches
+<!-- ## Project and Working Group Pitches -->
 
 <!-- In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 20th of February at 14 UTC**. We will refer to the pitches during the webinar.
 
