@@ -113,6 +113,18 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
 * [OGC Pub/Sub](https://github.com/opengeospatial/pubsub)
 
+## Special Tracks
+
+### Validators
+
+In previous codesprints a linter was developed for JSON-FG, and expanded to support various OGC API Standards: https://github.com/Geonovum-labs/ogc-checker
+
+From Geonovum we will be working on the linter and invite other participants to work on linters for other standards where we will support with the expertise we have already gained. The lessons learned from this codesprint can be input on creating generic components that can be reused for other linters.
+
+We also welcome participants to test this linter for their uses cases, and provide us with some feedback. A live version is available here: https://geonovum-labs.github.io/ogc-checker/#/
+
+This track will be led by Linda van den Brink
+
 <!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
 * [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
