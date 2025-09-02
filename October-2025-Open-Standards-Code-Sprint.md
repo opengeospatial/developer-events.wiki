@@ -123,7 +123,15 @@ From Geonovum we will be working on the linter and invite other participants to 
 
 We also welcome participants to test this linter for their uses cases, and provide us with some feedback. A live version is available here: https://geonovum-labs.github.io/ogc-checker/#/
 
-This track will be led by Linda van den Brink
+This track will be led by Linda van den Brink.
+
+### DCAT and OGC API - Records 
+
+This track will focus on the discussion and [building of a DCAT-AP profile for OGC API - Records](https://ogcincubator.github.io/geodcat-ogcapi-records/), using the [OGC Building Blocks CI/CD framework](https://geonovum.github.io/bblock-dcat-ap-nl/).
+
+Using the Building Blocks CI/CD framework also helps to provide real-world experience in the adoption of the framework for Building Block creation and the challenges using the framework.
+
+This track will be led by Niels Hoffmann.
 
 <!-- * [GeoAPI](http://www.geoapi.org/)
 * [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
