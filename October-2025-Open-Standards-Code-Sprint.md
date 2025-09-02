@@ -127,7 +127,7 @@ This track will be led by Linda van den Brink.
 
 ### DCAT and OGC API - Records 
 
-This track will focus on the discussion and [building of a DCAT-AP profile for OGC API - Records](https://ogcincubator.github.io/geodcat-ogcapi-records/), using the [OGC Building Blocks CI/CD framework](https://geonovum.github.io/bblock-dcat-ap-nl/).
+This track will focus on the discussion and building of a [DCAT-AP profile for OGC API - Records](https://ogcincubator.github.io/geodcat-ogcapi-records/), using the [OGC Building Blocks CI/CD framework](https://geonovum.github.io/bblock-dcat-ap-nl/).
 
 Using the Building Blocks CI/CD framework also helps to provide real-world experience in the adoption of the framework for Building Block creation and the challenges using the framework.
 
