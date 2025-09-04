@@ -198,4 +198,6 @@ The new version of GeoNetwork is a complete refactor of the popular geospatial m
 GeoNetwork 5 integrates some new functionalities, like the new API based entirely on the OGC API Records specification. GeoNetwork 5 is a work in progress, but some features can already be used in combination with the previous version, GeoNetwork 4.4.x.
 Description under update...
 
+Stream leaders: Antonio Cerciello and David Blasby
+
 **Proposed schedule:** [20<sup>th</sup> of October, 15:00-16:00 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
