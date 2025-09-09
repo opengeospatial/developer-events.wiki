@@ -201,3 +201,18 @@ Description under update...
 Stream leaders: Antonio Cerciello and David Blasby
 
 **Proposed schedule:** [20<sup>th</sup> of October, 15:00-16:00 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
+
+### Using OGC API - Joins
+
+This tutorial will contain an introduction to the OGC API Joins and demonstrate server and client implementations.
+
+Requirements: A basic understanding of OGC APIs is recommended.
+
+Technologies: Java, Javascript
+
+Stream leader: Pekka Latvala
+
+Sample pitch on youtube: https://www.youtube.com/embed/n_97n6RVZzk
+
+**Proposed schedule:** [20<sup>th</sup> of October, 16:15-17:00 UTC+2](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=10&day=19&hour=14&min=0&sec=0&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133)
