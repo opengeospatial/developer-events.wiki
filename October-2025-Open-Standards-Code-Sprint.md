@@ -170,6 +170,14 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 20th), that does not conflict with any of the [scheduled events](#schedule).
 
+###  OGC API - DGGS with the DGGAL Library
+
+TODO
+
+Stream leaders: Jerome St-Louis
+
+**Proposed schedule:** [20<sup>th</sup> of October, 11:00-12:00 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
+
 ###  Introduction to STA-WebSub
 
 This mentor session aims to introduce what STA-WebSub is and to illustrate how to use STA-WebSub for achieving asynchronous messaging over HTTP with the SensorThings API v1.1 service based on an air quality use case. More information [here](https://github.com/opengeospatial/developer-events/wiki/Introduction-to-STA%E2%80%90WebSub).
@@ -216,3 +224,11 @@ Stream leader: Pekka Latvala
 Sample pitch on youtube: https://www.youtube.com/embed/n_97n6RVZzk
 
 **Proposed schedule:** [20<sup>th</sup> of October, 16:15-17:00 UTC+2](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=10&day=19&hour=14&min=0&sec=0&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133)
+
+###  Introduction to libCartoSym
+
+TODO
+
+Stream leaders: Jerome St-Louis
+
+**Proposed schedule:** [20<sup>th</sup> of October, 19:00-20:00 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
