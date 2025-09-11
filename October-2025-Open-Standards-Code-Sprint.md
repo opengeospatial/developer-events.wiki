@@ -206,6 +206,8 @@ More info at https://dggal.org .
 
 See also this [Jupyter Notebook](https://github.com/ecere/dggal/blob/eC-core/tutorial/dggs-client.ipynb) demonstrating use of the library in a simple Python OGC API - DGGS client.
 
+**Acknowledgements:**
+Work on DGGAL has received financial support provided by GeoConnections, a national collaborative initiative led by Natural Resources Canada. GeoConnections supports the modernization of the Canadian Geospatial Data Infrastructure (CGDI). The CGDI is the collection of geospatial data, standards, policies, applications, and governance that facilitate its access, use, integration, and preservation.
 
 Stream leaders: Jerome St-Louis
 
@@ -267,6 +269,9 @@ The repository also includes as a dependency an open-source libCQL2, a full impl
 Other open-source libraries implementing Simple Features are also integrated, including libDE9IM for spatial relations, libSFGeometry implementing WKT/WKB and libSFCollections implementing GeoJSON and collections of WKB with feature IDs.
 
 See also this [recent presentation](https://ecere.com/tmp/libCartoSym.pdf).
+
+**Acknowledgements:**
+Work on libCartoSym has received financial support provided by GeoConnections, a national collaborative initiative led by Natural Resources Canada. GeoConnections supports the modernization of the Canadian Geospatial Data Infrastructure (CGDI). The CGDI is the collection of geospatial data, standards, policies, applications, and governance that facilitate its access, use, integration, and preservation.
 
 Stream leaders: Jerome St-Louis
 
