@@ -225,9 +225,15 @@ Sample pitch on youtube: https://www.youtube.com/embed/n_97n6RVZzk
 
 **Proposed schedule:** [20<sup>th</sup> of October, 16:15-17:00 UTC+2](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=10&day=19&hour=14&min=0&sec=0&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133)
 
-###  Introduction to libCartoSym
+### Introduction to libCartoSym
 
-TODO
+[libCartoSym](https://github.com/ecere/libCartoSym/) is a Free and Open-Source Software library implementing [OGC Cartographic Symbology 2.0](https://github.com/opengeospatial/cartographic-symbology). The library aims to facilitate transcoding between different portrayal rules encodings such as CartoSym-CSS, CartoSym-JSON, SLD/SE and Mapbox GL styles. The library also allows evaluating the resulting symbolizer based on specific conditions such as a feature collection, feature ID and cartographic scale. The `cs-canif` tool allows exploring these capabilities from the command-line.
+
+The repository also includes as a dependency an open-source libCQL2, a full implementation (all requirements classes) of [CQL2](https://docs.ogc.org/is/21-065r2/21-065r2.html), including extensions allowing to evaluate styling rule selectors and symbolizer parameter values. It can also be used to implement OGC API - Features - Part 3: Filtering, or the candidate OGC API - Coverages - Part 2: Filtering and deriving fields and OGC API - Maps - Part 2: Filtering. 
+
+Other open-source libraries implementing Simple Features are also integrated, including libDE9IM for spatial relations, libSFGeometry implementing WKT/WKB and libSFCollections implementing GeoJSON and collections of WKB with feature IDs.
+
+See also this [recent presentation](https://ecere.com/tmp/libCartoSym.pdf).
 
 Stream leaders: Jerome St-Louis
 
