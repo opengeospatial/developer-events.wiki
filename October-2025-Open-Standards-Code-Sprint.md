@@ -172,7 +172,37 @@ If you would like to present a hands-on, entry level, tutorial, just add an entr
 
 ###  OGC API - DGGS with the DGGAL Library
 
-TODO
+[DGGAL](https://github.com/ecere/dggal) provides a common interface to perform various operations on Discrete Global Grid Reference Systems (DGGRS), facilitating the implementation of Discrete Global Grid Systems (DGGS), including implementing Web APIs based on the [OGC API - DGGS Standard](https://docs.ogc.org/DRAFTS/21-038r1.html).
+
+It currently supports 15 different DGGRSs, including all nine described in Annex B of OGC API - DGGS:
+- GNOSIS Global Grid (axis-aligned in WGS84 latitude and longitude)
+- ISEA 4R/9R/3H/7H (Icosahedral Snyder Equal Area projection, rhombic or hexagonal)
+- IVEA 4R/9R/3H/7H (Icosahedral Vertex-oriented Equal Area projection -- or Dodecahedral Snyder Equal Area, rhombic or hexagonal)
+- RTEA 4R/9R/3H/7H (Rhombic Triacontahedron (Snyder) Equal Area projection, rhombic or hexagonal)
+- rHEALPix (aperture 9, 50° E prime meridian)
+- HEALPix (aperture 4, Nφ/H = 4, Nθ/K = 3 configuration)
+
+The library supports various operations such as:
+- Generating entire grid at any level for a given bounding box
+- Obtaining the geometry of a particular zone
+- Identifying the zone at a particular location and refinement level
+- Identifying the relationships between two zones
+- Identifying the topological relationships (children, parent, neighbors)
+- Identifying the list of sub-zones in the deterministic sub-zone order
+- Identifying the sub-zone at a particular index or the index of a sub-zone
+
+The sub-zone capability enables support for DGGS-JSON and DGGS-JSON-FG based on the deterministic sub-zone order.
+
+Deterministic sub-zone order facilitating operations such as convolution are particularly tricky for hexagonal grids spanning projection interruptions. Abstracting this complex functionality behind a convenient API was the primary reason for making DGGAL available.
+
+The library has bindings for Python, C, C++, Python, Rust, Java, and hopefully soon also TypeScript bindings to the WebAssembly build for Web clients.
+
+The `dgg` utility also provides access to this functionality through the command-line.
+
+More info at https://dggal.org .
+
+See also this [Jupyter Notebook](https://github.com/ecere/dggal/blob/eC-core/tutorial/dggs-client.ipynb) demonstrating use of the library in a simple Python OGC API - DGGS client.
+
 
 Stream leaders: Jerome St-Louis
 
