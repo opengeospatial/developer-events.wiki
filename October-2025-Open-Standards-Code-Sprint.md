@@ -115,6 +115,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
 * [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
 * [Cartographic Symbology](https://github.com/opengeospatial/cartographic-symbology)
+* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json)
 
 ## Special Tracks
 
