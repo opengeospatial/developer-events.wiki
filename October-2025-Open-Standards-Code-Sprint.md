@@ -59,12 +59,12 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2025-10-09 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:05 | [Welcome remarks - Joana Simoes]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:05 - 14:15 | Special track: Linters and Validators by Linda van den brink | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:15 - 14:25 | Special track: DCAT and OGC API - Records by Niels Hoffmann | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:25 - 14:50 | Overview and Sprint Goals for OGC API - Processes, Records and JSON-FG by Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:50 - 15:00 | Overview and Sprint Goals for OGC API - Connected Systems by Sam Boiling | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:00 - 15:10 | Overview and Sprint Goals for OGC API - Joins by Pieter Bresters | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 15:10 - 15:25 | Overview and Sprint Goals for OGC API Coverages, DGGS and Cartographic Symbology by Jerome St-Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:05 - 14:30 | Overview and Sprint Goals for OGC API - Processes, Records and JSON-FG by Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 14:40 | Overview and Sprint Goals for OGC API - Connected Systems by Sam Boiling | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - Joins by Pieter Bresters | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:50 - 15:05 | Overview and Sprint Goals for OGC API Coverages, DGGS and Cartographic Symbology by Jerome St-Louis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:05 - 15:15 | Special track: DCAT and OGC API - Records by Niels Hoffmann | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:15 - 15:25 | Special track: Linters and Validators by Linda van den brink | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:25 - 15:30 | Closing and Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-10-20 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
