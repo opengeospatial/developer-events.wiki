@@ -59,9 +59,13 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2025-10-09 || **Day #0 (pre-event): Welcome Webinar**
 | | 14:00 - 14:10 | [Welcome remarks - Joana Simoes]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:25 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:25 - 14:55 | Overview and Sprint Goals for special tracks | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:55 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:10 - 14:20 | Overview and Sprint Goals for OGC API - Processes by Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - Records by Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:20 - 14:30 | Overview and Sprint Goals for OGC API - Connected Systems by Sam Boiling | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:30 - 14:40 | Overview and Sprint Goals for OGC API - Joins by Pieter Bresters | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:50 - 15:00 | Special track: Linters and Validators by Linda van den brink | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:00 - 15:10 | Special track: DCAT and OGC API - Records by Niels Hoffmann | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 15:10 - 15:15 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-10-20 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
