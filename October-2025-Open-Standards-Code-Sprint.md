@@ -182,11 +182,11 @@ If you would like to present a hands-on, entry level, tutorial, just add an entr
 
 [DGGAL](https://github.com/ecere/dggal) provides a common interface to perform various operations on Discrete Global Grid Reference Systems (DGGRS), facilitating the implementation of Discrete Global Grid Systems (DGGS), including implementing Web APIs based on the [OGC API - DGGS Standard](https://docs.ogc.org/DRAFTS/21-038r1.html).
 
-It currently supports 15 different DGGRSs, including all nine described in Annex B of OGC API - DGGS:
+It currently supports 18 different DGGRSs, including all nine described in Annex B of OGC API - DGGS:
 - GNOSIS Global Grid (axis-aligned in WGS84 latitude and longitude)
-- ISEA 4R/9R/3H/7H (Icosahedral Snyder Equal Area projection, rhombic or hexagonal)
-- IVEA 4R/9R/3H/7H (Icosahedral Vertex-oriented Equal Area projection -- or Dodecahedral Snyder Equal Area, rhombic or hexagonal)
-- RTEA 4R/9R/3H/7H (Rhombic Triacontahedron (Snyder) Equal Area projection, rhombic or hexagonal)
+- ISEA 4R/9R/3H/7H/7H_Z7 (Icosahedral Snyder Equal Area projection, rhombic or hexagonal)
+- IVEA 4R/9R/3H/7H/7H_Z7 (Icosahedral Vertex-oriented Equal Area projection -- or Dodecahedral Snyder Equal Area, rhombic or hexagonal)
+- RTEA 4R/9R/3H/7H/7H_Z7 (Rhombic Triacontahedron (Snyder) Equal Area projection, rhombic or hexagonal)
 - rHEALPix (aperture 9, 50° E prime meridian)
 - HEALPix (aperture 4, Nφ/H = 4, Nθ/K = 3 configuration)
 
@@ -203,7 +203,7 @@ The sub-zone capability enables support for DGGS-JSON and DGGS-JSON-FG based on 
 
 Deterministic sub-zone order facilitating operations such as convolution are particularly tricky for hexagonal grids spanning projection interruptions. Abstracting this complex functionality behind a convenient API was the primary reason for making DGGAL available.
 
-The library has bindings for Python, C, C++, Python, Rust, Java, and hopefully soon also TypeScript bindings to the WebAssembly build for Web clients.
+The library has bindings for Python, C, C++, Python, Rust, Java, and JavaScript (with TypeScript definitions) for a WebAssembly build for Web clients (or Node.js).
 
 The `dgg` utility also provides access to this functionality through the command-line.
 
