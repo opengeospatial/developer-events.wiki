@@ -244,7 +244,8 @@ Work on STA-WebSub has received funding by the European Union via the Horizon Eu
 
 The new version of GeoNetwork is a complete refactor of the popular geospatial metadata catalog, which has been one of the most popular solutions used by governments and organizations worldwide for years.
 GeoNetwork 5 integrates some new functionalities, like the new API based entirely on the OGC API Records specification. GeoNetwork 5 is a work in progress, but some features can already be used in combination with the previous version, GeoNetwork 4.4.x.
-Description under update...
+
+Technologies: Java, Maven, Docker 
 
 Stream leaders: Antonio Cerciello and David Blasby
 
