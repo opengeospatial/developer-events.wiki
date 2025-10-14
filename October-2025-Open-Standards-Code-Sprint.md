@@ -58,7 +58,7 @@ This is the schedule for the main track. For the mentor stream, please check the
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2025-10-09 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:05 | [Welcome remarks - Joana Simoes]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 14:00 - 14:05 | [Welcome remarks - Joana Simoes - audio for the entire session](https://portal.ogc.org/files/?artifact_id=111675) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:05 - 14:30 | Overview and Sprint Goals for OGC API - Processes, Records and JSON-FG by Peter Vretanos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:30 - 14:40 | Overview and Sprint Goals for OGC API - Connected Systems by Sam Bolling | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 14:40 - 14:50 | Overview and Sprint Goals for OGC API - Joins by Pieter Bresters | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
