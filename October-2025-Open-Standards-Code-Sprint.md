@@ -71,6 +71,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 14:00 - 15:00 | JSON-FG discussion | tbd
 | | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
