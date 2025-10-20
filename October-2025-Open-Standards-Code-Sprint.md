@@ -251,6 +251,8 @@ Technologies: Java, Maven, Docker
 
 Stream leaders: Antonio Cerciello and David Blasby
 
+Presentation URL: https://docs.google.com/presentation/d/1MYwne_vqL2VPJDWXjKdEAlPs80TiVw1FKjcGjXZtvzU/edit?usp=sharing
+
 **Proposed schedule:** [20<sup>th</sup> of October, 15:00-16:00 UTC+2](https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0)
 
 
