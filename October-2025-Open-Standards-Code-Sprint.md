@@ -71,7 +71,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 14:00 - 15:00 | JSON-FG discussion | tbd
+| | 14:00 - 15:00 | JSON-FG discussion | [#Teams Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTNlMDhlNDQtZmI5MS00MThiLWI3ZmItMTZmNWY0NTE3NGIw%40thread.v2/0?context=%7b%22Tid%22%3a%226f0c9304-fee2-4079-8a36-b10a35985c85%22%2c%22Oid%22%3a%22ffea9e2c-de20-4875-9070-17bea20068e3%22%7d)
 | | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
