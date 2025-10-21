@@ -84,6 +84,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 19:00 - 20:00 | Discussion about non-geospatial data in OGC API Features | [#Teams meeting]()
 | | 20:00 - 21:00 | OGC API Records adhoc on Transactions & Harvesting | [#Teams meeting]()
 2025-10-22 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
