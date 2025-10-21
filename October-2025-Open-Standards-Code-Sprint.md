@@ -84,8 +84,8 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 19:00 - 20:00 | Discussion about non-geospatial data in OGC API Features | [#Teams meeting]()
-| | 20:00 - 21:00 | OGC API Records adhoc on Transactions & Harvesting | [#Teams meeting]()
+| | 19:00 - 20:00 | Discussion about non-geospatial data in OGC API Features | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjFhODZiN2MtY2U1Yy00OTUwLThjZjctYzc2NmU0YjA4MWIz%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
+| | 20:00 - 21:00 | OGC API Records adhoc on Transactions & Harvesting | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTJkODFjODItYjQxYi00YmU0LWI0OTEtNWM2MjExY2RjMWI2%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
 2025-10-22 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
