@@ -67,32 +67,32 @@ Date |Time | Day/ Activity | Discord channel
 | | 15:15 - 15:25 | Special track: Linters and Validators by Linda van den brink | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 15:25 - 15:30 | Closing and Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2025-10-20 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | [Welcome session]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 09:00 - 10:00 | [Welcome session](https://portal.ogc.org/files/?artifact_id=111694) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 14:00 - 15:00 | JSON-FG discussion | [#Teams Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTNlMDhlNDQtZmI5MS00MThiLWI3ZmItMTZmNWY0NTE3NGIw%40thread.v2/0?context=%7b%22Tid%22%3a%226f0c9304-fee2-4079-8a36-b10a35985c85%22%2c%22Oid%22%3a%22ffea9e2c-de20-4875-9070-17bea20068e3%22%7d)
-| | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 17:00 - 18:00 | [Daily Brief Back] | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 2025-10-21 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=111696) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 14:00 - 15:00 | Content Negotiation by Profile discussion | [#Teams Meeting](https://teams.live.com/meet/9330989305964?p=awh9J2PD9bPKYoHFaw)
-| | 17:00 - 18:00 | [Daily Brief Back]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
+| | 17:00 - 18:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=111697) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
 | | 18:00 - 19:00 | Early dinner | 🍜
 | | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 19:00 - 20:00 | Discussion about non-geospatial data in OGC API Features | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjFhODZiN2MtY2U1Yy00OTUwLThjZjctYzc2NmU0YjA4MWIz%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
-| | 20:00 - 21:00 | OGC API Records adhoc on Transactions & Harvesting | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTJkODFjODItYjQxYi00YmU0LWI0OTEtNWM2MjExY2RjMWI2%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
+| | 19:00 - 20:00 | [Discussion about non-geospatial data in OGC API Features](https://portal.ogc.org/files/?artifact_id=111698) | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjFhODZiN2MtY2U1Yy00OTUwLThjZjctYzc2NmU0YjA4MWIz%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
+| | 20:00 - 21:00 | [OGC API Records adhoc on Transactions & Harvesting](https://portal.ogc.org/files/?artifact_id=111699) | [#Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTJkODFjODItYjQxYi00YmU0LWI0OTEtNWM2MjExY2RjMWI2%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
 2025-10-22 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | [Stand-up]() | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=111700) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 15:00 |  Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | [Demos & Wrap-up]() | V::📣 [teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTliODJhNDAtMGVmYS00NDc0LTk0NzktMjRlNTc3NTg4YWI3%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
+| | 15:00 - 17:00 | [Demos & Wrap-up](https://portal.ogc.org/files/?artifact_id=111701) | V::📣 [teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTliODJhNDAtMGVmYS00NDc0LTk0NzktMjRlNTc3NTg4YWI3%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
 
 [#173]: https://github.com/opengeospatial/developer-events/issues/173
 
@@ -176,7 +176,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 ###  Mentor Stream Onboarding Session
 
-On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a [mentor stream onboarding session](https://portal.ogc.org/files/?artifact_id=111695) at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
 20<sup>th</sup> of October, 10:10 - 10:30 UTC+2 - https://www.timeanddate.com/worldclock/meetingtime.html?day=20&month=10&year=2025&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0
 
