@@ -17,6 +17,12 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
  Registration for the code sprint is free and open to the public. A registration link will be posted here soon.
 
+Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
+
+Get an account on discord (if you do not already have one) at https://discord.com
+Join the OGC events Discord server
+Send @doublebyte a DM on discord, asking to be checked-in
+
  ## Activities
 
 The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.
