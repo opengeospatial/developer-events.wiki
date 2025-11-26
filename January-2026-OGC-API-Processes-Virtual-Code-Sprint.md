@@ -29,7 +29,7 @@ The SWG would like to develop an ad-hoc test suite that can be used to test the 
 
 ## Schedule
 
-The code sprint will be held on Central European Summer Time (CET/UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on Central European Time (CET/UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
@@ -46,7 +46,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 17:00 - 17:30 | Catch-up Plenary | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 17:30 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 20:00 - 20:30 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2025-10-22 || **Day #3: Final Day**
+2026-01- || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
 | | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 17:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
