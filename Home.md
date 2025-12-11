@@ -34,6 +34,7 @@ These code sprints may focus on a limited group of standards and they can be org
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
+B6 | Virtual | January 2026| [OGC API - Processes January 2026 Code Sprint](https://github.com/opengeospatial/developer-events/wiki/OGC-API-Processes-January-2026-Code-Sprint) :soon:
 [B5](https://ogc-codesprint-tokyo25.peatix.com/) | Hybrid | 24<sup>th</sup>-25<sup>th</sup> May 2025 | [OGC API Standards Code Sprint Tokyo 25](https://github.com/opengeospatial/developer-events/wiki/OGC-API-Standards-Code-Sprint-Tokyo-2025)
 B4 | Hybrid | 18<sup>th</sup>-19<sup>th</sup> November 2024 | [2024 OGC & ISO/TC 211 Metadata Code Sprint](https://github.com/opengeospatial/GeoDCAT-SWG/wiki/OGC-Metadata-Codesprint-2024-%E2%80%90-Sydney)
 B3 | Hybrid | 7<sup>th</sup>-9<sup>th</sup> October 2024 | [2024 Climate Services Code Sprint](https://www.ogc.org/ogc-events/2024-climate-services-code-sprint/)
