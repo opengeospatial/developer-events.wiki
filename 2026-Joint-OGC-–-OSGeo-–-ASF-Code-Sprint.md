@@ -43,9 +43,9 @@ The code sprint is supported by the [OGC Testbed-21](https://www.ogc.org/initiat
 
 ## Period and location
 
-The code sprint will take place from 27<sup>th</sup> to 29<sup>th</sup> of January 2026. The sprint will be preceded by a [pre-event webinar](#schedule), to take place online on the January 22. This webinar will set the context for the upcoming sprint and participants are encouraged to attend as this information will not be repeated at the welcome session.
+The code sprint will take place from the 27<sup>th</sup> to the 29<sup>th</sup> of January 2026. The sprint will be preceded by a [pre-event webinar](#schedule), to take place online on January 22. This webinar will set the context for the upcoming sprint and participants are encouraged to attend, as this information will not be repeated at the welcome session.
 
-Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
+Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and on the **OGC events discord server**. If you are attending in person, please check the [travel info section](#travel-info).
 
 [<img src="./images/usgs.png" width="60%"/>](https://www.openstreetmap.org/node/3897070522)
 
@@ -62,7 +62,7 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/Application
 
 ## Schedule
 
-The code sprint will be held on Mountain Standard Time (GMT-7). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0) the time in other locations.  
+The code sprint will be held on Mountain Standard Time (GMT-7). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0) the time for your location.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel
@@ -137,7 +137,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [ldproxy](https://docs.ldproxy.net/)
 * TBA
 
-## Collaborate activities
+## Collaborative activities
 
 What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2026 joint code sprint?
 
@@ -145,7 +145,7 @@ Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospa
 
 ## Project and Working Group Pitches
 
-In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 22nd of January at 14 UTC**. We will refer to the pitches during the webinar.
+In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link to it below. We would recommend adding your pitch **before the pre-event webinar, on the 22nd of January, 2026 at 14 UTC**. We will refer to the pitches during the webinar.
 
 ### OGC API - EDR viewer 
 
@@ -159,7 +159,7 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the discord server, you will find a section of called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials, which will take place at the V:👥 [#Mentor Room]. 
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the Discord server, you will find a section called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials at the V:👥 [#Mentor Room]. 
 
 ###  Mentor Stream Onboarding Session
 
@@ -167,7 +167,7 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 27<sup>th</sup> of January, 10:10 - 10:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 27th), that does not conflict with any of the [scheduled events](#schedule).
+If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 27th), that does not conflict with any of the [scheduled events](#schedule).
 
 ### Sample Tutorial
 
