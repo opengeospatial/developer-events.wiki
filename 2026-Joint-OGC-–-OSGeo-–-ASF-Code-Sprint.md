@@ -52,7 +52,7 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Travel Info
 
-:soon:
+Participants can [apply](https://forms.zohopublic.com/ogcportal/form/ApplicationforTravelSupportFundingfortheJanuary27t/formperma/1nqCxq20hghPb5fGjVpmPbBGSrav4WqYrSinDbXv3lk) for funding to offset their travel costs. 
 
 ## Schedule
 
@@ -108,45 +108,31 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 `| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
 
-[Breakout Room schedule](https://github.com/opengeospatial/developer-events/wiki/Code-Sprint-22-Breakout-Room-schedule)
-
 ### Initiative Manager
 
 Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
 
 ### Organising Committee
 
-Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Martin Desruisseaux (ASF), Brian Proffit (ASF) and Ricardo Garcia (Geobeyond).
+Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (OSGeo), Martin Desruisseaux (ASF) and Brian Proffit (ASF).
 
 ## Register
 
-Registration is free for everyone. You may register [here](https://portal.ogc.org/public_ogc/register/2402_code_sprint.php). At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Which OGC standards working groups are going to participate?
 
-* [GeoAPI](http://www.geoapi.org/)
-* [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/)
-* [OGC API - Moving Features](https://opengeospatial.github.io/mf-swg/codesprint/2024_joint_ogc_osgeo_asf_code_sprint/)
-* [OGC Styles & Symbology](https://github.com/opengeospatial/styles-and-symbology)
-* [OGC API - DGGS](https://github.com/opengeospatial/ogcapi-discrete-global-grid-systems)
-* [OGC API - Coverages](https://github.com/opengeospatial/ogcapi-coverages)
-* [OGC API - Maps](https://github.com/opengeospatial/ogcapi-maps)
-* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
-* [OGC API - Features](https://github.com/opengeospatial/ogcapi-features)
-* [JSON-FG](https://github.com/opengeospatial/ogc-feat-geo-json)
+* TBA
 
 ## Which OSGeo projects are going to participate?
 
 * [pygeoapi](https://pygeoapi.io)
-* [ZOO-Project](http://zoo-project.org)
-* [GeoNetwork](https://geonetwork-opensource.org/)
-* [Openlayers](https://openlayers.org/)
-* [TEAM Engine](https://github.com/opengeospatial/teamengine)
+* TBA
 
 ## Which Apache projects are going to participate?
 
 * [Apache Spatial Information System (SIS)](https://sis.apache.org/)
-* [Apache Drill](https://drill.apache.org)
+* [Apache Sedona](https://sedona.apache.org/latest/)
 * TBA
 
 ## Which other Geospatial FOSS projects are going to participate?
@@ -156,13 +142,13 @@ Registration is free for everyone. You may register [here](https://portal.ogc.or
 
 ## Collaborate activities
 
-What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2024 joint code sprint?
+What activities or tasks might OSGeo and Apache projects work on together with OGC working groups during the 2026 joint code sprint?
 
-Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/127).
+Post your ideas as comments in this [GitHub Issue](https://github.com/opengeospatial/developer-events/issues/176).
 
 ## Project and Working Group Pitches
 
-In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 20th of February at 14 UTC**. We will refer to the pitches during the webinar.
+In this section, projects and working groups have the chance to do a five minute pitch to introduce themselves. This is an excellent opportunity to draw attention to the project/working group and invite others to collaborate on specific tasks during the code sprint. If you are interested in doing a pitch, please record a short video (5 mins) and link it below. We would recommend adding your pitch **before the pre-event webinar, on the 22nd of January at 14 UTC**. We will refer to the pitches during the webinar.
 
 [![Video](https://i.ytimg.com/vi/vlpU1a4P--I/hqdefault.jpg?sqp=-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=\u0026rs=AOn4CLBkF1K-FhftnRtDAWj_AicSB17QEg)](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
 
