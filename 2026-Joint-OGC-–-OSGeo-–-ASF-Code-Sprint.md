@@ -70,8 +70,8 @@ Date |Time | Day/ Activity | Discord channel
 2026-01-22 || **Day #0 (pre-event): Welcome Webinar**
 | | 07:00 - 07:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:10 - 07:20 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 07:20 - 07:30 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 07:30 - 07:40 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:20 - 07:30 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:30 - 07:40 | Overview and Sprint Goals for participating OSGeo projects - Angelos Tzotsos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:40 - 07:55 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:55 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2026-01-27 || **Day #1: Kick-Off**
@@ -112,7 +112,7 @@ Gobe Hobona (OGC), Scott Simmons (OGC), Angelos Tzotsos (OSGeo), Tom Kralidis (O
 
 ## Register
 
-Registration is free for everyone. You may register [here](). At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](https://events.ogc.org/5JointOGC-OSGeo-ASFCodeSprint). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Which OGC standards working groups are going to participate?
 
