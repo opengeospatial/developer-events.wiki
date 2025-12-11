@@ -35,9 +35,15 @@ For a glance at the topics of previous Joint OGC ASF OSGeo Code Sprints, please 
 * 2022 code sprint, https://docs.ogc.org/per/22-004.html
 * 2021 code sprint, https://docs.ogc.org/per/21-008.html
 
+## Special Tracks
+
+### GIMI
+
+The code sprint is supported by the [OGC Testbed-21](https://www.ogc.org/initiatives/ogc-testbed-21/) initiative and will include activities related to the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) standard. 
+
 ## Period and location
 
-The code sprint will take place from 27<sup>th</sup> to 29<sup>th</sup> of January, 2026.
+The code sprint will take place from 27<sup>th</sup> to 29<sup>th</sup> of January 2026.
 
 The meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
 
@@ -56,53 +62,41 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/Application
 
 ## Schedule
 
-The code sprint will be held on Western European Time (WET/UTC/GMT). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on Mountain Standard Time (GMT-7). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0) the time in other locations.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
-2024-02-20 || **Day #0 (pre-event): Welcome Webinar**
-| | 14:00 - 14:10 | [Welcome remarks - Joana Simoes  - audio for the whole session](https://portal.ogc.org/files/?artifact_id=107073) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:10 - 14:25 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:25 - 14:40 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:40 - 14:55 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 14:55 - 15:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2024-02-26 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | [Welcome session](https://portal.ogc.org/files/?artifact_id=107113) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2026-01-22 || **Day #0 (pre-event): Welcome Webinar**
+| | 07:00 - 07:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:10 - 07:20 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:20 - 07:30 | Overview and Sprint Goals for participating OSGeo projects - Tom Kralidis | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:30 - 07:40 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:40 - 07:55 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:55 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+2026-01-27 || **Day #1: Kick-Off**
+| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:30 - 17:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 17:00 - 18:00 | Early dinner | 🍜
-| | 18:00 - 19:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 19:00 - 20:00 | OGC API Features Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=107114) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
-2024-02-27 || **Day #2**
+| | 13:30 - 17:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 17:00 - 18:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+2026-01-28 || **Day #2**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=107115) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:30 - 12:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 18:00 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 18:00 - 18:30 | OGC API Features Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 13:30 - 18:30 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 18:30 - 19:30 | Early dinner | 🍜
-| | 19:30 - 20:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 19:30 - 20:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 20:00 - 21:00 | [Daily Brief Back](https://portal.ogc.org/files/?artifact_id=107116) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks) Support:TC
-2024-02-28 || **Day #3: Final Day**
+| | 17:00 - 18:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 21:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+2026-01-29 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 10:00 - 10:30 | [Stand-up](https://portal.ogc.org/files/?artifact_id=107117) | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 13:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:30 - 13:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 13:00 - 14:00 | Lunch | 🍜
-| | 14:00 - 15:00 | OGC API Features and JSON-FG Breakout | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 14:00 - 15:00 | Practical Work | V:👥 [#OSGeo Room](https://meet.jit.si/OSGeo)
-| | 15:00 - 17:00 | [Demos & Wrap-up](https://portal.ogc.org/files/?artifact_id=107153) | V::📣 [GotoMeet](http://www.gotomeeting.com/join/570724997)
+| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 15:00 |  Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTEyMmE4MTItZjY5OS00OWRkLTg2MTktYjY2NDZhMGU2ODY3%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
@@ -170,18 +164,14 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-26<sup>th</sup> of February, 10:10 - 10:30 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+27<sup>th</sup> of January, 10:10 - 10:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format. Please choose a time slot on day 1 (the 26th), that does not conflict with any of the [scheduled events](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#schedule).
+If you would like to present a hands-on, entry level, tutorial, just add an entry bellow, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 27th), that does not conflict with any of the [scheduled events](#schedule).
 
-### What Apache SIS can bring to yours application
+### Sample Tutorial
 
-[Apache Spatial Information System](https://sis.apache.org/) (SIS) is a Java library for building geospatial applications.
-Apache SIS supports [a dozen of OGC/ISO standards](https://sis.apache.org/standards.html),
-including ISO 19115 metadata, an advanced implementation of referencing services, and GeoTIFF.
-This tutorial will use [a JavaFX application](https://sis.apache.org/javafx.html) and JShell
-for showing what Apache SIS can do, together with code snippets giving entry points for using those features.
+Sample text here.
 
-**Stream leader:** Martin Desruisseaux
+**Stream leader:** Sample Stream Leader
 
-**Proposed schedule:** 26<sup>th</sup> of February, 10:40 - 11:20 UTC - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20240226&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133
+**Proposed schedule:** 27<sup>th</sup> of January, 10:40 - 11:20 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
