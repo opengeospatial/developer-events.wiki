@@ -43,9 +43,9 @@ The code sprint is supported by the [OGC Testbed-21](https://www.ogc.org/initiat
 
 ## Period and location
 
-The code sprint will take place from 27<sup>th</sup> to 29<sup>th</sup> of January 2026.
+The code sprint will take place from 27<sup>th</sup> to 29<sup>th</sup> of January 2026. The sprint will be preceded by a [pre-event webinar](#schedule), to take place online on the January 22. This webinar will set the context for the upcoming sprint and participants are encouraged to attend as this information will not be repeated at the welcome session.
 
-The meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
+Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and at the **OGC events discord server**. If you are attending in person, please check also the [travel info section](#travel-info).
 
 [<img src="./images/usgs.png" width="60%"/>](https://www.openstreetmap.org/node/3897070522)
 
