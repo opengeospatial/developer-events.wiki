@@ -16,7 +16,7 @@
     </td>
     <td align="center">
     <a href="https://www.nasa.gov/">
-    <img src="[./images/nrcan_logo.png](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg)" height="100"/></a>
+    <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" height="100"/></a>
     </td>
     <td align="center">
     <a href="https://www.usgs.gov/centers/fort-collins-science-center"">
