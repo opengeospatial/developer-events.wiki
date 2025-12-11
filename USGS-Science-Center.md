@@ -14,4 +14,4 @@ One or more activities that the host wants to promote during the code sprint. --
 
 ## Contact
 
-You can connect with the host [here][(mailto:vonk@rotterdam.nl](https://www.usgs.gov/centers/fort-collins-science-center/connect)) .
+You can connect with the host [here](https://www.usgs.gov/centers/fort-collins-science-center/connect).
