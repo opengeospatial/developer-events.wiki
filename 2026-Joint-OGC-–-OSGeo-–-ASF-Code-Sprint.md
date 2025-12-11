@@ -116,12 +116,15 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 ## Which OGC standards working groups are going to participate?
 
-* TBA
+* OGC API - Records
+* OGC API - Publish-Subscribe Workflow
 
 ## Which OSGeo projects are going to participate?
 
 * [pygeoapi](https://pygeoapi.io)
-* TBA
+* [pycsw](https://pycsw.org)
+* [OWSLib](https://geopython.github.io/OWSLib)
+* [pygeometa](https://geopython.github.io/pygeometa)
 
 ## Which Apache projects are going to participate?
 
