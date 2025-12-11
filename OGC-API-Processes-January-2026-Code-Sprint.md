@@ -17,7 +17,11 @@ Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix
 
 ## Registration
 
- Registration for the code sprint is free and open to the public. A registration link will be posted here soon.
+Registration for the code sprint is free and open to the public. Please self-register by adding yourself to the table bellow.
+
+Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? | Will You Be Bringing Any Implementations of OAP to the sprint?
+------|------|------|-----------------------|-----------------------
+|Joana Simoes| OGC| doublebyte1|  No| No 
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
