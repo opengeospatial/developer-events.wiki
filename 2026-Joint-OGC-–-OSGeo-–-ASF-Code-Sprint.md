@@ -116,8 +116,8 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 ## Which OGC standards working groups are going to participate?
 
-* OGC API - Records
-* OGC API - Publish-Subscribe Workflow
+* [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
+* [OGC API - Publish-Subscribe Workflow](https://github.com/opengeospatial/pubsub)
 
 ## Which OSGeo projects are going to participate?
 
