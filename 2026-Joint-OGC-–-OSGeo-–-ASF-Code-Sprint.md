@@ -12,7 +12,7 @@
 <tr>
     <td align="center">
     <a href="https://www.nga.mil">
-    <img src="./images/nga-logo.png" height="100"/></a>
+    <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo.png" height="100"/></a>
     </td>
     <td align="center">
     <a href="https://www.nasa.gov/">
@@ -47,7 +47,7 @@ The code sprint will take place from the 27<sup>th</sup> to the 29<sup>th</sup> 
 
 Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [USGS Science Center in Fort Collins, Colorado, USA](https://maps.app.goo.gl/BaWgBymZULRewP8c9) and on the **OGC events discord server**. If you are attending in person, please check the [travel info section](#travel-info).
 
-[<img src="./images/usgs.png" width="60%"/>](https://www.openstreetmap.org/node/3897070522)
+[<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/usgs.png" width="60%"/>](https://www.openstreetmap.org/node/3897070522)
 
 USGS Science Center in Fort Collins, Colorado, USA: Fort Collins Science Center, 2150 Centre Avenue, Bldg C, Fort Collins, CO 80526.
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
