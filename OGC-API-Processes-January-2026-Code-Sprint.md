@@ -22,6 +22,7 @@ Registration for the code sprint is free and open to the public. Please self-reg
 Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? | Will You Be Bringing Any Implementations of OAP to the sprint?
 ------|------|------|-----------------------|-----------------------
 |Joana Simoes| OGC| doublebyte1|  No| No 
+|Panagiotis (Peter) A. Vretanos |CubeWerx Inc. |pvretano |Yes |Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
