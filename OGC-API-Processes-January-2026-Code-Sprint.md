@@ -54,7 +54,7 @@ For those participating in the code sprint, please list your client implementati
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
 |52°North|TBA
-|CRIM         | https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
+|CRIM         | Python & CLI: https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
 
 ## Schedule
 
