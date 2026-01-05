@@ -34,6 +34,14 @@ Send @doublebyte a DM on discord, asking to be checked-in
 
 The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.
 
+## Server implementations
+
+For those participating in the code sprint, please list your server implementations in the following table:
+
+
+|Organization |Landing Page URL
+|-------------|--------------------------------------------------------
+
 ## Schedule
 
 The code sprint will be held on Eastern Standard Time (EST). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
