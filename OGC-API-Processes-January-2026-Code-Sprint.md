@@ -44,6 +44,15 @@ For those participating in the code sprint, please list your server implementati
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
 
+## Client implementations
+
+For those participating in the code sprint, please list your client implementations in the following table:
+
+
+|Organization |Landing Page URL
+|-------------|--------------------------------------------------------
+|52°North|TBA
+
 ## Schedule
 
 The code sprint will be held on Eastern Standard Time (EST). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
