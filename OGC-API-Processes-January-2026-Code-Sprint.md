@@ -24,6 +24,7 @@ Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? 
 |Joana Simoes| OGC| doublebyte1|  No| No 
 |Panagiotis (Peter) A. Vretanos |CubeWerx Inc. |pvretano |Yes |Yes
 |Benjamin Pross |52°North |bpross-52n|Yes |Yes(client)
+|Francis Charette-Migneault |CRIM |fmigneault |Yes |Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
