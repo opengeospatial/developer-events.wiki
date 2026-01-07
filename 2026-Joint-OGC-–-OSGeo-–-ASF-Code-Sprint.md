@@ -50,6 +50,7 @@ Other than the pre-event webinar, the meeting will be **hybrid** and will take p
 [<img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/usgs.png" width="60%"/>](https://www.openstreetmap.org/node/3897070522)
 
 USGS Science Center in Fort Collins, Colorado, USA: Fort Collins Science Center, 2150 Centre Avenue, Bldg C, Fort Collins, CO 80526.
+
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
 Discord app download: https://discord.com/download
