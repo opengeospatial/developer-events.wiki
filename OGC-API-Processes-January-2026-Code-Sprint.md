@@ -26,6 +26,7 @@ Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? 
 |Benjamin Pross |52°North |bpross-52n|Yes |Yes(client)
 |Francis Charette-Migneault |CRIM |fmigneault |Yes |Yes
 |Gérald Fenoy |GeoLabs |gfenoy |Yes | Yes
+|Jérôme St-Louis |Ecere |jerstlouis |Yes | Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
@@ -45,6 +46,7 @@ For those participating in the code sprint, please list your server implementati
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
 |CRIM         | https://hirondelle.crim.ca/weaver/
+|Ecere        | https://maps.gnosis.earth/ogcapi/
 
 ## Client implementations
 
@@ -55,6 +57,7 @@ For those participating in the code sprint, please list your client implementati
 |-------------|--------------------------------------------------------
 |52°North|TBA
 |CRIM         | Python & CLI: https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
+|Ecere        | https://maps.gnosis.earth/ogcapi/ (client chaining from workflow)   https://gitlab.ogc.org/ogc/T20-GDC/-/wikis/Ecere/GNOSIS-Clients (Testbed 20 GeoDataCube Client)
 
 ## Schedule
 
