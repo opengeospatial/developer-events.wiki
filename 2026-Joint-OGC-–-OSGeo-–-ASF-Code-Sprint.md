@@ -1,6 +1,6 @@
 ## Organized by
 
-[[/images/ogc_osgeo_asf_logos.png|width=400px|logos]]
+[[/images/ogc_osgeo_asf_logos-2026.png|width=400px|logos]]
 
 <table>
 <tr style="background-color:#FFFFFF">
