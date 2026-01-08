@@ -63,7 +63,7 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/Application
 
 ## Schedule
 
-The code sprint will be held on Mountain Standard Time (GMT-7). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0) the time for your location.  
+The code sprint will be held on Mountain Standard Time (GMT-7). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133) the time for your location.  
 This is the schedule for the main track. For the mentor stream, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel
@@ -166,7 +166,7 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-27<sup>th</sup> of January, 10:10 - 10:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+27<sup>th</sup> of January, 10:10 - 10:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133
 
 If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 27th), that does not conflict with any of the [scheduled events](#schedule).
 
