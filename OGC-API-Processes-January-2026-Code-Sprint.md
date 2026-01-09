@@ -27,6 +27,7 @@ Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? 
 |Francis Charette-Migneault |CRIM |fmigneault |Yes |Yes
 |Gérald Fenoy |GeoLabs |gfenoy |Yes | Yes
 |Jérôme St-Louis |Ecere |jerstlouis |Yes | Yes
+|Steve McDaniel |Hexagon|gardengeek99 |Yes | Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
