@@ -65,21 +65,21 @@ For those participating in the code sprint, please list your client implementati
 
 The code sprint will be held on Eastern Standard Time (EST). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 
-Date |Time | Day/ Activity | Discord channel
-------|------|------|-----------------------
-2026-01-12 || **Day #1: Kick-Off**
-| | 08:00 - 09:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 09:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2026-01-13 || **Day #2**
-| | 08:00 - 08:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 08:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2026-01-14 || **Day #3**
-| | 08:00 - 08:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 08:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:30 - 13:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-2026-01-15 || **Day #4: Final Day**
-| | 08:00 - 08:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 08:30 - 12:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 12:00 - 13:30 | Demos & Wrap Up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+Date       | Time (EST)    | Time (CET)    | Day/ Activity   | Discord channel
+-----------|---------------|---------------|-----------------|------------
+2026-01-12 | | | **Day #1: Kick-Off** |
+|| 07:00 - 08:00 | 13:00 - 14:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+|| 08:00 - 12:00 | 14:00 - 18:00 | Practical Work   | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+2026-01-13 | | | **Day #2** |
+|| 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+|| 08:00 - 12:00 | 14:00 - 18:00 | Practical work   | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+2026-01-14 | | | **Day #3** |
+|| 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+|| 08:00 - 12:00 | 14:00 - 18:00 | Practical work   | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+2026-01-15 | | | **Day #4: Final Day** |
+|| 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
+|| 08:00 - 12:00 | 14:00 - 18:00 | Practical work   | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Review & Wrap Up  | V:🏛  [#Main Stage](https://discord.gg/3pezeR98Ks)
