@@ -47,6 +47,7 @@ For those participating in the code sprint, please list your server implementati
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
 |CRIM         | https://hirondelle.crim.ca/weaver/
+|CubeWerx Inc.| https://www.pvretano.com/cubewerx/cubeserv/default/ogcapi/processing
 |Ecere        | https://maps.gnosis.earth/ogcapi/
 
 ## Client implementations
