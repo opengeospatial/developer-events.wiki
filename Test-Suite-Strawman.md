@@ -1,10 +1,10 @@
 # Test Matrix
 
 
-Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) |
------|----------|------|-------|
-1 | :white_check_mark: (CR), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (CR)
-2 | &#x274c; (CR), &#x274c; (EC) | &#x274c; (CW), &#x274c; (EC) | &#x274c; (CW), &#x274c; (CR)
+Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
+-----|---------------|-----------|------------|-------------
+1 | :white_check_mark: (CR), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (EC)
+2 | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (EC)
 
 # Test outline
 
