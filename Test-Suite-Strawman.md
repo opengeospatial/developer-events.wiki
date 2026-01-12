@@ -143,3 +143,14 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 * **d) Verify** that the server responds with a 204 (or 202).
 * **e) GET** a description of the revised process from the `/processes/{processID}` endpoint.
 * **e) Verify** the process description relative to the revised application package.
+
+---
+
+### 3. Delete a process
+* **a) GET** `/processes` to identify a mutable processes deployed on the server
+* **b) DELETE** `/processes/{processID}` to delete the identified process.
+* **c) Verify** that the server responds with a 204. 
+* **d) GET** `/processes/{processID}` to try and retrieve the deleted process.
+* **e) Verify** that the servier responds with a 404.
+
+
