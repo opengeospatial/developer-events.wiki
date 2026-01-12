@@ -134,9 +134,21 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 * **c) Verify** that the server responds with a 200 and that the response includes a `Location` header.
 * **d) GET** a description of the deployed process from the `/processes/{processID}` endpoint.
 * **e) Verify** the process description relative to the application package.
+
 ---
 
-### 2. Replace a process
+### 2. Retrieve the application package {#get-app-pkg}
+* **a) GET** `/processes` to identify a mutable processes deployed on the server
+* **b) GET** `/processes/{processId}/package` to retrieve the application packag
+e used to create the process.
+* **c) Verify** `/processes/{processId}/package` that the server responds with H
+TTP code 200 and that the `Content-Type` is set correctly for the package (i.e. OGC Application Package or CWL).
+* **d) Verify** that the description of the process matches the description in t
+he application package.
+
+---
+
+### 3. Replace a process
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) Compose** an application package using the "OGC Application Package" or "CWL" that updates the existing definition of the process.
 * **c) PUT** the application package to the `/processes/{processID}` endpoint setting the `Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Application Package, `application/cwl+json` for CWL)
@@ -146,7 +158,7 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ---
 
-### 3. Delete a process
+### 4. Delete a process
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) DELETE** `/processes/{processID}` to delete the identified process.
 * **c) Verify** that the server responds with a 204. 
