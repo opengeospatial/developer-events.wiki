@@ -58,10 +58,10 @@ For those participating in the code sprint, please list your client implementati
 
 The code sprint will be held on Eastern Standard Time (EST). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=13&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
 
-Date       | Time (EST)    | Time (CET)    | Day/ Activity   | Channel
------------|---------------|---------------|-----------------|------------
+Date       | Time (EST)    | Time (CET)    | Day/ Activity   | Channel | Recording
+-----------|---------------|---------------|-----------------|------------|------------
 2026-01-12 | | | **Day #1: Kick-Off** |
-|| 07:00 - 08:00 | 13:00 - 14:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
+|| 07:00 - 08:00 | 13:00 - 14:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/) |[Recording](https://track.ctx.agora.ogc.org/c/eJw0zztu7CAUANDVmA6Ln_kUFK-ZbYzgwti8GIO4jKPZfaRI6U9zoNX6vsr8PEvykm_GOpJ84CaaRLLnRlshpOOMHH7TILZkldBG26TBxai4446FKOHlAileO61eKmiTnX1yITNIxuXGnF0US7mf7VPzNWkM8LWP9r4SNc4kZV6QEq338f9YaygnOf0xZ8dF_lvEYxGPgJgn0lusUAacecW2iEfbgYZeaB8NMmJGit87hZYyxT7KNemv2NsI9K_C9Fq7IsPHtY-GuCi2iauNeaxt7OT24icAAP__JZZWhQ)
 || 08:00 - 12:00 | 14:00 - 18:00 | Practical Work   |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
 || 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
 2026-01-13 | | | **Day #2** |
