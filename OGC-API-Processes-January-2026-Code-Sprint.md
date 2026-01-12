@@ -37,7 +37,7 @@ Send @doublebyte a DM on discord, asking to be checked-in
 
  ## Activities
 
-The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.
+The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.  A "rough" and incomplete outline for a test suite can be found [here](https://github.com/opengeospatial/developer-events/wiki/Test-Suite-Strawman).
 
 ## Server implementations
 
@@ -53,7 +53,6 @@ For those participating in the code sprint, please list your server implementati
 ## Client implementations
 
 For those participating in the code sprint, please list your client implementations in the following table:
-
 
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
