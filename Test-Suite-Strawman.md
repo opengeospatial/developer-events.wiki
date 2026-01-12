@@ -139,12 +139,9 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ### 2. Retrieve the application package
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
-* **b) GET** `/processes/{processId}/package` to retrieve the application packag
-e used to create the process.
-* **c) Verify** `/processes/{processId}/package` that the server responds with H
-TTP code 200 and that the `Content-Type` is set correctly for the package (i.e. OGC Application Package or CWL).
-* **d) Verify** that the description of the process matches the description in t
-he application package.
+* **b) GET** `/processes/{processId}/package` to retrieve the application package used to create the process.
+* **c) Verify** `/processes/{processId}/package` that the server responds with HTTP code 200 and that the `Content-Type` is set correctly for the package (i.e. OGC Application Package or CWL).
+* **d) Verify** that the description of the process matches the description in the application package.
 
 ---
 
