@@ -12,23 +12,19 @@ The meeting will be **virtual** and will take place on Agora so please keep an e
 
 Registration for the code sprint is free and open to the public. Please self-register by adding yourself to the table bellow.
 
-Name |Organisation | GitHub Handle | Do you contribute regularly to the OAP WG? | Will You Be Bringing Any Implementations of OAP to the sprint?
-------|------|------|-----------------------|-----------------------
-|Joana Simoes| OGC| doublebyte1|  No| No 
-|Panagiotis (Peter) A. Vretanos |CubeWerx Inc. |pvretano |Yes |Yes
-|Benjamin Pross |52°North |bpross-52n|Yes |Yes(client)
-|Francis Charette-Migneault |CRIM |fmigneault |Yes |Yes
-|Gérald Fenoy |GeoLabs |gfenoy |Yes | Yes
-|Jérôme St-Louis |Ecere |jerstlouis |Yes | Yes
-|Steve McDaniel |Hexagon|gardengeek99 |Yes | Yes
+Name |Organisation | GitHub Handle | EMail |Do you contribute regularly to the OAP WG? | Will You Be Bringing Any Implementations of OAP to the sprint?
+------|------|------|-------|----------------|-----------------------
+|Joana Simoes| OGC| doublebyte1| |  No| No 
+|Panagiotis (Peter) A. Vretanos |CubeWerx Inc. |pvretano | pvretano[at]cubewerx.com |Yes |Yes
+|Benjamin Pross |52°North |bpross-52n||Yes |Yes(client)
+|Francis Charette-Migneault |CRIM |fmigneault ||Yes |Yes
+|Gérald Fenoy |GeoLabs |gfenoy ||Yes | Yes
+|Jérôme St-Louis |Ecere |jerstlouis ||Yes | Yes
+|Steve McDaniel |Hexagon|gardengeek99 ||Yes | Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
-Get an account on discord (if you do not already have one) at https://discord.com
-Join the OGC events Discord server
-Send @doublebyte a DM on discord, asking to be checked-in
-
- ## Activities
+## Activities
 
 The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.  A "rough" and incomplete outline for a test suite can be found [here](https://github.com/opengeospatial/developer-events/wiki/Test-Suite-Strawman).
 
