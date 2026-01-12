@@ -6,6 +6,17 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 1 | :white_check_mark: (CR), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (EC)
 2 | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), :no_entry_sign: (EC)
 
+Legend:
+* :white_check_mark: (XX) - test passed
+* &#x274c; (XX) - test failed
+* :no_entry_sign: (XX) - capability not implemented by server
+
+The value in parentheses after the icon indicates who executed the test.  The codes are:
+* CW - CubeWerx
+* CR - CRIM
+* EC - Ecere
+* GL - GeoLabs
+
 ## [OGC API - Processes - Part 1: Core](https://docs.ogc.org/DRAFTS/18-062r3.html)
 Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 -----|---------------|-----------|------------|-------------
@@ -18,17 +29,6 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 -----|---------------|-----------|------------|-------------
 1 | | | | 
 2 | | | |
-
-Legend:
-* :white_check_mark: (XX) - test passed
-* &#x274c; (XX) - test failed
-* :no_entry_sign: (XX) - capability not implemented by server
-
-The value in parentheses after the icon indicates who executed the test.  The codes are:
-* CW - CubeWerx
-* CR - CRIM
-* EC - Ecere
-* GL - GeoLabs
 
 # Test outline
 
