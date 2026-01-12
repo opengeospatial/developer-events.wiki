@@ -1,9 +1,9 @@
 # Test Matrix
 
 
-Test | CubeWerx | CRIM | Ecere |
+Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) |
 -----|----------|------|-------|
-1 | :white_check_mark: | :white_check_mark: | :white_check_mark:
+1 | :white_check_mark: (CR), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (CR)
 2 | &#x274c; | &#x274c; | &#x274c;
 
 # Test outline
