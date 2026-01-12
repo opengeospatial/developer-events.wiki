@@ -19,7 +19,7 @@ Name |Organisation | GitHub Handle | EMail |Do you contribute regularly to the O
 |Benjamin Pross |52°North |bpross-52n||Yes |Yes(client)
 |Francis Charette-Migneault |CRIM |fmigneault ||Yes |Yes
 |Gérald Fenoy |GeoLabs |gfenoy ||Yes | Yes
-|Jérôme St-Louis |Ecere |jerstlouis ||Yes | Yes
+|Jérôme St-Louis |Ecere |jerstlouis | jerome[at]ecere.com |Yes | Yes
 |Steve McDaniel |Hexagon|gardengeek99 ||Yes | Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
