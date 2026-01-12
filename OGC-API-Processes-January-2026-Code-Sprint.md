@@ -17,7 +17,7 @@ Name |Organisation | GitHub Handle | EMail |Do you contribute regularly to the O
 |Joana Simoes| OGC| doublebyte1| |  No| No 
 |Panagiotis (Peter) A. Vretanos |CubeWerx Inc. |pvretano | pvretano[at]cubewerx.com |Yes |Yes
 |Benjamin Pross |52°North |bpross-52n|b.pross[at]52north.org|Yes |Yes(client)
-|Francis Charette-Migneault |CRIM |fmigneault | francis.charette-migneault[at]crim.ca ||Yes |Yes
+|Francis Charette-Migneault |CRIM |fmigneault | francis.charette-migneault[at]crim.ca |Yes |Yes
 |Gérald Fenoy |GeoLabs |gfenoy ||Yes | Yes
 |Jérôme St-Louis |Ecere |jerstlouis | jerome[at]ecere.com |Yes | Yes
 |Steve McDaniel |Hexagon|gardengeek99 ||Yes | Yes
