@@ -137,7 +137,7 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ---
 
-### 2. Retrieve the application package {#get-app-pkg}
+### 2. Retrieve the application package
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) GET** `/processes/{processId}/package` to retrieve the application packag
 e used to create the process.
