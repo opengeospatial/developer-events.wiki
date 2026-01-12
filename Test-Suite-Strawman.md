@@ -1,0 +1,113 @@
+## 1. Landing page
+* **a) GET /**
+* **b) verify** that there is a link to the /conformance page (rel=http://www.opengis.net/def/rel/ogc/2.0/conformance)
+* **c) verify** that there is a link to the list of processes (rel=http://www.opengis.net/def/rel/ogc/2.0/processes)
+
+---
+
+## 2. Conformance page
+* **a) GET /conformance**
+* **b) Verify** that the server lists:
+    * http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core
+    * http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/json
+* **c) Take note** of the other processes conformance classes the server claims to support
+
+---
+
+## 3. API definition
+* **a) GET /**
+* **b) Identify** the links with rel=service-desc
+* **c) Resolve** those links
+* **d) If the server advertises** that it support OAS 3.0/3.1 (http://www.opengis.net/spec/ogcapi-common-1/2.0/conf/oas30) verify that the response is a valid OAS document.
+
+---
+
+## 4. Process list
+* **a) GET /processes**
+* **b) Verify** that the response conforms to the process list schema
+* **c) Verify** that the overall response includes `rel="self"` and (optionally) `rel="alternate"` links.
+* **d) Verify** that each process summary also includes a `rel="self"` link and (optionally) `rel="alternate"` links.
+    > *Note: the `rel="self"` link should be a `rel="canonical"` link ... oh well!*
+* **e) Try various `limit` parameter values** and verify that the server supports proper paging to the process list (e.g. contains the proper `next` and `prev` links).
+
+---
+
+## 5. Process description
+* **a) Get /processes/{processID}** for one or more of the processes listed in (4).
+* **b) Verify** that the response is a process description.
+* **c) If the server supports** the OGC API Process Description conformance class, Verify that the response include a profile link header (rel=http://www.opengis.net/def/profile/OGC/0/ogc-process-description).
+
+---
+
+## 6. Process execution
+* **a) POST** an execute request to "/processes/{processID}/execution"
+* **b) The request body** should contain an execute request that conforms to execute.yaml.
+* **c) No Prefer header**
+    * If the process only support async-execute verify that the server responds asynchronously (i.e. returns statusInfo.yaml)
+    * Otherwise the server should respond synchronously
+* **d) With Prefer header (respond-async)**
+    * If the process supports async-execute verify that the server responds asynchronously (i.e. returns statusInfo.yaml)
+    * If the process ONLY supports sync-execute verify that the server responds synchronously
+    * If the process supports either, verify that the server responds asynchronously (i.e. returns systusInfo.yaml).
+    * If the wait preference is specified the server should take that into account .... although I am not quite sure how we would test that
+* **e) Binary input**: ???
+* **f) Bbox input**: ???
+* **g) Value references**: ???
+* **h) Omit process outputs**
+    * a) Execute a process
+    * b) Do not specify the "outputs" parameter.
+    * c) Verify that the process' response contains all defined outputs.
+* **i) Empty output**
+    * a) Execute a process
+    * b) Specify the "outputs" parameter but leave it empty
+    * c) Verify that the process' response is empty.
+* **j) Sync execute ONE**
+    * a) Sync execute and request 1 output
+    * b) Verify that the server responds with the response
+* **k) Sync execute MANY**
+    * a) Sync execute and request multiple outputs
+    * b) Verify that the server response with results.yaml
+* **l) Preference return**
+    * a) Re-execute (13) setting the "return" preference to "minimal".
+    * b) Verify that "large" outputs are referenced
+    * c) Re-execute (13) setting the "return" preference to "representation".
+    * d) Verify that "large" outputs are encoded in-line.
+* **m) Job creation on sync execute**: ???
+* **n) Async execution response**
+    * a) Execute a process asynchronously
+    * b) Verify that the server response with a 201
+    * c) Verify that the response include a Location header
+    * d) Verify that the body is statusInfo.yaml
+* **o) Requesting outputs (async)**
+    * a) Execute a process asynchronously
+    * b) When the execution has completed ...
+        * verify that all requested outputs can be retrieved
+        * verify that you get a 404 for outputs not requested
+* **p) Empty outputs (async)**
+    * a) Execute a process asynchronously
+    * b) Specify the "outputs" parameter but make it empty.
+    * c) When process execution is complete ...
+        * verify that you get a 404 for any requested output
+* **q) Omitted outputs (async)**
+    * a) Execute a process asynchronously
+    * b) Omit the "outputs" parameter from the execute request.
+    * c) When process execution is complete ...
+        * verify that all defined outputs can be retrieved
+
+---
+
+## 7. Jobs
+* **a) Execute** a process asynchronously
+* **b) Verify** that GET is supported on /jobs/{jobID}
+* **c) Verify** a 200 response
+* **d) Verify** that the response conforms to statusInfo.yaml
+
+---
+
+## 8. Job results
+* **a) Execute** a process asynchronously
+* **b) Verify** that GET is supported on /jobs/{jobID}/results
+    * Verify that the response conforms to results.yaml
+* **c) Use the "outputs" query parameter** to specify the outputs that should be included in the response.
+* **d) Verify** that GET is supported on the /jobs/{jobID}/results/{outputID}
+    * Verify that the response is returned directly
