@@ -1,17 +1,23 @@
 # Test Matrix
 
-## [OGC API - Processes - Part 1: Core](https://docs.ogc.org/DRAFTS/18-062r3.html)
+## Sample
 Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 -----|---------------|-----------|------------|-------------
 1 | :white_check_mark: (CR), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (EC)
 2 | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), :no_entry_sign: (EC)
+
+## [OGC API - Processes - Part 1: Core](https://docs.ogc.org/DRAFTS/18-062r3.html)
+Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
+-----|---------------|-----------|------------|-------------
+1 | | | | 
+2 | | | |
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
 Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 -----|---------------|-----------|------------|-------------
-1 | :white_check_mark: (CR), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (EC)
-2 | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), :no_entry_sign: (EC)
+1 | | | | 
+2 | | | |
 
 Legend:
 * :white_check_mark: (XX) - test passed
