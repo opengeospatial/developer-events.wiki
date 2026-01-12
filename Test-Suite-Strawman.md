@@ -124,6 +124,6 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 * **d) Verify** that GET is supported on the /jobs/{jobID}/results/{outputID}
     * Verify that the response is returned directly
 
-# [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
+## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
 T.B.D.
