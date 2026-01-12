@@ -10,8 +10,8 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ## 1. Landing page
 * **a) GET /**
-* **b) verify** that there is a link to the /conformance page (rel=http://www.opengis.net/def/rel/ogc/2.0/conformance)
-* **c) verify** that there is a link to the list of processes (rel=http://www.opengis.net/def/rel/ogc/2.0/processes)
+* **b) verify** that there is a link to the /conformance page (rel=http://www.opengis.net/def/rel/ogc/1.0/conformance)
+* **c) verify** that there is a link to the list of processes (rel=http://www.opengis.net/def/rel/ogc/1.0/processes)
 
 ---
 
