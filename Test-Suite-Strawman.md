@@ -126,4 +126,11 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
-T.B.D.
+### 1. Deploy a process
+* **a) Compose** an application package using the "OGC Application Package"
+       or "CWL"
+* **b) POST** the application package to the `/processes` endpoint setting the `
+Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Application Package, `application/cwl+json` for CWL)
+* **c) Verify** that the server responds with a 200 and that the response includes a `Location` header.
+* **d) GET** a description of the deployed process from the `/processes/{processID}` endpoint.
+* **e) Verify** the process description relative to the application package.
