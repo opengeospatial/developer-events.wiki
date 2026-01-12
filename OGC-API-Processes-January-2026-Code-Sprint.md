@@ -32,6 +32,11 @@ Send @doublebyte a DM on discord, asking to be checked-in
 
 The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.  A "rough" and incomplete outline for a test suite can be found [here](https://github.com/opengeospatial/developer-events/wiki/Test-Suite-Strawman).
 
+## Conventions
+
+1. Communication during the working periods will be via email to the participants.  Please use the tag **"[OAPROC CODE SPRINT JAN-2026]"** in the subject to help identify code-sprint-related messages.
+2. If you come across and issues that needs to be addressed in the SWG, create an issue in [github](https://github.com/opengeospatial/ogcapi-processes) and include the tag **"(CODE SPRINT JAN-2026)"** in the title.
+
 ## Server implementations
 
 For those participating in the code sprint, please list your server implementations in the following table:
