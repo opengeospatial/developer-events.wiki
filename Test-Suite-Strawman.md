@@ -1,5 +1,12 @@
 # Test Matrix
 
+## [OGC API - Processes - Part 1: Core](https://docs.ogc.org/DRAFTS/18-062r3.html)
+Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
+-----|---------------|-----------|------------|-------------
+1 | :white_check_mark: (CR), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (EC), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (GL) | :white_check_mark: (CW), :white_check_mark: (CR), :white_check_mark: (EC)
+2 | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CR), &#x274c; (EC), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (GL) | &#x274c; (CW), &#x274c; (CR), &#x274c; (EC)
+
+## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
 Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 -----|---------------|-----------|------------|-------------
@@ -126,7 +133,18 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
-### 1. Deploy a process
+### 1. Conformance page
+* **a) GET /conformance**
+* **b) Verify** that the server lists:
+       * http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/deploy-replace-undeploy
+       * one of:
+       ** http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/ogcapppkg
+       ** http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/cwl
+* **c) Take note** of the other processes conformance classes the server claims to support
+
+---
+
+### 2. Deploy a process
 * **a) Compose** an application package using the "OGC Application Package"
        or "CWL"
 * **b) POST** the application package to the `/processes` endpoint setting the `
@@ -137,7 +155,7 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ---
 
-### 2. Retrieve the application package
+### 3. Retrieve the application package
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) GET** `/processes/{processId}/package` to retrieve the application package used to create the process.
 * **c) Verify** `/processes/{processId}/package` that the server responds with HTTP code 200 and that the `Content-Type` is set correctly for the package (i.e. OGC Application Package or CWL).
@@ -145,7 +163,7 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ---
 
-### 3. Replace a process
+### 4. Replace a process
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) Compose** an application package using the "OGC Application Package" or "CWL" that updates the existing definition of the process.
 * **c) PUT** the application package to the `/processes/{processID}` endpoint setting the `Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Application Package, `application/cwl+json` for CWL)
@@ -155,11 +173,9 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 
 ---
 
-### 4. Delete a process
+### 5. Delete a process
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) DELETE** `/processes/{processID}` to delete the identified process.
 * **c) Verify** that the server responds with a 204. 
 * **d) GET** `/processes/{processID}` to try and retrieve the deleted process.
 * **e) Verify** that the servier responds with a 404.
-
-
