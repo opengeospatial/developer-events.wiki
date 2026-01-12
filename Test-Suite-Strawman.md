@@ -8,14 +8,16 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 # Test outline
 
-## 1. Landing page
+## [OGC API - Processes - Part 1: Core](https://docs.ogc.org/DRAFTS/18-062r3.html)
+ 
+### 1. Landing page
 * **a) GET /**
 * **b) verify** that there is a link to the /conformance page (rel=http://www.opengis.net/def/rel/ogc/1.0/conformance)
 * **c) verify** that there is a link to the list of processes (rel=http://www.opengis.net/def/rel/ogc/1.0/processes)
 
 ---
 
-## 2. Conformance page
+### 2. Conformance page
 * **a) GET /conformance**
 * **b) Verify** that the server lists:
     * http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core
@@ -24,7 +26,7 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ---
 
-## 3. API definition
+### 3. API definition
 * **a) GET /**
 * **b) Identify** the links with rel=service-desc
 * **c) Resolve** those links
@@ -32,7 +34,7 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ---
 
-## 4. Process list
+### 4. Process list
 * **a) GET /processes**
 * **b) Verify** that the response conforms to the process list schema
 * **c) Verify** that the overall response includes `rel="self"` and (optionally) `rel="alternate"` links.
@@ -42,14 +44,14 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ---
 
-## 5. Process description
+### 5. Process description
 * **a) Get /processes/{processID}** for one or more of the processes listed in (4).
 * **b) Verify** that the response is a process description.
 * **c) If the server supports** the OGC API Process Description conformance class, Verify that the response include a profile link header (rel=http://www.opengis.net/def/profile/OGC/0/ogc-process-description).
 
 ---
 
-## 6. Process execution
+### 6. Process execution
 * **a) POST** an execute request to "/processes/{processID}/execution"
 * **b) The request body** should contain an execute request that conforms to execute.yaml.
 * **c) No Prefer header**
@@ -106,7 +108,7 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ---
 
-## 7. Jobs
+### 7. Jobs
 * **a) Execute** a process asynchronously
 * **b) Verify** that GET is supported on /jobs/{jobID}
 * **c) Verify** a 200 response
@@ -114,10 +116,14 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 ---
 
-## 8. Job results
+### 8. Job results
 * **a) Execute** a process asynchronously
 * **b) Verify** that GET is supported on /jobs/{jobID}/results
     * Verify that the response conforms to results.yaml
 * **c) Use the "outputs" query parameter** to specify the outputs that should be included in the response.
 * **d) Verify** that GET is supported on the /jobs/{jobID}/results/{outputID}
     * Verify that the response is returned directly
+
+# [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
+
+T.B.D.
