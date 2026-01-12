@@ -4,7 +4,7 @@
 Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) |
 -----|----------|------|-------|
 1 | :white_check_mark: (CR), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (EC) | :white_check_mark: (CW), :white_check_mark: (CR)
-2 | &#x274c; | &#x274c; | &#x274c;
+2 | &#x274c; (CR), &#x274c; (EC) | &#x274c; (CW), &#x274c; (EC) | &#x274c; (CW), &#x274c; (CR)
 
 # Test outline
 
