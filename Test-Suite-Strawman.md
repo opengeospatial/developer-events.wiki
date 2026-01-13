@@ -26,7 +26,7 @@ The value in parentheses after the icon indicates who executed the test.  The co
 Test                                              | CubeWerx (CW)                          | CRIM (CR)                                           | Ecere (EC)                             | GeoLabs (GL)
 --------------------------------------------------|----------------------------------------|-----------------------------------------------------|----------------------------------------|-----------------------------------------
 [1. Landing Page](#1-Landing-page)                | &#x2705;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2705;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2705;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
-[2. Conformance Page](#2-conformance-page)        | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x274c;(CR) &#x274c;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
+[2. Conformance Page](#2-conformance-page)        | &#x2705;(CR) &#x2754;(EC) &#x2754;(GL) | &#x274c;(CR) &#x274c;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
 [3. API Definition](#3-api-definition)            | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2705;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [4. Process List](#4-process-list)                | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2705;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [5. Process Description](#5-process-description)  | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
@@ -37,8 +37,7 @@ Test                                              | CubeWerx (CW)               
 #### Notes
 
 | Test | Tested | Tester | Note
-|------|--------|--------|---
-| 1    | CW     | CR     | Missing the v2.0 links
+|------|--------|--------|------
 | 1    | CR     | CR     | Missing the v2.0 links (WIP fix to deploy)
 | 1, 2 | GL     | CR     | Server does not repond in JSON as per `f` and `Accept`
 
@@ -47,7 +46,7 @@ Test                                              | CubeWerx (CW)               
 
 Test                                                                | CubeWerx (CW)                          | CRIM (CR)                                           | Ecere (EC)                              | GeoLabs (GL)
 --------------------------------------------------------------------|----------------------------------------|-----------------------------------------------------|-----------------------------------------|-----------------------------------------
-[1. Conformance Page](#1-conformance-page)                          | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
+[1. Conformance Page](#1-conformance-page)                          | &#x2705;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
 [2. Deploy a Process](#2-deploy-a-process)                          | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [3. Retrieve Application Package](#3-retrieve-application-package)  | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [4. Replace a Process](#4-replace-a-process)                        | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
@@ -56,8 +55,9 @@ Test                                                                | CubeWerx (
 #### Notes
 
 | Test | Tested | Tester | Note
-|------|--------|--------|---
-| 1    | CW     | CR     | `/conf/deploy-replace-undeploy` not found
+|------|--------|--------|------
+|      |        |        | 
+
 
 # Test implementations 
 
