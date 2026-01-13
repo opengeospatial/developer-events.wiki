@@ -50,7 +50,7 @@ For those participating in the code sprint, please list your client implementati
 
 |Organization |Landing Page URL
 |-------------|--------------------------------------------------------
-|52°North|TBA
+|52°North| https://geoprocessing.demo.52north.org/teamengine
 |CRIM         | Python & CLI: https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
 |Ecere        | https://maps.gnosis.earth/ogcapi/ (client chaining from workflow)   https://gitlab.ogc.org/ogc/T20-GDC/-/wikis/Ecere/GNOSIS-Clients (Testbed 20 GeoDataCube Client)
 
