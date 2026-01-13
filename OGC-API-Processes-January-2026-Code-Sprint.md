@@ -22,6 +22,7 @@ Name |Organisation | GitHub Handle | EMail |Do you contribute regularly to the O
 |Jérôme St-Louis |Ecere |jerstlouis | jerome[at]ecere.com |Yes | Yes
 |Steve McDaniel |Hexagon|gardengeek99 |steven.mcdaniel@hexagon.com|Yes | Yes
 
+
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
 ## Activities
@@ -47,6 +48,7 @@ For those participating in the code sprint, please list your server implementati
 |Ecere        | https://maps.gnosis.earth/ogcapi/
 |Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/apollo/api/console/?urls.primaryName=GEOPROCESSING#/Open%20API%20Processes (email for creds)
 |Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/apollo/studio/index.html#/geoprocessing (email for creds)
+|GeoLabs      | https://ogcapip-cs2025.geolabs.fr/ogc-api/ or https://webui.ogcapip-cs2025.geolabs.fr/ 
 
 
 ## Client implementations
@@ -59,6 +61,7 @@ For those participating in the code sprint, please list your client implementati
 |CRIM         | Python & CLI: https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
 |Ecere        | https://maps.gnosis.earth/ogcapi/ (client chaining from workflow)   https://gitlab.ogc.org/ogc/T20-GDC/-/wikis/Ecere/GNOSIS-Clients (Testbed 20 GeoDataCube Client)
 |Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/catalogexplorer (email for creds)
+|GeoLabs      | https://webui.ogcapip-cs2025.geolabs.fr/ ?
 
 ## Schedule
 
