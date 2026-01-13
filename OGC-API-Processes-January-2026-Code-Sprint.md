@@ -43,6 +43,7 @@ For those participating in the code sprint, please list your server implementati
 |CRIM         | https://hirondelle.crim.ca/weaver/
 |CubeWerx Inc.| https://www.pvretano.com/cubewerx/cubeserv/default/ogcapi/processing
 |Ecere        | https://maps.gnosis.earth/ogcapi/
+|Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/apollo/api/console/?urls.primaryName=GEOPROCESSING#/Open%20API%20Processes
 
 ## Client implementations
 
@@ -53,6 +54,7 @@ For those participating in the code sprint, please list your client implementati
 |52°North| https://geoprocessing.demo.52north.org/teamengine
 |CRIM         | Python & CLI: https://pavics-weaver.readthedocs.io/en/latest/cli.html, https://github.com/crim-ca/weaver/blob/master/weaver/cli.py
 |Ecere        | https://maps.gnosis.earth/ogcapi/ (client chaining from workflow)   https://gitlab.ogc.org/ogc/T20-GDC/-/wikis/Ecere/GNOSIS-Clients (Testbed 20 GeoDataCube Client)
+|Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/catalogexplorer
 
 ## Schedule
 
