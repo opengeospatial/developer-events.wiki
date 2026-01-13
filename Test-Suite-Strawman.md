@@ -37,6 +37,7 @@ Test                                              | CubeWerx (CW)               
 #### Notes
 
 | Test | Tested | Tester | Note
+|------|--------|--------|---
 | 1    | CW     | CR     | Missing the v2.0 links
 | 1    | CR     | CR     | Missing the v2.0 links (WIP fix to deploy)
 
@@ -55,6 +56,7 @@ Test                                                                | CubeWerx (
 #### Notes
 
 | Test | Tested | Tester | Note
+|------|--------|--------|---
 | 1    | CW     | CR     | `/conf/deploy-replace-undeploy` not found
 
 
