@@ -10,7 +10,7 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 # Legend:
 * ✅ &#x2705; :white_check_mark: (XX) - test passed
 * ❌ &#x274c; :x: (XX) - test failed
-* 🚫 &#128680; :no_entry_sign: (XX) - capability not implemented by server
+* 🚫 &#x1f6ab; :no_entry_sign: (XX) - capability not implemented by server
 * ❔ &#x2754; :grey_question: (XX) - not yet tested
 
 
@@ -45,13 +45,13 @@ Test                                              | CubeWerx (CW)               
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
 
-Test                                                                | CubeWerx (CW)                          | CRIM (CR)                                           | Ecere (EC)                             | GeoLabs (GL)
---------------------------------------------------------------------|----------------------------------------|-----------------------------------------------------|----------------------------------------|-----------------------------------------
-[1. Conformance Page](#1-conformance-page)                          | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
-[2. Deploy a Process](#2-deploy-a-process)                          | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
-[3. Retrieve Application Package](#3-retrieve-application-package)  | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
-[4. Replace a Process](#4-replace-a-process)                        | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
-[5. Delete a Process](#5-delete-a-process)                          | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
+Test                                                                | CubeWerx (CW)                          | CRIM (CR)                                           | Ecere (EC)                              | GeoLabs (GL)
+--------------------------------------------------------------------|----------------------------------------|-----------------------------------------------------|-----------------------------------------|-----------------------------------------
+[1. Conformance Page](#1-conformance-page)                          | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
+[2. Deploy a Process](#2-deploy-a-process)                          | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
+[3. Retrieve Application Package](#3-retrieve-application-package)  | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
+[4. Replace a Process](#4-replace-a-process)                        | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
+[5. Delete a Process](#5-delete-a-process)                          | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x1f6ab;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 
 #### Notes
 
