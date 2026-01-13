@@ -54,7 +54,7 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 * **a) GET /**
 * **b) Identify** the links with rel=service-desc
 * **c) Resolve** those links
-* **d) If the server advertises** that it support OAS 3.0/3.1 (http://www.opengis.net/spec/ogcapi-common-1/2.0/conf/oas30) verify that the response is a valid OAS document.
+* **d) If the server advertises** that it support OAS 3.0/3.1 (http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/oas, http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/oas30 and http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/oas31) verify that the response is a valid OAS document.
 
 ---
 
@@ -153,10 +153,10 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 ### 1. Conformance page
 * **a) GET /conformance**
 * **b) Verify** that the server lists:
-       * http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/deploy-replace-undeploy
-       * one of:
-       ** http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/ogcapppkg
-       ** http://www.opengis.net/spec/ogcapi-processes-2/1.0/req/cwl
+       * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/deploy-replace-undeploy
+       * (at least) one of:
+         * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/ogcapppkg
+         * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/cwl
 * **c) Take note** of the other processes conformance classes the server claims to support
 
 ---
