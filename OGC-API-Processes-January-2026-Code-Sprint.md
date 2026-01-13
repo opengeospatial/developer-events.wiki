@@ -20,7 +20,7 @@ Name |Organisation | GitHub Handle | EMail |Do you contribute regularly to the O
 |Francis Charette-Migneault |CRIM |fmigneault | francis.charette-migneault[at]crim.ca |Yes |Yes
 |Gérald Fenoy |GeoLabs |gfenoy ||Yes | Yes
 |Jérôme St-Louis |Ecere |jerstlouis | jerome[at]ecere.com |Yes | Yes
-|Steve McDaniel |Hexagon|gardengeek99 ||Yes | Yes
+|Steve McDaniel |Hexagon|gardengeek99 |steven.mcdaniel@hexagon.com|Yes | Yes
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
