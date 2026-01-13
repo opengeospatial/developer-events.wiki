@@ -28,6 +28,8 @@ Additional steps for Discord server registration (for chat discussions and addit
 
 The SWG would like to develop an ad-hoc test suite that can be used to test the servers and validate Part 1 & Part 2. Client implementations are welcome in this task, or alternatively shell scripts with cURL can be used.  A "rough" and incomplete outline for a test suite can be found [here](https://github.com/opengeospatial/developer-events/wiki/Test-Suite-Strawman).
 
+There are also draft Executable Test Suites (ETS) for the TEAM Engine test framework available. For more information please visit [Testing-using-the-ETS](https://github.com/opengeospatial/developer-events/wiki/Testing-using-the-ETS).
+
 ## Conventions
 
 1. Communication during the working periods will be via email to the participants.  Please use the tag **"[OAPROC CODE SPRINT JAN-2026]"** in the subject to help identify code-sprint-related messages.
