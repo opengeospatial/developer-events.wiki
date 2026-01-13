@@ -25,8 +25,8 @@ The value in parentheses after the icon indicates who executed the test.  The co
 
 Test                                              | CubeWerx (CW)                          | CRIM (CR)                                           | Ecere (EC)                             | GeoLabs (GL)
 --------------------------------------------------|----------------------------------------|-----------------------------------------------------|----------------------------------------|-----------------------------------------
-[1. Landing Page](#1-Landing-page)                | &#x2705;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2705;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
-[2. Conformance Page](#2-conformance-page)        | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x274c;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
+[1. Landing Page](#1-Landing-page)                | &#x2705;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2705;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2705;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
+[2. Conformance Page](#2-conformance-page)        | &#x274c;(CR) &#x2754;(EC) &#x2754;(GL) | &#x274c;(CR) &#x2705;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x274c;(CR) &#x2754; (EC)
 [3. API Definition](#3-api-definition)            | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [4. Process List](#4-process-list)                | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2705;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
 [5. Process Description](#5-process-description)  | &#x2754;(CR) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CR) &#x2754;(CW) &#x2754;(EC) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754;(GL) | &#x2754;(CW) &#x2754;(CR) &#x2754; (EC)
