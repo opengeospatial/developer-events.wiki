@@ -153,10 +153,10 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 ### 1. Conformance page
 * **a) GET /conformance**
 * **b) Verify** that the server lists:
-       * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/deploy-replace-undeploy
-       * (at least) one of:
-         * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/ogcapppkg
-         * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/cwl
+  * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/deploy-replace-undeploy
+  * (at least) one of:
+    * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/ogcapppkg
+    * http://www.opengis.net/spec/ogcapi-processes-2/1.0/conf/cwl
 * **c) Take note** of the other processes conformance classes the server claims to support
 
 ---
