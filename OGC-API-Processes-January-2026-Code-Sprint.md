@@ -63,7 +63,7 @@ Date       | Time (EST)    | Time (CET)    | Day/ Activity   | Channel | Recordi
 2026-01-12 | | | **Day #1: Kick-Off** |
 || 07:00 - 08:00 | 13:00 - 14:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/) |[Recording](https://track.ctx.agora.ogc.org/c/eJw0zztu7CAUANDVmA6Ln_kUFK-ZbYzgwti8GIO4jKPZfaRI6U9zoNX6vsr8PEvykm_GOpJ84CaaRLLnRlshpOOMHH7TILZkldBG26TBxai4446FKOHlAileO61eKmiTnX1yITNIxuXGnF0US7mf7VPzNWkM8LWP9r4SNc4kZV6QEq338f9YaygnOf0xZ8dF_lvEYxGPgJgn0lusUAacecW2iEfbgYZeaB8NMmJGit87hZYyxT7KNemv2NsI9K_C9Fq7IsPHtY-GuCi2iauNeaxt7OT24icAAP__JZZWhQ)
 || 08:00 - 12:00 | 14:00 - 18:00 | Practical Work   |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
-|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/) |[Recording](https://track.ctx.agora.ogc.org/c/eJw8zz2u4yAUQOHVmO5a_BsXFNNkG9EFrh1mbIOAZOTdPynF28DR-WI5z_eVx_3MySthFrey5FEsYUmMvFisk5oLsbKX5xY1UaTonMZkNm5j3DSPigcetAgse7tao9S2oOOUnkIqCsopLYKcNE9Uj3KfdA0IGP_trbyvBMYEnYzTdoNVt3rOJ-aDHf41Ru2T-jPJxyQf2DuNDh85x9ziQXMvk3yUPQLWDLWVSL1Th_5_h794vbHdIC3Ekgh6bfkakPAGAQnzcUNombbvBXwbe2kIv9hlPqtmzYe5ttL7pLmRV2njNZe2s4-XPwEAAP__Oc1ijg)
 2026-01-13 | | | **Day #2** |
 || 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
 || 08:00 - 12:00 | 14:00 - 18:00 | Practical work   |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
