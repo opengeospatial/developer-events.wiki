@@ -59,6 +59,12 @@ Test                                                                | CubeWerx (
 |------|--------|--------|---
 | 1    | CW     | CR     | `/conf/deploy-replace-undeploy` not found
 
+# Test implementations 
+
+* CW - CubeWerx
+* CR - CRIM : see `tests/functional/code-sprint/test_server.py` under https://github.com/crim-ca/weaver/pull/870
+* EC - Ecere
+* GL - GeoLabs
 
 # Test outline
 
