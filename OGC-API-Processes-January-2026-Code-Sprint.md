@@ -48,7 +48,7 @@ For those participating in the code sprint, please list your server implementati
 |Ecere        | https://maps.gnosis.earth/ogcapi/
 |Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/apollo/api/console/?urls.primaryName=GEOPROCESSING#/Open%20API%20Processes (email for creds)
 |Hexagon      | https://demo-apollo.devdemo.hexagonppm.com/apollo/studio/index.html#/geoprocessing (email for creds)
-|GeoLabs      | https://ogcapip-cs2025.geolabs.fr/ogc-api/ or https://webui.ogcapip-cs2025.geolabs.fr/ 
+|GeoLabs      | https://ogcapip-cs2025.geolabs.fr/ogc-api/
 
 
 ## Client implementations
