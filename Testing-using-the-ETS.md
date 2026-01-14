@@ -6,7 +6,7 @@ Everybody is free to create an account. You can then use the Web interface to ex
 
 You can also use the REST interface like so:
 
-`curl -X GET 'https://geoprocessing.demo.52north.org/teamengine/rest/suites/ogcapi-processes-2.0/run?iut=https://maps.gnosis.earth/ogcapi&echoprocessid=echo&processtetlimit=3' -u user:password -H "Accept:application/zip" -o result.zip`
+`curl -X GET 'https://geoprocessing.demo.52north.org/teamengine/rest/suites/ogcapi-processes-2.0/run?iut=https://maps.gnosis.earth/ogcapi&echoprocessid=echo&processtetlimit=3' -u codesprint:3ureJKckVIb00dkcY7Tk -H "Accept:application/zip" -o result.zip`
 
 You can also check out the code from here: https://github.com/bpross-52n/ets-ogcapi-processes20
 
