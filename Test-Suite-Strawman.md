@@ -44,6 +44,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 2    | EC     | CR     | Missing `http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core` (note: v2)
 | 3    | CW     | CR     | OAS validation bypassed for now
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
+| 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
