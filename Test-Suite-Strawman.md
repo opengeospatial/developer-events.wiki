@@ -27,7 +27,7 @@ The value in parentheses after the icon indicates who executed the test.  The co
 Test                                              | CubeWerx (CW)         | CRIM (CR)                     | Ecere (EC)             | GeoLabs (GL)
 --------------------------------------------------|-----------------------|-------------------------------|------------------------|---------------------
 [1. Landing Page](#1-Landing-page)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ✅(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
-[2. Conformance Page](#2-conformance-page)        | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
+[2. Conformance Page](#2-conformance-page)        | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
@@ -39,20 +39,22 @@ Test                                              | CubeWerx (CW)         | CRIM
 
 | Test | Tested | Tester | Note
 |------|--------|--------|------
-| 1, 2 | GL     | CR     | Server does not repond in JSON as per `f` and `Accept`
+| 1    | GL     | CR     | Request `https://ogcapip-cs2025.geolabs.fr/ogc-api` returns 400 OWS error (missing `service`, `request` perameters), adding the trailing `/` returns 503 instead
+| 2    | GL     | CR     | `/conformance` JSON OK, but missing `http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core`
+| 2    | EC     | CR     | Missing `http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core` (note: v2)
 | 3    | CW     | CR     | OAS validation bypassed for now
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
 
-Test                                                                | CubeWerx (CW)         | CRIM (CR)                  | Ecere(EC)                   | GeoLabs (GL)
---------------------------------------------------------------------|-----------------------|----------------------------|-----------------------------|---------------------
-[1. Conformance Page](#1-conformance-page)                          | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) &#x1f6ab;(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
-[2. Deploy a Process](#2-deploy-a-process)                          | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) &#x1f6ab;(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[3. Retrieve AppPkg](#3-retrieve-apppkg)  | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) &#x1f6ab;(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[4. Replace a Process](#4-replace-a-process)                        | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) &#x1f6ab;(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[5. Delete a Process](#5-delete-a-process)                          | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) &#x1f6ab;(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+Test                                         | CubeWerx (CW)         | CRIM (CR)                     | Ecere(EC)              | GeoLabs (GL)
+---------------------------------------------|-----------------------|-------------------------------|------------------------|---------------------
+[1. Conformance Page](#1-conformance-page)   | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) 🚫(CR) ❔(GL) | ❔(CW) ✅(CR) ❔(EC)
+[2. Deploy a Process](#2-deploy-a-process)   | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) 🚫(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[3. Retrieve AppPkg](#3-retrieve-apppkg)     | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) 🚫(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[4. Replace a Process](#4-replace-a-process) | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) 🚫(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[5. Delete a Process](#5-delete-a-process)   | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) 🚫(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
 
