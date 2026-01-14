@@ -210,7 +210,7 @@ Content-Type` header appropriately (`application/ogcapppkg+json` for an OGC Appl
 ---
 
 ### 3. Retrieve AppPkg
-Retirehve the Application Package of the deployed process.
+Retrieve the Application Package of a deployed process.
 * **a) GET** `/processes` to identify a mutable processes deployed on the server
 * **b) GET** `/processes/{processId}/package` to retrieve the application package used to create the process.
 * **c) Verify** `/processes/{processId}/package` that the server responds with HTTP code 200 and that the `Content-Type` is set correctly for the package (i.e. OGC Application Package or CWL).
