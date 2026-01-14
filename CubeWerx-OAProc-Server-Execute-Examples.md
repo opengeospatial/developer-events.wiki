@@ -2,6 +2,8 @@
 
 The following OAProc execute examples use a small repository of EO imagery found [here](https://www.pvretano.com/repositories/tep_demo).
 
+⚠️ **WARNING:** Not all EO imagery will work with all processes listed on my server.  It depends on the BANDs the imagery has and the BANDs the process expects.
+
 ## The shell script
 The following shell script can be used to execute a process on the CubeWerx server.  The script takes two arguments, the identifier of the process to execute and the JSON-encoded execute request.  Other repo's (e.g. the SENTINEL archive) should work too.  The only caveat is that the EO product has to be unzipped.
 
@@ -16,9 +18,9 @@ fi
 ````
 
 # Ship Detection (dsi)
-----
-./execute dsi <file reference>
-
+````
+./execute dsi <name of file containing execute request>
+````
 ````
 {
   "inputs": {
@@ -30,8 +32,10 @@ fi
 }
 ````
 
-# Spectral Index (
-
+# Spectral Index (asi.RFDI)
+````
+./execute asi.RFDI <name of file containing the execute request>
+````
 ````
 {
   "inputs": {
