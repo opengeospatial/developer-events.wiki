@@ -62,7 +62,7 @@ Test                                                                | CubeWerx (
 
 # Test implementations 
 
-* CW - CubeWerx
+* CW - CubeWerx (see [here](https://github.com/opengeospatial/developer-events/wiki/CubeWerx-OAProc-Server-Execute-Examples))
 * CR - CRIM : see `tests/functional/code-sprint/test_server.py` under https://github.com/crim-ca/weaver/pull/870
 * EC - Ecere
 * GL - GeoLabs
