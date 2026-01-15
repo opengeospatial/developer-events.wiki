@@ -31,9 +31,10 @@ Test                                              | CubeWerx (CW)         | CRIM
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8d. Job Result](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❌(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
 
