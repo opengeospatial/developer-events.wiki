@@ -80,7 +80,7 @@ Date       | Time (EST)    | Time (CET)    | Day/ Activity   | Channel | Recordi
 2026-01-14 | | | **Day #3** |
 || 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)|[Recording](https://track.ctx.agora.ogc.org/c/eJw8zzGSrCAQANDTaNaWgAoEBD-Za0xh0zr8VWBpnClvv1Ub7AFe8DCf55Viu58xOCVmbWwfnBd61aEnJ_RilFVCm_7lRomb2DYkPY1oyJDQQYltXkecjJVTH91iF21s8GrDQE8hFaE1ixgtddMYqBz5Pik1WD1-7TVfKcCCxswYrF5h_4RvM5w-Hv3hXq0V7tS_Tj46-fDM1BjecsBY8aCBcycfeUfwJUKpGYmZGPizw3-fLl9vkAtgDgRcakwNgr9BATefAlwFfu2eq4e_pB7OMvXVrUOpmbmbxlmmXNtryHXv307-BAAA__9jTGA4)
 || 08:00 - 12:00 | 14:00 - 18:00 | Practical work   |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
-|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
+|| 12:00 - 13:00 | 18:00 - 19:00 | Daily Brief Back |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)|[Recording](https://track.ctx.agora.ogc.org/c/eJw8z0GSqyAQgOHTyK4tbQjIgsXb5BqpBjqGNyoUYGa8_VRlMRf46_9C3vfzSP16pOjkfDOLFdHRbLyJgt1s9KKkRWPEy1mLk6eFlUJkZtQ6Wh_sEuVMhkIUyWmrFxk5MC1WPmaU7O0kUZrnoKbIZcvXzkcHT-Frrfk8IphnMEHbaG_w43XX405pE5t79V7aIP8NeB_wTq1xb_DGMaQaNh5bHvCe1wBUEpSaA7fGDdr3Cv_pOKlegBpCjgyt1HR0iHSBhEhpu8DXxM_PBXwaa64Ef1g17kWJ6vxYam5tUNMNj1z7a8x1FW-HvwEAAP__YM1i4A)
 2026-01-15 | | | **Day #4: Final Day** |
 || 07:00 - 08:00 | 13:00 - 14:00 | Stand-up         |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
 || 08:00 - 12:00 | 14:00 - 18:00 | Practical work   |[OAProc Agora Events](https://agora.ogc.org/c/events-ogc-api-processes/)
