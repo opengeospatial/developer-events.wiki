@@ -163,14 +163,42 @@ If you are coming to an OGC Code Sprint for the first time, you may be a little 
 
 On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
 
-27<sup>th</sup> of January, 10:10 - 10:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133
+27<sup>th</sup> of January, 10:10 - 10:20 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133
 
 If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 27th), that does not conflict with any of the [scheduled events](#schedule).
+
+### Metadata management, publishing and discovery using OGC API - Records
+
+This tutorial will cover how to create, publish and discover data which is catalogued with the OGC API - Records standard, using pygeometa, pygeoapi, pycsw, and the QGIS desktop application. At the end of the tutorial, you should be able to add your own OGC API - Records endpoints to discover and search for data. To follow the tutorial you need the latest versions of pygeometa, pygeoapi, and QGIS (no plugins needed).
+
+![image](https://user-images.githubusercontent.com/910430/155987583-a560d570-d893-429c-8d15-75cec0ff88f5.png)
+
+Technologies: QGIS, pygeoapi, pycsw, pygeometa
+
+Requirements: A basic understanding of OGC APIs and OGC Web services (OWS) is recommended.
+
+Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
+
+**Proposed schedule:** [27<sup>th</sup> of January, 10:30 - 11:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### Introduction to Coverages and Datacubes
+
+This tutorial will outline the ISO/OGC coverage standards, in particular:
+- ISO 19123-1 aka OGC AT6.1
+- ISO 19123-2 aka OGC Coverage Implementation Schema
+
+Technologies: 
+
+Requirements: None
+
+Stream leader: [Peter Bauman]()
+
+**Proposed schedule:** [27<sup>th</sup> of January, 11:30 - 12:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### Sample Tutorial
 
 Sample text here.
 
-**Stream leader:** Sample Stream Leader
+Stream leader: Sample Stream Leader
 
-**Proposed schedule:** 27<sup>th</sup> of January, 10:40 - 11:20 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+**Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
