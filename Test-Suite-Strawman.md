@@ -28,7 +28,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 --------------------------------------------------|-----------------------|-------------------------------|------------------------|---------------------
 [1. Landing Page](#1-Landing-page)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ✅(CR) ❔(GL) | ❔(CW) ✅(CR) ❔(EC)
 [2. Conformance Page](#2-conformance-page)        | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
-[3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
@@ -42,6 +42,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 1    | GL     | CR     | Request `https://ogcapip-cs2025.geolabs.fr/ogc-api` returns 400 OWS error (missing `service`, `request` perameters), adding the trailing `/` returns 503 instead
 | 2    | GL     | CR     | `/conformance` JSON OK, but missing `http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core`
 | 2    | EC     | CR     | Missing `http://www.opengis.net/spec/ogcapi-processes-1/2.0/conf/core` (note: v2)
+| 3    | EC     | CR     | Missing `/conf/oas`, `/conf/oas30` or `/conf/oas31`
 | 3    | CW     | CR     | OAS validation bypassed for now
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
 | 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
