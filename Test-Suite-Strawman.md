@@ -31,9 +31,9 @@ Test                                              | CubeWerx (CW)         | CRIM
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | ❔(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❔(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
 
@@ -45,6 +45,8 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 3    | CW     | CR     | OAS validation bypassed for now
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
 | 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
+| 6    | CR     | CR     | OGC API - Processes working, debugging server proxy error
+
 
 ## [OGC API - Processes - Part 2: Deploy, Replace, Undeploy](https://docs.ogc.org/DRAFTS/20-044.html)
 
