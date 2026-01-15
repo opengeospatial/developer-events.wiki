@@ -26,7 +26,7 @@ The value in parentheses after the icon indicates who executed the test.  The co
 
 Test                                              | CubeWerx (CW)         | CRIM (CR)                     | Ecere (EC)             | GeoLabs (GL)
 --------------------------------------------------|-----------------------|-------------------------------|------------------------|---------------------
-[1. Landing Page](#1-Landing-page)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ✅(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
+[1. Landing Page](#1-Landing-page)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ✅(CR) ❔(GL) | ❔(CW) ✅(CR) ❔(EC)
 [2. Conformance Page](#2-conformance-page)        | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❌(CR) ❔(EC)
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
