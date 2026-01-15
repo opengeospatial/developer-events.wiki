@@ -34,6 +34,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 [6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8d. Job Result](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❌(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
 
