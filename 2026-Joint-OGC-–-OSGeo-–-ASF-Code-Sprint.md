@@ -31,7 +31,7 @@ This sprint will cover [several OGC approved and candidate standards](#which-ogc
 
 For a glance at the topics of previous Joint OGC ASF OSGeo Code Sprints, please read the following engineering reports and Issue:
 
-* 2023 code sprint, https://github.com/opengeospatial/developer-events/issues/127
+* 2024 code sprint, https://github.com/opengeospatial/developer-events/issues/127
 * 2023 code sprint, https://docs.ogc.org/per/23-025.html
 * 2022 code sprint, https://docs.ogc.org/per/22-004.html
 * 2021 code sprint, https://docs.ogc.org/per/21-008.html
