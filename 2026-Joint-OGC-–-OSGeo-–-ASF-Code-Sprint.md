@@ -29,7 +29,7 @@
 
 This sprint will cover [several OGC approved and candidate standards](#which-ogc-standards-working-groups-are-going-to-participate). Several [OSGeo](#which-osgeo-projects-are-going-to-participate) and [Apache](#which-apache-projects-are-going-to-participate) projects will participate. If you are new to Code Sprints, please check the [mentor streams below](#mentor-streams).
 
-For a glance at the topics of previous Joint OGC ASF OSGeo Code Sprints, please read the following engineering reports and Issue:
+For a glance at the topics of previous Joint OGC ASF OSGeo Code Sprints, please read the following engineering reports and GitHub issue:
 
 * 2024 code sprint, https://github.com/opengeospatial/developer-events/issues/127
 * 2023 code sprint, https://docs.ogc.org/per/23-025.html
