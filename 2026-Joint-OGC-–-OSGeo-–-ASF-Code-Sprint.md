@@ -117,6 +117,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
 * [OGC API - Publish-Subscribe Workflow](https://github.com/opengeospatial/pubsub)
+* [OGC Coverages](https://myogc.org/go/coveragesDWG)
 
 ## Which OSGeo projects are going to participate?
 
@@ -124,6 +125,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [pycsw](https://pycsw.org)
 * [OWSLib](https://geopython.github.io/OWSLib)
 * [pygeometa](https://geopython.github.io/pygeometa)
+* [rasdaman](http://rasdaman.org)
 
 ## Which Apache projects are going to participate?
 
