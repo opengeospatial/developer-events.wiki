@@ -185,15 +185,15 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 ### Introduction to Coverages and Datacubes
 
-This tutorial will outline the ISO/OGC coverage standards, in particular:
-- ISO 19123-1 aka OGC AT6.1
-- ISO 19123-2 aka OGC Coverage Implementation Schema
+Coverages in standardization represent data that very in space and time. Most prominent are geo datacubes which unify regular and irregular gridded data, such as 1-D timeseries, 2-D imagery and DEMs, 3-D x/y/t timeseries and x/y/z geophysical data, 4-D x/y/z/t metocean data, and many more. The data and processing model of coverages/datacubes is defined in ISO 19123-x / OGC AT6.x. In 2026, a backwards-compatible update of ISO 19123-2 Coverage Implementation Schema (CIS) has been adopted by ISO and will now be brought back into OGC.
 
-Technologies: 
+In this tutorial, the spec editor will introduce to coverage concepts, structure, and applications in XML and JSON also making use of the ISO/OGC geo datacube query language, WCPS. Hence, no coding background is required. Many of the live demos shown can be recapitulated by the audience. Questions and discussion are very welcome.
 
-Requirements: None
+Technologies: rasdaman distributed datacube engine
 
-Stream leader: [Peter Bauman]()
+Requirements: Basic understanding of raster wrangling
+
+Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Proposed schedule:** [27<sup>th</sup> of January, 11:30 - 12:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
