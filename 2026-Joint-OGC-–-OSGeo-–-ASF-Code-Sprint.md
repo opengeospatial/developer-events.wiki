@@ -71,7 +71,7 @@ Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
 2026-01-22 || **Day #0 (pre-event): Welcome Webinar**
 | | 07:00 - 07:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 07:10 - 07:20 | Overview and Sprint Goals for participating OGC standards working groups - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 07:10 - 07:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:30 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:30 - 07:40 | Overview and Sprint Goals for participating OSGeo projects - Angelos Tzotsos | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:40 - 07:55 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard - Joe Stufflebeam| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
