@@ -8,11 +8,12 @@ Test | CubeWerx (CW) | CRIM (CR) | Ecere (EC) | GeoLabs (GL)
 
 
 # Legend:
-* ✅ &#x2705; :white_check_mark: (XX) - test passed
-* ❌ &#x274c; :x: (XX) - test failed
-* 🚫 &#x1f6ab; :no_entry_sign: (XX) - capability not implemented by server
-* ❔ &#x2754; :grey_question: (XX) - not yet tested
-* 🚧 &#128679; :construction: (XX) - test under implementation
+* ✅ - test passed
+* ❌ - test failed
+* 🚫 - capability not implemented by server
+* ❔ - not yet tested
+* 🚧 - test under implementation
+* ⚠️ - test mostly working except a condition/case (see detail in sub-table)
 
 
 The value in parentheses after the icon indicates who executed the test.  The codes are:
@@ -31,10 +32,10 @@ Test                                              | CubeWerx (CW)         | CRIM
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[6. Process Execution](#6-process-execution)      | ❔(CR) ❔(EC) ❔(GL) | ❌(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[7. Job Status](#7-job-status)                    | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[8. Job Results](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[8d. Job Result](#8-job-results)                  | ❔(CR) ❔(EC) ❔(GL) | 🚧(CR) ❌(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[6. Process Execution](#6-process-execution)      | ⚠️(CR) ❔(EC) ❔(GL) | ❌(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[7. Job Status](#7-job-status)                    | ✅(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8. Job Results](#8-job-results)                  | ⚠️(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8d. Job Result](#8-job-results)                  | ✅(CR) ❔(EC) ❔(GL) | ❌(CR) ❌(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
 
@@ -46,6 +47,8 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 3    | EC     | CR     | Missing `../2.0/conf/oas`, `../2.0/conf/oas30` or `../2.0/conf/oas31`
 | 3    | CW     | CR     | OAS validation bypassed for now
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
+| 6    | CW     | CR     | Sample proceses only support `jobControlOptions:[async-execute]`, cannot test sync case
+| 8    | CW     | CR     | Impossible to request `results.yaml` structure for single-output process
 | 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
 | 6    | CR     | CR     | OGC API - Processes working, debugging server proxy error
 
