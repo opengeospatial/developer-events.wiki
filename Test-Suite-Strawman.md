@@ -49,7 +49,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 4    | CW     | CR     | No `http://www.opengis.net/def/profile/OGC/0/ogc-process-description` profile
 | 6    | CW     | CR     | Sample proceses only support `jobControlOptions:[async-execute]`, cannot test sync case
 | 8    | CW     | CR     | Impossible to request `results.yaml` structure for single-output process
-| 5    | CR     | CW     | ~Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.~ <br> ✅ Applied & deployed (https://github.com/crim-ca/weaver/pull/870/commits/07672b0ff8952ee350830c9c98cfdbb1e56ba1ee)
+| 5    | CR     | CW     | ~Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.~ <br> ✅ Applied & deployed ([crim-ca/weaver#870 (07672b0f)](https://github.com/crim-ca/weaver/pull/870/commits/07672b0ff8952ee350830c9c98cfdbb1e56ba1ee))
 | 6    | CR     | CR     | OGC API - Processes working, debugging server proxy error
 | 8    | CR     | CR     | Edge cases with/without `outputs` vs `results.yaml` structure with/without results profile for single-output process
 | 8d   | CR     | CR     | Known case. `/results/{outputID}` not yet deployed.
