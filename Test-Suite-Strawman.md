@@ -51,7 +51,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 8    | CW     | CR     | Impossible to request `results.yaml` structure for single-output process
 | 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
 | 6    | CR     | CR     | OGC API - Processes working, debugging server proxy error
-| 8    | CR     | CR     | Known case. `/results/{outputID}` not yet deployed.
+| 8d   | CR     | CR     | Known case. `/results/{outputID}` not yet deployed.
 
 
 
