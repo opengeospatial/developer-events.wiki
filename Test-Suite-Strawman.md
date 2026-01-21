@@ -32,9 +32,9 @@ Test                                              | CubeWerx (CW)         | CRIM
 [3. API Definition](#3-api-definition)            | 🚫(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❌(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [4. Process List](#4-process-list)                | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [5. Process Description](#5-process-description)  | ❌(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[6. Process Execution](#6-process-execution)      | ⚠️(CR) ❔(EC) ❔(GL) | ❌(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[7. Job Status](#7-job-status)                    | ✅(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
-[8. Job Results](#8-job-results)                  | ⚠️(CR) ❔(EC) ❔(GL) | 🚧(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[6. Process Execution](#6-process-execution)      | ⚠️(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[7. Job Status](#7-job-status)                    | ✅(CR) ❔(EC) ❔(GL) | ✅(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
+[8. Job Results](#8-job-results)                  | ⚠️(CR) ❔(EC) ❔(GL) | ⚠️(CR) ✅(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 [8d. Job Result](#8-job-results)                  | ✅(CR) ❔(EC) ❔(GL) | ❌(CR) ❌(CW) ❔(EC) ❔(GL) | ❔(CW) ❔(CR) ❔(GL) | ❔(CW) ❔(CR) ❔(EC)
 
 #### Notes
@@ -51,6 +51,7 @@ Test                                              | CubeWerx (CW)         | CRIM
 | 8    | CW     | CR     | Impossible to request `results.yaml` structure for single-output process
 | 5    | CR     | CW     | Not an error but I noticed that getting a process list uses a `Link` header to indicate the profile but getting the description of a specific process uses `Content-Profile` header.
 | 6    | CR     | CR     | OGC API - Processes working, debugging server proxy error
+| 8    | CR     | CR     | Edge cases with/without `outputs` vs `results.yaml` structure with/without results profile for single-output process
 | 8d   | CR     | CR     | Known case. `/results/{outputID}` not yet deployed.
 
 
