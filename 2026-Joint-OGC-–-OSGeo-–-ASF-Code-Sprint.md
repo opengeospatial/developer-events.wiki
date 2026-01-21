@@ -117,7 +117,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
 * [OGC API - Publish-Subscribe Workflow](https://github.com/opengeospatial/pubsub)
-* [OGC Coverages](https://myogc.org/go/coveragesDWG)
+* [OGC Coverages](https://myogc.org/go/coveragesDWG) with Coverage Implementation Schema (CIS) and WCPS
 * [Training Data Markup Language for AI](https://docs.ogc.org/is/24-006r1/24-006r1.html)
 
 ## Which OSGeo projects are going to participate?
@@ -193,6 +193,8 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 "Coverages" in standardization represent data that vary in space and time. Most prominent are geo datacubes which unify regular and irregular gridded data, such as 1-D timeseries, 2-D imagery and DEMs, 3-D x/y/t timeseries and x/y/z geophysical data, 4-D x/y/z/t metocean data, and many more. The data and processing model of coverages/datacubes is defined in ISO 19123-x / OGC AT6.x. In 2026, a backwards-compatible update ![alt](url)of ISO 19123-2 Coverage Implementation Schema (CIS) has been adopted by ISO and will now be brought back into OGC.
 
 In this tutorial, the spec editor will introduce to coverage concepts, structure, and applications in XML and JSON also making use of the ISO/OGC geo datacube query language, WCPS. Hence, no coding background is required. Many of the live demos shown can be recapitulated by the audience. Questions and discussion are very welcome.
+
+Demos will make use of the [EarthLook demo set](https://earthlook.org),  the [Cube4EnvSec aviation weather demo](https://cube4envsec.org/aviation-dashboard/), and more.
 
 Technologies: rasdaman distributed datacube engine
 
