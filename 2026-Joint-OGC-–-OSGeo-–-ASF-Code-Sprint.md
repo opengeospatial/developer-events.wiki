@@ -118,7 +118,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 * [OGC API - Records](https://github.com/opengeospatial/ogcapi-records)
 * [OGC API - Publish-Subscribe Workflow](https://github.com/opengeospatial/pubsub)
-* [OGC Coverages](https://myogc.org/go/coveragesDWG) with Coverage Implementation Schema (CIS) and WCPS
+* [OGC Coverages](https://myogc.org/go/coveragesDWG) with Coverage Implementation Schema (CIS) and [WCPS](https://earthserver.global/wcs#wcps)
 * [Training Data Markup Language for AI](https://docs.ogc.org/is/24-006r1/24-006r1.html)
 
 ## Which OSGeo projects are going to participate?
