@@ -213,6 +213,14 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Sprint availability:** on discord channel #coverages, for 1h on each day: Jan 27 11:30-12:30 (intro talk); Jan 28, 09:00-10:00; Jan 29, 09:00-10:00 (after that, it is night in Europe :) ). Otherwise, reach out to [Peter Baumann](https://github.com/pebau) by mail - he will respond as soon as he is up in the morning.
 
+### OGC API - Connected Systems
+
+More information here soon!
+
+Stream leader:
+
+**Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
 ### OGC API Processes with ZOO-Project
 
 This hands-on tutorial introduces the OGC API - Processes standard for geospatial web processing, using the open-source ZOO-Project platform. Participants will learn to deploy and manage standardized web processes through practical exercises covering: ZOO-Project setup, process creation using Python or other languages, service chaining, and integration with geospatial workflows. Designed for developers and geospatial professionals, the session emphasizes Earth Observation applications and demonstrates how to build interoperable web processing services compliant with modern OGC standards. Attendees will gain skills in exposing analytical tools as RESTful APIs and orchestrating distributed geospatial processes.
@@ -225,11 +233,3 @@ Prerequisites:
 Stream leader: Gérald Fenoy
 
 **Proposed schedule:** 27th of January, 15:00 - 15:45 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
-
-### Sample Tutorial
-
-Sample text here.
-
-Stream leader: Sample Stream Leader
-
-**Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
