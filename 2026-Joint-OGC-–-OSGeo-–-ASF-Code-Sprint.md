@@ -137,7 +137,6 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 ## Which other Geospatial FOSS projects are going to participate?
 
-* [ldproxy](https://docs.ldproxy.net/)
 * [GStreamer](https://gstreamer.freedesktop.org/)
 * [libheif](https://github.com/strukturag/libheif)
 
