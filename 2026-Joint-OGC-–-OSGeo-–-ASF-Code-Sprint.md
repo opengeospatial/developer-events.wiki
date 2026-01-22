@@ -211,7 +211,7 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Proposed schedule:** [27<sup>th</sup> of January, 11:30 - 12:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
-**Sprint availability:** on discord channel #coverages, for 1h on each day: Jan 27 10:00-11:00; Jan 28, 09:00-10:00; Jan 29, 09:00-10:00 (after that, it is night in Europe :) ). Otherwise, reach out to [Peter Baumann](https://github.com/pebau) by mail - he will respond as soon as he is up in the morning.
+**Sprint availability:** on discord channel #coverages, for 1h on each day: Jan 27 11:30-12:30 (intro talk); Jan 28, 09:00-10:00; Jan 29, 09:00-10:00 (after that, it is night in Europe :) ). Otherwise, reach out to [Peter Baumann](https://github.com/pebau) by mail - he will respond as soon as he is up in the morning.
 
 ### OGC API Processes with ZOO-Project
 
