@@ -204,6 +204,19 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Proposed schedule:** [27<sup>th</sup> of January, 11:30 - 12:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+### OGC API Processes with ZOO-Project
+
+This hands-on tutorial introduces the OGC API - Processes standard for geospatial web processing, using the open-source ZOO-Project platform. Participants will learn to deploy and manage standardized web processes through practical exercises covering: ZOO-Project setup, process creation using Python or other languages, service chaining, and integration with geospatial workflows. Designed for developers and geospatial professionals, the session emphasizes Earth Observation applications and demonstrates how to build interoperable web processing services compliant with modern OGC standards. Attendees will gain skills in exposing analytical tools as RESTful APIs and orchestrating distributed geospatial processes.
+
+Prerequisites:
+* Docker (Docker Desktop required for Apple silicon)
+* minikube (not required for Apple silicon)
+* skaffold
+
+Stream leader: Gérald Fenoy
+
+**Proposed schedule:** 27th of January, 15:00 - 15:45 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+
 ### Sample Tutorial
 
 Sample text here.
