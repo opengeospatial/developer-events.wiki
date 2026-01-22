@@ -158,7 +158,14 @@ In this section, projects and working groups have the chance to do a five minute
 
 [![Video](https://img.youtube.com/vi/bFOj7U44CpU/0.jpg)](https://www.youtube.com/embed/bFOj7U44CpU?si=FJfYgJOxcNpYeI9u)
 
+### OGC/ISO Coverage / Datacube Standardsin a GEOINT Context
+
+[![Video](https://img.youtube.com/vi/S36b4A60BMQ/0.jpg)](https://youtu.be/S36b4A60BMQ)
+
+### Sample Pitch
+
 Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4nmjBqEU)
+
 
 ## Mentor streams
 
