@@ -69,7 +69,7 @@ This is the schedule for the main track. For the mentor stream, please check the
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
-2026-01-22 || **Day #0 (pre-event): Welcome Webinar**
+2026-01-22 || **Day #0 (pre-event): Welcome Webinar [audio recording](https://portal.ogc.org/files/?artifact_id=112170)**
 | | 07:00 - 07:10 | Welcome remarks - Joana Simoes | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:10 - 07:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:20 - 07:30 | Overview and Sprint Goals for Apache projects - Martin Desruisseaux | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
