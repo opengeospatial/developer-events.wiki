@@ -205,7 +205,7 @@ Demos will make use of the [EarthLook demo set](https://earthlook.org),  the [Cu
 
 Technologies: rasdaman distributed datacube engine
 
-Requirements: Basic understanding of raster wrangling
+Requirements: Basic understanding of geo raster wrangling
 
 Stream leader: [Peter Baumann](https://github.com/pebau)
 
