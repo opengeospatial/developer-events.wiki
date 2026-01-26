@@ -147,6 +147,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * [OWSLib](https://geopython.github.io/OWSLib)
 * [pygeometa](https://geopython.github.io/pygeometa)
 * [rasdaman](http://rasdaman.org)
+* [GeoNetwork](https://geonetwork-opensource.org/)
 
 ## Which Apache projects are going to participate?
 
@@ -224,7 +225,7 @@ Demos will make use of the [EarthLook demo set](https://earthlook.org),  the [Cu
 
 Technologies: rasdaman distributed datacube engine
 
-Requirements: Basic understanding of raster wrangling
+Requirements: Basic understanding of geo raster wrangling
 
 Stream leader: [Peter Baumann](https://github.com/pebau)
 
