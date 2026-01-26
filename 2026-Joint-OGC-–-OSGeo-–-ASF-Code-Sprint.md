@@ -58,6 +58,8 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
+At this sprint, all the online meetings will take place on teams. See the details [here](#microsoft-teams-meeting-details). The discussions will still take place on the discord text channels.
+
 ## Travel Info
 
 Participants can [apply](https://forms.zohopublic.com/ogcportal/form/ApplicationforTravelSupportFundingfortheJanuary27t/formperma/1nqCxq20hghPb5fGjVpmPbBGSrav4WqYrSinDbXv3lk) for funding to offset their travel costs. 
@@ -77,30 +79,47 @@ Date |Time | Day/ Activity | Discord channel
 | | 07:40 - 07:55 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard - Joe Stufflebeam| V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 | | 07:55 - 08:00 | Q&A | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
 2026-01-27 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome session | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:00 - 12:30 | Practical Work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Welcome session | V::📣 [teams](#microsoft-teams-meeting-details)
+| | 10:00 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 16:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 16:00 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:30 - 16:00 | Practical work |
+| | 16:00 - 17:00 | Daily Brief Back | V::📣 [teams](#microsoft-teams-meeting-details)
 2026-01-28 || **Day #2**
-| | 00:00 - 08:00 | DQ4IPT Breakout [online only] | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 00:00 - 08:00 | DQ4IPT Breakout [online only] | V::📣 [teams](#microsoft-teams-meeting-details)
+| | 09:00 - 10:00 | Practical work |
+| | 10:00 - 10:30 | Stand-up | V::📣 [teams](#microsoft-teams-meeting-details)
+| | 10:30 - 12:30 | Practical work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 16:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 16:00 - 17:00 | Daily Brief Back | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
+| | 13:30 - 16:00 | Practical work |
+| | 16:00 - 17:00 | Daily Brief Back | V::📣 [teams](#microsoft-teams-meeting-details)
 2026-01-29 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 10:00 - 10:30 | Stand-up | V:🏛 [#Main Stage](https://discord.gg/3pezeR98Ks)
-| | 10:30 - 12:30 | Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
+| | 09:00 - 10:00 | Practical work |
+| | 10:00 - 10:30 | Stand-up | V::📣 [teams](#microsoft-teams-meeting-details)
+| | 10:30 - 12:30 | Practical work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 15:00 |  Practical work | V:👥 [#Breakout Room](https://discord.gg/kZADQ9VNEN)
-| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTEyMmE4MTItZjY5OS00OWRkLTg2MTktYjY2NDZhMGU2ODY3%40thread.v2/0?context=%7b%22Tid%22%3a%22abc4d56a-07db-4bb6-b8ba-7ef58e2eceef%22%2c%22Oid%22%3a%22bc4d712e-3c6c-4eab-960b-b2dbbc334ace%22%7d)
+| | 13:30 - 15:00 |  Practical work |
+| | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [teams](#microsoft-teams-meeting-details)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
 `| | 11:00 - 12:00 | pygeoapi meeting | [#Jitsi Room]()`
+
+### Microsoft Teams Meeting Details
+
+#### [**Click here to join the meeting**](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjBmZTVhMGEtYTY2Ny00NjE0LTg2Y2ItNmNjMGRkMjYxNDcx%40thread.v2/0?context=%7b%22Tid%22%3a%220693b5ba-4b18-4d7b-9341-f32f400a5494%22%2c%22Oid%22%3a%22094fbb5a-c79e-4915-b0c3-18577df88939%22%7d)
+
+**Meeting ID:** `253 284 970 454`
+**Passcode:** `Hi2xa6on`
+
+---
+
+#### **Dial in by phone**
+**Phone Number:** [+1 202-640-1187](tel:+12026401187,,859873677#) (Washington, D.C.)
+**Phone Conference ID:** `859 873 677#`
+
+[Find a local number](https://dialin.teams.microsoft.com/4c997179-2249-4e53-b877-e71d83c10c7a?id=859873677) | [Reset dial-in PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing)
+
+---
 
 ### Initiative Manager
 
@@ -169,11 +188,11 @@ Sample pitch on [youtube](https://www.youtube.com/embed/vlpU1a4P--I?si=BrH03vmS4
 
 ## Mentor streams
 
-If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the Discord server, you will find a section called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials at the V:👥 [#Mentor Room]. 
+If you are coming to an OGC Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the Discord server, you will find a section called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials at the V::📣 [teams meeting](#microsoft-teams-meeting-details) 
 
 ###  Mentor Stream Onboarding Session
 
-On the first day of the code sprint, there will be a mentor stream onboarding session at the [V:🎙 Mentor Room](https://discord.gg/sCd59VufXS).
+On the first day of the code sprint, there will be a mentor stream onboarding session at the V::📣 [teams meeting](#microsoft-teams-meeting-details).
 
 27<sup>th</sup> of January, 10:10 - 10:20 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133
 
