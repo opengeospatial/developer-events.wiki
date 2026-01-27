@@ -241,7 +241,7 @@ Technologies: python
 
 Stream leader: Robin White
 
-**Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
+**Proposed schedule:** 27th of January, 13:45 - 14:15 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
 ### Introduction to HEIF
 
