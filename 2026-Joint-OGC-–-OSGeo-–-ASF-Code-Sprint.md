@@ -235,7 +235,7 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 ### Accessing OGC API - Connected Systems
 
-This presentation will introduce OSH Connect, a OGC API - Connected Systems client.
+This presentation will introduce [OSH Connect](https://docs.opensensorhub.org/docs/osh-connect/introduction), a family of client application libraries intended to provide a simple and straightforward way to interact with OpenSensorHub nodes via the OGC API - Connected Systems interface.
 
 Technologies: python
 
