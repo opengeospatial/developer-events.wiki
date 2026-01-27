@@ -233,11 +233,13 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Sprint availability:** on discord channel #coverages, for 1h on each day: Jan 27 11:30-12:30 (intro talk); Jan 28, 09:00-10:00; Jan 29, 09:00-10:00 (after that, it is night in Europe :) ). Otherwise, reach out to [Peter Baumann](https://github.com/pebau) by mail - he will respond as soon as he is up in the morning.
 
-### OGC API - Connected Systems
+### Accessing OGC API - Connected Systems
 
-An introduction to OGC API - Connected Systems through the OpenSensorHub.
+This presentation will introduce OSH Connect, a OGC API - Connected Systems client.
 
-Stream leader: GeoRobotix
+Technologies: python
+
+Stream leader: Robin White
 
 **Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
