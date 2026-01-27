@@ -235,21 +235,21 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 ### OGC API - Connected Systems
 
-More information here soon!
+An introduction to OGC API - Connected Systems through the OpenSensorHub.
 
-Stream leader:
+Stream leader: GeoRobotix
 
 **Proposed schedule:** 27th of January, 13:45 - 14:30 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
 
-### OGC API Processes with ZOO-Project
+### Introduction to HEIF
 
-This hands-on tutorial introduces the OGC API - Processes standard for geospatial web processing, using the open-source ZOO-Project platform. Participants will learn to deploy and manage standardized web processes through practical exercises covering: ZOO-Project setup, process creation using Python or other languages, service chaining, and integration with geospatial workflows. Designed for developers and geospatial professionals, the session emphasizes Earth Observation applications and demonstrates how to build interoperable web processing services compliant with modern OGC standards. Attendees will gain skills in exposing analytical tools as RESTful APIs and orchestrating distributed geospatial processes.
+This tutorial will cover the following sections:
 
-Prerequisites:
-* Docker (Docker Desktop required for Apple silicon)
-* minikube (not required for Apple silicon)
-* skaffold
+* High level introduction of what can be done with HEIF.
+* Selected deep dive into the structure of the file.
+* Some examples.
+* Introduction on how to use the LibHeif API.
 
-Stream leader: Gérald Fenoy
+Stream leader: Joan Maso and Dirk Farin
 
 **Proposed schedule:** 27th of January, 15:00 - 15:45 GMT-7 - https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=1&year=2026&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&p7=133&iv=0
