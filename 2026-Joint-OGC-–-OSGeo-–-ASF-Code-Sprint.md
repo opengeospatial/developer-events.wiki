@@ -94,7 +94,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 13:30 - 16:00 | Practical work |
 | | 16:00 - 17:00 | Daily Brief Back | V::📣 [teams](#microsoft-teams-meeting-details)
 2026-01-29 || **Day #3: Final Day**
-| | 09:00 - 10:00 | Breakout: Handling big images [online only] | V::📣 [teams](#microsoft-teams-meeting-details)
+| | 09:00 - 10:00 | Breakout: Handling big images | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 09:00 - 10:00 | Practical work |
 | | 10:00 - 10:30 | Stand-up | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 10:30 - 12:30 | Practical work |
