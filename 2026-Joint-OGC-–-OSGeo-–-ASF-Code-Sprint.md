@@ -217,13 +217,13 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 <img src="https://peter-baumann.org/Images/coverage-kaleidoscope.png" border="none" align="right" height="150px"/>
 
-"Coverages" in standardization represent data that vary in space and time ([short intro](https://youtu.be/S36b4A60BMQ)). Most prominent are geo datacubes which unify regular and irregular gridded data, such as 1-D timeseries, 2-D imagery and DEMs, 3-D x/y/t timeseries and x/y/z geophysical data, 4-D x/y/z/t metocean data, and many more. The data and processing model of coverages/datacubes is defined in ISO 19123-x / OGC AT6.x. In 2026, a backwards-compatible update ![alt](url)of ISO 19123-2 Coverage Implementation Schema (CIS) has been adopted by ISO and will now be brought back into OGC.
+"Coverages" in standardization represent data that vary in space and time ([6min intro video](https://youtu.be/S36b4A60BMQ)). Most prominent are geo datacubes which unify regular and irregular gridded data, such as 1-D timeseries, 2-D imagery and DEMs, 3-D x/y/t timeseries and x/y/z geophysical data, 4-D x/y/z/t metocean data, and many more. The data and processing model of coverages/datacubes is defined in ISO 19123-x / OGC AT6.x. In 2026, a backwards-compatible update ![alt](url)of ISO 19123-2 Coverage Implementation Schema (CIS) has been adopted by ISO and will now be brought back into OGC.
 
 In this tutorial, the spec editor will introduce to coverage concepts, structure, and applications in XML and JSON also making use of the ISO/OGC geo datacube query language, WCPS. Hence, no coding background is required. Many of the live demos shown can be recapitulated by the audience. Questions and discussion are very welcome.
 
 Demos will make use of the [EarthLook demo set](https://earthlook.org),  the [Cube4EnvSec aviation weather demo](https://cube4envsec.org/aviation-dashboard/), and more.
 
-Technologies: rasdaman distributed datacube engine
+Technologies: rasdaman distributed datacube engine (OSGeo community project, OGC WCS reference implementation, EU INSPIRE Good Practice) 
 
 Requirements: Basic understanding of geo raster wrangling
 
@@ -231,7 +231,7 @@ Stream leader: [Peter Baumann](https://github.com/pebau)
 
 **Proposed schedule:** [27<sup>th</sup> of January, 11:30 - 12:15 GMT-7](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
-**Sprint availability:** on discord channel #coverages, for 1h on each day: Jan 27 11:30-12:30 (intro talk); Jan 28, 09:00-10:00; Jan 29, 09:00-10:00 (after that, it is night in Europe :) ). Otherwise, reach out to [Peter Baumann](https://github.com/pebau) by mail - he will respond as soon as he is up in the morning.
+**Sprint availability:** reach out to [Peter Baumann](https://github.com/pebau) by mail baumann@rasdaman.com - he will respond as soon as he is up in the morning (CET = UTC+1).
 
 ### Accessing OGC API - Connected Systems
 
