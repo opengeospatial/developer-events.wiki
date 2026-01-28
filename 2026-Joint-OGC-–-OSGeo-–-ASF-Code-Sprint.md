@@ -221,7 +221,8 @@ Stream leader: [Tom Kralidis](https://github.com/tomkralidis)
 
 In this tutorial, the spec editor will introduce to coverage concepts, structure, and applications in XML and JSON also making use of the ISO/OGC geo datacube query language, WCPS. Hence, no coding background is required. Many of the live demos shown can be recapitulated by the audience. Questions and discussion are very welcome.
 
-Demos will make use of the [EarthLook demo set](https://earthlook.org),  the [Cube4EnvSec aviation weather demo](https://cube4envsec.org/aviation-dashboard/), and more.
+Resources: 
+[6min intro video](https://youtu.be/S36b4A60BMQ), [sprint webinar slides](https://external.ogc.org/twiki_public/pub/CoveragesDWG/WebHome/2026-01-27_OGC-Sprint_45min-Coverages.pdf), [EarthLook hands-on demo service](https://earthlook.org), [Cube4EnvSec interactive aviation weather demo](https://cube4envsec.org/aviation-dashboard/)
 
 Technologies: rasdaman distributed datacube engine (OSGeo community project, OGC WCS reference implementation, EU INSPIRE Good Practice) 
 
