@@ -90,6 +90,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 10:30 | Stand-up | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 10:30 - 12:30 | Practical work |
 | | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 14:00 | Breakout: OGC API - Joins on pygeoapi demo [online only] | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 13:30 - 16:00 | Practical work |
 | | 16:00 - 17:00 | Daily Brief Back | V::📣 [teams](#microsoft-teams-meeting-details)
 2026-01-29 || **Day #3: Final Day**
@@ -97,7 +98,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 10:00 - 10:30 | Stand-up | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 10:30 - 12:30 | Practical work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 15:00 |  Practical work |
+| | 13:30 - 15:00 | Practical work |
 | | 15:00 - 17:00 | Demos & Wrap-up | V::📣 [teams](#microsoft-teams-meeting-details)
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
