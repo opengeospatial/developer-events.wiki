@@ -15,7 +15,7 @@ These sprints are open to all OGC Standards. All Standards Working Groups and Do
 
 Code Sprint # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-[27](https://events.ogc.org/5JointOGC-OSGeo-ASFCodeSprint) | Hybrid | 27<sup>th</sup>-29<sup>nd</sup> January 2026| [2026 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2026-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)<!--- :soon: --->
+[27](https://events.ogc.org/5JointOGC-OSGeo-ASFCodeSprint) | Hybrid | 27<sup>th</sup>-29<sup>nd</sup> January 2026| [2026 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2026-Joint-OGC-–-OSGeo-–-ASF-Code-Sprint)
 [26](https://developer.ogc.org/sprints/26/) | Hybrid | 20<sup>th</sup>-22<sup>nd</sup> October 2025| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/October-2025-Open-Standards-Code-Sprint)
 [25](https://developer.ogc.org/sprints/25/) | Virtual | 25<sup>th</sup>-27<sup>th</sup> March 2025| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/March-2025-Open-Standards-Code-Sprint)
 [24](https://developer.ogc.org/sprints/24/) | Hybrid | 10<sup>th</sup>-12<sup>th</sup> July 2024| [Open Standards Code Sprint](https://github.com/opengeospatial/developer-events/wiki/July-2024-Open-Standards-Code-Sprint) 
