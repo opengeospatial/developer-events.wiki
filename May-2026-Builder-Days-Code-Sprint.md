@@ -1,0 +1,220 @@
+## Organized by
+
+Add OGC logo
+
+<table>
+<tr style="background-color:#FFFFFF">
+  <tr>
+    <th colspan="2">Sponsored by</th>
+    <th>Hosted by</th>
+  </tr>
+</tr>
+<tr>
+    <td align="center">
+    <a href="https://www.nga.mil">
+    <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo.png" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://www.nasa.gov/">
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.wallpapersafari.com%2F45%2F43%2FnWKNt3.png&f=1&nofb=1&ipt=63882708d1d28a08bec217506253e11403e4cb3ee2c55850287e2875dbec6c79" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://geovation.uk/"">
+    <img src="" height="100"/></a><br>
+    </td>
+</tr>
+</table>
+
+## About OGC Builder Days
+
+OGC Builder Days offer collaborative and inclusive code sprints that provide an environment for rapid and innovative development of new applications and candidate standards. The May 2026 OGC Code Sprint will bring together software developers, architects, and standards editors to work collaboratively on emerging standards. 
+
+A key topic of the code sprint will be the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) standard. In addition to GIMI, participants will also work on selected OGC APIs and topics related to Integrity, Provenance, and Trust (IPT). 
+
+The goals of the event will be to: 
+
+* Develop prototype implementations 
+* Test the prototype implementations 
+* Identify opportunities for further innovation 
+* Provide feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not 
+ 
+The Code Sprint is sponsored by NASA and the National Geospatial-Intelligence Agency (NGA) and is part of [OGC Testbed-21](https://www.ogc.org/initiatives/ogc-testbed-21/) reflecting strong engagement from government, industry, and the broader geospatial community. If you'd like to learn more about sponsorship opportunities, please contact [membership@ogc.org](mailto:membership@ogc.org)
+
+## Period and Location
+
+The code sprint will take place from the 11<sup>th</sup> to the 13<sup>th</sup> of May 2026. A [pre-event webinar](#schedule) will be held on April 22 from 14:00 to 15:00 UTC+1 to introduce the code sprint, outline planned activities, and help participants prepare. Those planning to participate are encouraged to attend in person.
+
+Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [Geovation, London, United Kingdom](https://maps.app.goo.gl/rrmpyfpp8fa6Wnab9) and on the **OGC events discord server**. If you are attending in person, please check the [travel info section](#travel-info).
+
+Add a map screenshot
+
+Geovation, London, United Kingdom: F4, Sutton Yard, 65 Goswell Rd., London EC1V 7EN, United Kingdom.
+
+Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
+
+Discord app download: https://discord.com/download
+
+Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
+
+At this sprint, all the online meetings will take place on Teams (TBD). See the details [here](#microsoft-teams-meeting-details). The discussions will still take place on the discord text channels (TBD).
+
+## Travel Info
+
+Getting There:
+
+* **Tube:** About a 10-minute walk from Farringdon or Barbican stations (Circle, Hammersmith & City, and Metropolitan lines).
+* **Train:** Farringdon Station serves Thameslink & national rail services.
+* **Bus:** Several routes stop within easy walking distance, including 4, 19, 38, 56, 153, 341, and night buses N19, N38, N41.
+* **Parking:** Limited street parking and nearby public car parks are available; please note that parking is at your own cost.
+
+
+Accessibility: Elevator access to the 4th floor is available. Upon arrival, please check in at reception.
+
+Participants can [apply](https://forms.zohopublic.com/ogcportal/form/ApplicationforTravelSupportFundingfortheJanuary27t/formperma/1nqCxq20hghPb5fGjVpmPbBGSrav4WqYrSinDbXv3lk) for funding to offset their travel costs. 
+
+## Schedule
+
+The code sprint will be held on Coordinated Universal Time (UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133) the time for your location.  
+
+This is the schedule for the main track. For the mentor streams, AKA breakout activities, please check the detailed schedule [here](#mentor-streams).
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|-----------------------
+2026-04-22 || **Day #0 (pre-event): Welcome Webinar**
+| | 14:00 - 14:10 | Welcome remarks - Joana Simoes | 🏛
+| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona | 🏛
+| | 14:20 - 14:35 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard - Joe Stufflebeam  | 🏛
+| | 14:35 - 14:45 | TBA | 🏛
+| | 14:45 - 14:55 | TBA | 🏛 
+| | 14:55 - 15:00 | Q&A | 🏛
+2026-05-11 || **Day #1: Kick-Off**
+| | 09:00 - 10:00 | Opening Plenary | 
+| | 10:20 - 10:40 | Breakout: Onboarding – Joana Simoes |
+| | 10:00 - 12:30 | Practical Work |
+| | 11:30 - 12:00 | Breakout: Tutorial Introducing to GIMI – Joe Stufflebeam & Devon Sookhoo |
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 14:00 | Breakout: Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender & Chuck Heazel |
+| | 13:30 - 17:00 | Practical Work |
+| | 14:30 - 15:00 | Breakout: Data Quality for Integrity, Provenance, Trust – Andreas Matheus, Lucio Colaiacomo, & Joan Masó|
+| | 15:30 - 16:00 | Breakout: Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó & Núria Julià Selvas|
+| | 16:15 - 16:45 | Breakout: The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis |
+| | 17:00 - 18:00 | Daily Brief Back | 
+2026-05-12 || **Day #2**
+| | 09:00 - 10:00 | Practical Work | 
+| | 10:00 - 10:30 | Stand-up | 
+| | 10:30 - 11:00 | Breakout: Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little |
+| | 10:30 - 12:30 | Practical Work |
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 17:00 | Practical Work |
+| | 17:00 - 18:00 | Daily Brief Back | 
+2026-01-29 || **Day #3: Final Day**
+| | 09:00 - 10:00 | Practical Work |
+| | 10:00 - 10:30 | Stand-up | 
+| | 10:30 - 12:30 | Practical Work |
+| | 12:30 - 13:30 | Lunch | 🍜
+| | 13:30 - 16:00 | Practical Work |
+| | 16:00 - 18:00 | Demos & Wrap-up |
+
+If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
+
+`| | 11:00 - 12:00 | pygeoapi meeting | `
+
+
+## Register
+
+Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprint#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
+
+## Which OGC Standards Working Groups Are Going to Participate?
+
+TBA
+
+## Mentor Streams
+
+If you are coming to an OGC Builder Days Code Sprint for the first time, you may be a little lost and confused about what you should do when you get there. That is why we will have an onboarding day, to help you get started in the OGC Community. In the Discord server, you will find a section called "mentoring", which contains multiple channels. On day 1 of the code sprint, we will feature a stream of tutorials at TBA.
+
+###  Mentor Stream Onboarding Session
+
+On the first day of the code sprint, there will be a mentor stream onboarding session on [11<sup>th</sup> of May, 10:20 - 10:40 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133).
+
+If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 11th), that does not conflict with any of the [scheduled events](#schedule).
+
+### Tutorial Introducing to GIMI
+
+Description TBA
+
+Technologies: 
+
+Requirements: 
+
+Stream leader: Joe Stufflebeam & Devon Sookhoo
+
+**Proposed schedule:** [11<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### Tutorial on Using the GIMI Conformance Testing Tool
+
+Description TBA
+
+Technologies: 
+
+Requirements:
+
+Stream leader: Samantha Lavender & Chuck Heazel
+
+**Proposed schedule:** [11<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+
+### Data Quality for Integrity, Provenance, Trust
+
+Description TBA
+
+Technologies: 
+
+Requirements:
+
+Stream leader: Andreas Matheus, Lucio Colaiacomo, & Joan Maso
+
+**Proposed schedule:** [11<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### Adding Location to GIMI and HEIF with GeoHEIF
+
+Description TBA
+
+Technologies: 
+
+Requirements:
+
+Stream leader: Joan Masó & Núria Julià Selvas
+
+**Proposed schedule:** [11<sup>th</sup> of May, 15:30 - 16:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### The Federated Marine Spatial Data Infrastructure (FMSDI)
+
+Description TBA
+
+Technologies: 
+
+Requirements:
+
+Stream leader: Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis
+
+**Proposed schedule:** [11<sup>th</sup> of May, 16:30 - 17:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### Progress and Plans for the OGC API-EDR and Associated Standards
+
+Description TBA
+
+Technologies: 
+
+Requirements:
+
+Stream leader: Chris Little
+
+**Proposed schedule:** [12<sup>th</sup> of May, 10:30 - 11:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+## Initiative Manager
+
+Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
+
+## Organising Committee
+
+Rosie Chen (OGC - Lead), Gobe Hobona (OGC - Program), Scott Simmons (OGC - Program), McKenna Klapperich (OGC - Logistics), Christoper Keefe (OGC - Marketing & Communication).
