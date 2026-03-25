@@ -217,4 +217,4 @@ Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyt
 
 ## Organising Committee
 
-Rosie Chen (OGC - Lead), Gobe Hobona (OGC - Program), Scott Simmons (OGC - Program), McKenna Klapperich (OGC - Logistics), Christoper Keefe (OGC - Marketing & Communication).
+OGC: Rosie Chen (Lead), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication).
