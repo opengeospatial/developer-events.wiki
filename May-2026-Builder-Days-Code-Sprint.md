@@ -138,7 +138,7 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 11th), that does not conflict with any of the [scheduled events](#schedule).
 
-### Tutorial Introducing to GIMI
+### Tutorial Introducing GIMI
 
 Description TBA
 
