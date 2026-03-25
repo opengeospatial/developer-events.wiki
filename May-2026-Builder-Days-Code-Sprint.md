@@ -68,7 +68,7 @@ Getting There:
 * **Parking:** Limited street parking and nearby public car parks are available; please note that parking is at your own cost.
 
 
-Accessibility: Elevator access to the 4th floor is available. Upon arrival, please check in at reception.
+Accessibility: Elevator access to the 4th floor is available. Upon arrival, please check in at reception on the Ground Floor.
 
 Participants can [apply](https://forms.zohopublic.com/ogcportal/form/ApplicationforTravelSupportFundingfortheJanuary27t/formperma/1nqCxq20hghPb5fGjVpmPbBGSrav4WqYrSinDbXv3lk) for funding to offset their travel costs. 
 
