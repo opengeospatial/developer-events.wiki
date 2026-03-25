@@ -67,8 +67,7 @@ Getting There:
 * **Bus:** Several routes stop within easy walking distance, including 4, 19, 38, 56, 153, 341, and night buses N19, N38, N41.
 * **Parking:** Limited street parking and nearby public car parks are available; please note that parking is at your own cost.
 
-
-Accessibility: Elevator access to the 4th floor is available. Upon arrival, please check in at reception on the Ground Floor.
+Accessibility: Elevator access to the 4th floor is available. Upon arrival, please check in at the reception on the ground floor, and the reception staff will provide access to the elevator.
 
 Participants can [apply](https://forms.zohopublic.com/ogcportal/form/ApplicationforTravelSupportFundingfortheJanuary27t/formperma/1nqCxq20hghPb5fGjVpmPbBGSrav4WqYrSinDbXv3lk) for funding to offset their travel costs. 
 
