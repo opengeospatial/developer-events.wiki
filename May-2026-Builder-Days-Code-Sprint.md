@@ -76,7 +76,7 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/Application
 
 The code sprint will be held on Coordinated Universal Time (UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133) the time for your location.  
 
-This is the schedule for the main track. For the mentor streams, AKA breakout activities, please check the detailed schedule [here](#mentor-streams).
+This is the schedule for the main track. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
