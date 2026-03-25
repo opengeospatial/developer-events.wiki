@@ -91,7 +91,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 09:00 - 10:00 | Opening Plenary | 
 | | 10:20 - 10:40 | Breakout: Onboarding – Joana Simoes |
 | | 10:00 - 12:30 | Practical Work |
-| | 11:30 - 12:00 | Breakout: Tutorial Introducing to GIMI – Joe Stufflebeam & Devon Sookhoo |
+| | 11:30 - 12:00 | Breakout: Tutorial Introducing GIMI – Joe Stufflebeam & Devon Sookhoo |
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 14:00 | Breakout: Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender & Chuck Heazel |
 | | 13:30 - 17:00 | Practical Work |
