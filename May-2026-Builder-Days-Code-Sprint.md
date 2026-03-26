@@ -1,6 +1,6 @@
 ## Organized by
 
-Add OGC logo
+<img src="https://raw.githubusercontent.com/opengeospatial/developer-events/refs/heads/master/2026/May-2026-OGC-Code-Sprint/ogc_logo.png" width="200" />
 
 <table>
 <tr style="background-color:#FFFFFF">
@@ -20,7 +20,7 @@ Add OGC logo
     </td>
     <td align="center">
     <a href="https://geovation.uk/"">
-    <img src="" height="100"/></a><br>
+    <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="100"/></a><br>
     </td>
 </tr>
 </table>
