@@ -1,6 +1,6 @@
 ## Organized by
 
-<img src="https://raw.githubusercontent.com/opengeospatial/developer-events/refs/heads/master/2026/May-2026-OGC-Code-Sprint/ogc_logo.png" width="200" height="100" />
+<img src="https://raw.githubusercontent.com/opengeospatial/developer-events/refs/heads/master/2026/May-2026-OGC-Code-Sprint/ogc_logo.png" width="200" />
 
 <table>
 <tr style="background-color:#FFFFFF">
