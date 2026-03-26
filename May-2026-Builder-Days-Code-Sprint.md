@@ -87,7 +87,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:45 - 14:55 | TBA | 🏛 
 | | 14:55 - 15:00 | Q&A | 🏛
 2026-05-11 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Opening Plenary | 
+| | 09:00 - 10:00 | Welcome & Opening Remarks | 
 | | 10:20 - 10:40 | Breakout: Onboarding – Joana Simoes |
 | | 10:00 - 12:30 | Practical Work |
 | | 11:30 - 12:00 | Breakout: Tutorial Introducing GIMI – Joe Stufflebeam & Devon Sookhoo |
