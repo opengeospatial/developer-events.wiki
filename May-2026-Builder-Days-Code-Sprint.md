@@ -20,7 +20,7 @@
     </td>
     <td align="center">
     <a href="https://geovation.uk/"">
-    <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="100"/></a><br>
+    <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="80"/></a><br>
     </td>
 </tr>
 </table>
