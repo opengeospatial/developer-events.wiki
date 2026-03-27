@@ -152,11 +152,9 @@ If you would like to present a hands-on, entry-level tutorial, just add an entry
 
 ### Tutorial Introducing GIMI
 
-Description TBA
+Description: This tutorial will introduce the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) family of standards, pronounced "gimmie." The GIMI family of standards integrates advanced media standards such as the ISO/IEC 14496-12 ISO Base Media File Format (ISOBMFF) and the ISO/IEC 23008-12 High Efficiency Image File Format (HEIF). Some of the media that GIMI is designed to support are still images, motion imagery, tiled imagery, audio, timing information, and content identification (id) information.  
 
-Technologies: 
-
-Requirements: 
+Requirements: None
 
 Stream leader: Joe Stufflebeam & Devon Sookhoo
 
@@ -164,11 +162,11 @@ Stream leader: Joe Stufflebeam & Devon Sookhoo
 
 ### Tutorial on Using the GIMI Conformance Testing Tool
 
-Description TBA
+Description: This tutorial will provide training on the use of the GIMI Conformance Testing Tool, which is an executable test suite that integrates into the TEAM Engine harness. Participants will be shown how to build, install, and use the GIMI Conformance Testing Tool. Participants will also be shown how to interpret the conformance test results.
 
-Technologies: 
+Technologies: Java, Maven, Docker
 
-Requirements:
+Requirements: None
 
 Stream leader: Samantha Lavender & Chuck Heazel
 
