@@ -88,7 +88,7 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:55 - 15:00 | Q&A | 🏛
 
 
-The schedule for the main event is below. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
+The schedule for the main event is below. During the Practical Work sessions, participants work on self-directed tasks such as coding, review of source code, or writing of technical documentation. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 
 Date |Time | Main Activity | Breakout Activity
 ------|------|------|-----------------------
