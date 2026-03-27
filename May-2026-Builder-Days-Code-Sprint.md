@@ -203,7 +203,7 @@ Description: The Federated Marine Spatial Data Infrastructure (FMSDI) initiative
 
 Technologies: DGGS, OGC APIs, S-100
 
-Requirements:
+Requirements: None
 
 Stream leader: Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis
 
@@ -211,11 +211,11 @@ Stream leader: Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contar
 
 ### Progress and Plans for the OGC API-EDR and Associated Standards
 
-Description TBA
+Description: The OGC API — Environmental Data Retrieval (EDR) standard provides a family of lightweight query interfaces to access spatiotemporal data resources by requesting data at a Position, within an Area, along a Trajectory or through a Corridor. A spatio-temporal data resource is a collection of spatio-temporal data that can be sampled using the EDR query pattern geometries. This lightning talk will present the latest progress and plans for the EDR API. The lightning talk will also cover plans for associated standards such as the CoverageJSON community standard.
 
-Technologies: 
+Technologies: OGC API, CoverageJSON, OpenAPI
 
-Requirements:
+Requirements: None
 
 Stream leader: Chris Little
 
