@@ -199,9 +199,9 @@ Stream leader: Joan Masó & Núria Julià Selvas
 
 ### The Federated Marine Spatial Data Infrastructure (FMSDI)
 
-Description TBA
+Description: The Federated Marine Spatial Data Infrastructure (FMSDI) initiative is an OGC initiative with the objective to enhance Marine Spatial Data Infrastructure (MSDIs), to understand MSDI maturity better and demonstrate the power of FAIR (Findable, Accessible, Interoperable, Reusable) data in the context of the marine environment. The initiative engages with stakeholders from the marine dataspace to identify opportunities to assist, improve, and scale out core business processes complemented by the OGC suite of standards and best practices. This lightning talk will present an overview of the initiative and outline key findings from the most recent Phase of the initiative. The session will include a brainstorming activity to explore ideas for the the next phase of the FMSDI initiative (for instance, how to use OGC APIs to serve S-100 conformant data).
 
-Technologies: 
+Technologies: DGGS, OGC APIs, S-100
 
 Requirements:
 
