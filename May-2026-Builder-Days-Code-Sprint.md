@@ -108,12 +108,15 @@ Date |Time | Main Activity | Breakout Activity
 | | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis 
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-05-12 || **Day #2**
-| | 09:00 - 10:00 | Practical Work | 
+| | 09:00 - 09:30 | Practical Work | GeoSPARQL and the UK Information Exchange Standard (IES) - Speaker TBC
+| | 09:30 - 10:00 | Practical Work | 
 | | 10:00 - 10:30 | Stand-up | 
-| | 10:30 - 11:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little 
-| | 11:00 - 12:30 | Practical Work |
+| | 10:30 - 11:00 | Practical Work |  
+| | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Speaker TBC
+| | 11:30 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 17:00 | Practical Work |
+| | 13:30 - 14:00 | Practical Work |
+| | 14:00 - 17:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-01-29 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical Work |
