@@ -137,7 +137,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 ## Which OGC Standards Working Groups Are Going to Participate?
 
-TBA
+* GeoHEIF SWG
 
 ## Mentor Streams
 
