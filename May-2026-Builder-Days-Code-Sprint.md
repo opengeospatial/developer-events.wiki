@@ -90,19 +90,22 @@ Date |Time | Day/ Activity | Discord channel
 
 The schedule for the main event is below. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 
-Date |Time | Day/ Activity | Discord channel
+Date |Time | Main Activity | Breakout Activity
 ------|------|------|-----------------------
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks | 
-| | 10:20 - 10:40 | Breakout: Onboarding – Joana Simoes |
-| | 10:00 - 12:30 | Practical Work |
-| | 11:30 - 12:00 | Breakout: Tutorial Introducing GIMI – Joe Stufflebeam & Devon Sookhoo |
+| | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes
+| | 11:00 - 11:30 | Practical Work |
+| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam & Devon Sookhoo
+| | 12:00 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Breakout: Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender & Chuck Heazel |
-| | 13:30 - 17:00 | Practical Work |
-| | 14:30 - 15:00 | Breakout: Data Quality for Integrity, Provenance, Trust – Andreas Matheus, Lucio Colaiacomo, & Joan Masó|
-| | 15:30 - 16:00 | Breakout: Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó & Núria Julià Selvas|
-| | 16:15 - 16:45 | Breakout: The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis |
+| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender & Chuck Heazel
+| | 14:00 - 14:30 | Practical Work |
+| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus, Lucio Colaiacomo, & Joan Masó
+| | 15:00 - 15:30 | Practical Work |
+| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó & Núria Julià Selvas
+| | 16:00 - 16:15 | Practical Work |
+| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis 
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-05-12 || **Day #2**
 | | 09:00 - 10:00 | Practical Work | 
