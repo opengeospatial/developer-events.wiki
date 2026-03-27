@@ -219,7 +219,7 @@ Requirements:
 
 Stream leader: Chris Little
 
-**Proposed schedule:** [12<sup>th</sup> of May, 10:30 - 11:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [12<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ## Initiative Manager
 
