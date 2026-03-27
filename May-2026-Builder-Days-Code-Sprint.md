@@ -75,7 +75,7 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/OGCBuilderD
 
 The code sprint will be held on Coordinated Universal Time (UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133) the time for your location.  
 
-This is the schedule for the main track. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
+The schedule for the pre-event webinar is below.
 
 Date |Time | Day/ Activity | Discord channel
 ------|------|------|-----------------------
@@ -86,6 +86,12 @@ Date |Time | Day/ Activity | Discord channel
 | | 14:35 - 14:45 | TBA | 🏛
 | | 14:45 - 14:55 | TBA | 🏛 
 | | 14:55 - 15:00 | Q&A | 🏛
+
+
+The schedule for the main event is below. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
+
+Date |Time | Day/ Activity | Discord channel
+------|------|------|-----------------------
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks | 
 | | 10:20 - 10:40 | Breakout: Onboarding – Joana Simoes |
