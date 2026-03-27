@@ -115,8 +115,8 @@ Date |Time | Main Activity | Breakout Activity
 | | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Speaker TBC
 | | 11:30 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work |
-| | 14:00 - 17:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little
+| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little
+| | 14:00 - 17:00 | Practical Work | 
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-01-29 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical Work |
