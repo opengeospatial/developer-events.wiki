@@ -110,8 +110,8 @@ Date |Time | Main Activity | Breakout Activity
 2026-05-12 || **Day #2**
 | | 09:00 - 10:00 | Practical Work | 
 | | 10:00 - 10:30 | Stand-up | 
-| | 10:30 - 11:00 | Breakout: Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little |
-| | 10:30 - 12:30 | Practical Work |
+| | 10:30 - 11:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little 
+| | 11:00 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 17:00 | Practical Work |
 | | 17:00 - 18:00 | Daily Brief Back | 
