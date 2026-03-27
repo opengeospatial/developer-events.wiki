@@ -175,11 +175,11 @@ Stream leader: Samantha Lavender & Chuck Heazel
 
 ### Data Quality for Integrity, Provenance, Trust
 
-Description TBA
+Description: There is a growing recognition that robust approaches for validating data integrity, provenance, and trust (IPT) are needed. This is more so for Earth Observation (EO) data because much imagery-supported decision making relies on analysing data from different sources. A prerequisite for achieving trust by assuring data integrity and provenance, is to ensure that data quality is documented, and communicated effectively. This lightning talk will present some of the work of the Data Quality for Integrity, Provenance, and Trust (DQ4IPT) thread of the OGC Testbed-21 initiative.
 
-Technologies: 
+Technologies: STAC, OGC API - Processes, OGC API - Records, ISO 19115, NASA UMM, TrainingDML-AI, Decentralized Identifiers (DIDs), and Verifiable Credentials (VCs)
 
-Requirements:
+Requirements: None
 
 Stream leader: Andreas Matheus, Lucio Colaiacomo, & Joan Maso
 
@@ -187,11 +187,11 @@ Stream leader: Andreas Matheus, Lucio Colaiacomo, & Joan Maso
 
 ### Adding Location to GIMI and HEIF with GeoHEIF
 
-Description TBA
+Description: The High Efficiency Image Format (HEIF) format, defined by Moving Picture Experts Group (MPEG), is a multipart data encoding that can support georeferenced imagery when used with the GeoHEIF extension that was proposed by the previous OGC Testbed-20 initiative. The GeoHEIF (Geographic High Efficiency Image Format) specification defines HEIF properties to include georeferencing information in one or more image items. These capabilities makes it possible to include georeferencing information in a GIMI (GEOINT Imagery Media for ISR) imagery file, as GIMI is a profile of the HEIF standard. This lightning talk will present an overview of how GeoHEIF enables GIMI and HEIF to support georeferencing.
 
-Technologies: 
+Technologies: HEIF, GIMI
 
-Requirements:
+Requirements: None
 
 Stream leader: Joan Masó & Núria Julià Selvas
 
