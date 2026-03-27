@@ -138,7 +138,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 ## Which OGC Standards Working Groups Are Going to Participate?
 
 * GeoHEIF
-* OGC API - Environmental Data Retrieval (EDR API)
+* OGC API - Environmental Data Retrieval (EDR)
 * OGC API - Maps
 * OGC API - Coverages
 
