@@ -270,8 +270,8 @@ Stream leader: Sina Taghavikish
 
 ## Initiative Manager
 
-Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
+Rosie Chen, [✉️](mailto:Membership@ogc.org)
 
 ## Organising Committee
 
-OGC: Rosie Chen (Lead), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
+OGC: Joana Simoes (Program), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
