@@ -274,4 +274,4 @@ Rosie Chen, [✉️](mailto:Membership@ogc.org)
 
 ## Organising Committee
 
-OGC: Joana Simoes (Program), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
+OGC: Rosie Chen (Lead), Joana Simoes (Program), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
