@@ -150,7 +150,7 @@ If you are coming to an OGC Builder Days Code Sprint for the first time, you may
 
 ###  Mentor Stream Onboarding Session
 
-On the first day of the code sprint, there will be a mentor stream onboarding session on [11<sup>th</sup> of May, 10:20 - 10:40 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133).
+On the first day of the code sprint, there will be a mentor stream onboarding session on [11<sup>th</sup> of May, 10:20 - 10:40 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133).
 
 If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 11th), that does not conflict with any of the [scheduled events](#schedule).
 
@@ -162,7 +162,7 @@ Requirements: None
 
 Stream leader: Joe Stufflebeam & Devon Sookhoo
 
-**Proposed schedule:** [11<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### Tutorial on Using the GIMI Conformance Testing Tool
 
@@ -174,7 +174,7 @@ Requirements: None
 
 Stream leader: Samantha Lavender & Chuck Heazel
 
-**Proposed schedule:** [11<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 
 ### Data Quality for Integrity, Provenance, Trust
@@ -187,7 +187,7 @@ Requirements: None
 
 Stream leader: Andreas Matheus, Lucio Colaiacomo, & Joan Maso
 
-**Proposed schedule:** [11<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### Adding Location to GIMI and HEIF with GeoHEIF
 
@@ -199,7 +199,7 @@ Requirements: None
 
 Stream leader: Joan Masó & Núria Julià Selvas
 
-**Proposed schedule:** [11<sup>th</sup> of May, 15:30 - 16:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 15:30 - 16:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### The Federated Marine Spatial Data Infrastructure (FMSDI)
 
@@ -211,7 +211,7 @@ Requirements: None
 
 Stream leader: Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis
 
-**Proposed schedule:** [11<sup>th</sup> of May, 16:30 - 17:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 16:30 - 17:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 
 ### GeoSPARQL and the UK Information Exchange Standard (IES)
@@ -236,7 +236,7 @@ Requirements: None
 
 Stream leader: Chris Little
 
-**Proposed schedule:** [12<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [12<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ## Initiative Manager
 
