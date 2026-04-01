@@ -213,6 +213,19 @@ Stream leader: Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contar
 
 **Proposed schedule:** [11<sup>th</sup> of May, 16:30 - 17:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+
+### GeoSPARQL and the UK Information Exchange Standard (IES)
+
+Description: The Information Exchange Standard (IES) was developed by a group of government departments in the United Kingdom to improve data exchange across different organisations, sectors, and systems. Initially established within defence and national security, IES has evolved into a cross-sector resource supporting a wide range of industries, including buildings, transport and utilities. IES makes use of the OGC GeoSPARQL standard for the representation of locations. This presentation will introduce IES and describe the role of GeoSPARQL within IES.
+
+Technologies: GeoSPARQL, Linked Data, RDF, ontology
+
+Requirements: None
+
+Stream leader: Paul Cripps
+
+**Proposed schedule:** [12<sup>th</sup> of May, 09:00 - 09:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
 ### Progress and Plans for the OGC API - EDR and Associated Standards
 
 Description: The OGC API - Environmental Data Retrieval (EDR) standard provides a family of lightweight query interfaces to access spatiotemporal data resources by requesting data at a Position, within an Area, along a Trajectory or through a Corridor. A spatio-temporal data resource is a collection of spatio-temporal data that can be sampled using the EDR query pattern geometries. This lightning talk will present the latest progress and plans for the EDR API. The lightning talk will also cover plans for associated standards such as the CoverageJSON community standard.
