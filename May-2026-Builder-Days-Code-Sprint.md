@@ -252,6 +252,22 @@ Stream leader: Chris Little
 
 **Proposed schedule:** [12<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+
+### AI-DGGS
+
+Description: 
+
+The OGC AI-DGGS for Disaster Management Pilot tested, enabled, and improved AI-augmented Discrete Global Grid Systems (DGGS). DGGS represent locations as cells, moving beyond traditional geographic reference systems. As a result, DGGS can provide a foundation for a global localization system in which every object in the real world has a unique location identifier. DGGS are well-suited for data integration and efficient querying and analysis. Therefore, they are well suited for supporting AI-powered natural language queries. This presentation will present an overview and findings of the AI-DGGS pilot.
+
+
+Technologies: Artificial Intelligence (AI), Discrete Global Grid Systems (DGGS)
+
+Requirements: None
+
+Stream leader: Sina Taghavikish
+
+**Proposed schedule:** [12<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
 ## Initiative Manager
 
 Joana Simoes (OGC), [✉️](mailto:standards-team@ogc.org), discord: @doublebyte.
