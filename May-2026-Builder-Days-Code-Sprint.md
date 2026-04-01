@@ -226,6 +226,20 @@ Stream leader: Paul Cripps
 
 **Proposed schedule:** [12<sup>th</sup> of May, 09:00 - 09:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+
+### GeoSPARQL and the Imagery Domain Ontology 
+
+Description: The Imagery Domain Ontology (IDO) is an ontology that is being developed to facilitate the description of imagery contained in GIMI files. GIMI files are envisaged to carry RDF-encoded metadata that conforms to the IDO. This presentation will introduce the IDO and describe how GeoSPARQL is used in the IDO to represent location.
+
+Technologies: GeoSPARQL, Linked Data, RDF, ontology, GIMI, IDO
+
+Requirements: None
+
+Stream leader: Devon Sookhoo (Teknicare) and Simon Cox
+
+**Proposed schedule:** [12<sup>th</sup> of May, 11:00 - 11:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+
 ### Progress and Plans for the OGC API - EDR and Associated Standards
 
 Description: The OGC API - Environmental Data Retrieval (EDR) standard provides a family of lightweight query interfaces to access spatiotemporal data resources by requesting data at a Position, within an Area, along a Trajectory or through a Corridor. A spatio-temporal data resource is a collection of spatio-temporal data that can be sampled using the EDR query pattern geometries. This lightning talk will present the latest progress and plans for the EDR API. The lightning talk will also cover plans for associated standards such as the CoverageJSON community standard.
