@@ -94,29 +94,31 @@ Date |Time | Main Activity | Breakout Activity
 ------|------|------|-----------------------
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks | 
-| | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes
+| | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC)
 | | 11:00 - 11:30 | Practical Work |
-| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam & Devon Sookhoo
+| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)
 | | 12:00 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender & Chuck Heazel
+| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies)
 | | 14:00 - 14:30 | Practical Work |
-| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus, Lucio Colaiacomo, & Joan Masó
+| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF)
 | | 15:00 - 15:30 | Practical Work |
-| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó & Núria Julià Selvas
+| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)
 | | 16:00 - 16:15 | Practical Work |
-| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish, Glenn Laughlin, Caroline Levey & Stelios Contarinis 
+| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services)
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-05-12 || **Day #2**
-| | 09:00 - 09:30 | Practical Work | GeoSPARQL and the UK Information Exchange Standard (IES) - Speaker TBC
+| | 09:00 - 09:30 | Practical Work | GeoSPARQL and the UK Information Exchange Standard (IES) - Paul Cripps (Dstl)
 | | 09:30 - 10:00 | Practical Work | 
 | | 10:00 - 10:30 | Stand-up | 
 | | 10:30 - 11:00 | Practical Work |  
-| | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Speaker TBC
+| | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Devon Sookhoo (Teknicare) & Simon Cox
 | | 11:30 - 12:30 | Practical Work |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little
-| | 14:00 - 17:00 | Practical Work | 
+| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little (Met Office)
+| | 14:00 - 14:30 | Practical Work | 
+| | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC)
+| | 15:00 - 17:00 | Practical Work | 
 | | 17:00 - 18:00 | Daily Brief Back | 
 2026-01-29 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical Work |
