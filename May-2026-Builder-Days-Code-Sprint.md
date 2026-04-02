@@ -80,7 +80,7 @@ The schedule for the pre-event webinar is below.
 
 Date |Time | Day/ Activity | Virtual Location
 ------|------|------|-----------------------
-2026-04-22 || **Day #0 (pre-event): Welcome Webinar** | V::📣 [teams](#microsoft-teams-meeting-details) | 
+2026-04-22 || **Day #0 (pre-event): Welcome Webinar** | 📣 [teams](#microsoft-teams-meeting-details) | 
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | 
 | | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona |
 | | 14:20 - 14:35 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard - Joe Stufflebeam  |
@@ -94,13 +94,13 @@ The schedule for the main event is below. During the Practical Work sessions, pa
 Date |Time | Main Activity | Breakout Activity | Virtual Location
 ------|------|------|---------------------------| ---------------
 2026-05-11 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome & Opening Remarks |  | V::📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  V::📣 [teams](#microsoft-teams-meeting-details) |
-| | 11:00 - 11:30 | Practical Work |
-| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  V::📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work |
-| | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies)
+| | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  📣 [teams](#microsoft-teams-meeting-details) |
+| | 11:00 - 11:30 | Practical Work | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
+| | 12:00 - 12:30 | Practical Work | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 12:30 - 13:30 | 🍜 Lunch | | | 
+| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work |
 | | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF)
 | | 15:00 - 15:30 | Practical Work |
