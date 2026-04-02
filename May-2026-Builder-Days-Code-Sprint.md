@@ -115,8 +115,8 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 10:30 - 11:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Devon Sookhoo (Teknicare) & Simon Cox | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:30 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 12:30 - 13:30 | Lunch 🍜 | | 
-| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little (Met Office)
+| | 12:30 - 13:30 | Lunch 🍜 | | |
+| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little (Met Office) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
