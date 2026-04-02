@@ -94,7 +94,7 @@ The schedule for the main event is below. During the Practical Work sessions, pa
 Date |Time | Main Activity | Breakout Activity | Virtual Location
 ------|------|------|---------------------------| ---------------
 2026-05-11 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome & Opening Remarks |  V::📣 [teams](#microsoft-teams-meeting-details) |
+| | 09:00 - 10:00 | Welcome & Opening Remarks |  | V::📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  V::📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:00 - 11:30 | Practical Work |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  V::📣 [teams](#microsoft-teams-meeting-details) |
