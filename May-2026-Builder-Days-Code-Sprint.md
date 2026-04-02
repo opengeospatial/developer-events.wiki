@@ -51,6 +51,12 @@ Other than the pre-event webinar, the meeting will be **hybrid** and will take p
 
 Geovation, London, United Kingdom: F4, Sutton Yard, 65 Goswell Rd., London EC1V 7EN, United Kingdom.
 
+Here is a list of recommended hotels:
+
+* Premier Inn London Farringdon (Smithfield) hotel: https://maps.app.goo.gl/ZBmNgG9TRkJwjeoTA
+* Hotel nhow London: https://maps.app.goo.gl/ifxPWtggXaUxuimWA
+* Marrable's Hotel (formerly The Zetter Hotel): https://maps.app.goo.gl/sbw9qZAfsdu6vjW29 
+
 Join Discord from Windows, Mac, iOS or Android: https://discord.gg/3uyaZZuXr3   
 
 Discord app download: https://discord.com/download
