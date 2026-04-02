@@ -100,7 +100,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
-| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 15:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
