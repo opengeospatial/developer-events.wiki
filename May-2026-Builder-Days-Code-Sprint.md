@@ -49,7 +49,7 @@ Other than the pre-event webinar, the meeting will be **hybrid** and will take p
 [<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
 
 
-Geovation, London, United Kingdom: F4, Sutton Yard, 65 Goswell Rd., London EC1V 7EN, United Kingdom.
+Geovation: F4, Sutton Yard, 65 Goswell Rd., London EC1V 7EN, United Kingdom.
 
 Here is a list of recommended hotels:
 
