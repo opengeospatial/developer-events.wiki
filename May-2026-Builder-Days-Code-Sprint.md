@@ -73,7 +73,7 @@ Participants can [apply](https://forms.zohopublic.com/ogcportal/form/OGCBuilderD
 
 ## Schedule
 
-The code sprint will be held on Coordinated Universal Time (UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260127&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133) the time for your location.  
+The code sprint will be held on Coordinated Universal Time (UTC+1). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=10&month=5&year=2026&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133&iv=0) the time for your location.  
 
 The schedule for the pre-event webinar is below.
 
