@@ -46,7 +46,8 @@ The code sprint will take place from the 11<sup>th</sup> to the 13<sup>th</sup> 
 
 Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [Geovation, London, United Kingdom](https://maps.app.goo.gl/rrmpyfpp8fa6Wnab9) and on the **OGC events discord server**. If you are attending in person, please check the [travel info section](#travel-info).
 
-Add a map screenshot
+[<img src="./images/osm-geovation.png" width="60%"/>](https://www.openstreetmap.org/#map=19/51.52429/-0.09972)
+
 
 Geovation, London, United Kingdom: F4, Sutton Yard, 65 Goswell Rd., London EC1V 7EN, United Kingdom.
 
