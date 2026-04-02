@@ -98,16 +98,16 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:00 - 11:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work | 👾 | [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 14:00 - 14:30 | Practical Work |
-| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF)
-| | 15:00 - 15:30 | Practical Work |
-| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)
-| | 16:00 - 16:15 | Practical Work |
-| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services)
-| | 17:00 - 18:00 | Daily Brief Back | 
+| | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 15:00 - 15:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 📣 [teams](#microsoft-teams-meeting-details) |
+| | 16:00 - 16:15 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services) | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-12 || **Day #2**
 | | 09:00 - 09:30 | Practical Work | GeoSPARQL and the UK Information Exchange Standard (IES) - Paul Cripps (Dstl)
 | | 09:30 - 10:00 | Practical Work | 
