@@ -134,6 +134,21 @@ If you would like to add any items to the schedule, just edit the agenda above a
 `| | 11:00 - 12:00 | pygeoapi meeting | `
 
 
+### Microsoft Teams Meeting Details
+
+#### [**Click here to join the meeting**](https://teams.microsoft.com/meet/29189104083007?p=1u7JKqtPEDw9r6cJ19)
+
+**Meeting ID:** `291 891 040 830 07`
+**Passcode:** `eE7Zb7bh`
+
+---
+
+#### **Dial in by phone**
+**Phone Number:** [+44 20 3855 5687](tel:+442038555687#) (London, UK)
+**Phone Conference ID:** `164 172 217#`
+
+[Find a local number](https://dialin.teams.microsoft.com/066e578e-cc04-4596-ab96-bf32f19f7fcb?id=164172217)
+
 ## Register
 
 Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprint#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
