@@ -78,7 +78,7 @@ The code sprint will be held on Coordinated Universal Time (UTC+1). You can chec
 
 The schedule for the pre-event webinar is below.
 
-Date |Time | Day/ Activity | Discord channel
+Date |Time | Day/ Activity | Virtual Location
 ------|------|------|-----------------------
 2026-04-22 || **Day #0 (pre-event): Welcome Webinar** | V::📣 [teams](#microsoft-teams-meeting-details)
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | 
@@ -91,8 +91,8 @@ Date |Time | Day/ Activity | Discord channel
 
 The schedule for the main event is below. During the Practical Work sessions, participants work on self-directed tasks such as coding, review of source code, or writing of technical documentation. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 
-Date |Time | Main Activity | Breakout Activity
-------|------|------|-----------------------
+Date |Time | Main Activity | Breakout Activity | Virtual Location
+------|------|------|---------------------------| ---------------
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks | 
 | | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC)
