@@ -89,7 +89,7 @@ Date |Time | Day/ Activity | Virtual Location
 | | 14:00 - 14:10 | Welcome remarks - Joana Simoes | 
 | | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona |
 | | 14:20 - 14:35 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard activity - Joe Stufflebeam  |
-| | 14:35 - 14:45 | Overview and Sprint Goals for the candidate GeoSciML JSON encoding Standard activity  - TBA |
+| | 14:35 - 14:45 | Overview and Sprint Goals for the candidate GeoSciML JSON encoding Standard activity  - Mark Rattenbury and Gobe Hobona |
 | | 14:45 - 14:55 | Overview and Sprint Goals for the 3D Tiles community standard and glTF activity  - TBA |
 | | 14:55 - 15:00 | Q&A |
 
