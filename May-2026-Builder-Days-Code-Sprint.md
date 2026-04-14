@@ -86,11 +86,11 @@ The schedule for the pre-event webinar is below.
 Date |Time | Day/ Activity | Virtual Location
 ------|------|------|-----------------------
 2026-04-22 || **Day #0 (pre-event): Welcome Webinar** | 📣 [teams](#microsoft-teams-meeting-details) | 
-| | 14:00 - 14:10 | Welcome remarks - Joana Simoes | 
-| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona |
-| | 14:20 - 14:35 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard activity - Joe Stufflebeam  |
-| | 14:35 - 14:45 | Overview and Sprint Goals for the candidate GeoSciML JSON encoding Standard activity  - Mark Rattenbury and Gobe Hobona |
-| | 14:45 - 14:55 | Overview and Sprint Goals for the 3D Tiles community standard and glTF activity  - TBA |
+| | 14:00 - 14:10 | Welcome remarks - Joana Simoes (OGC) | 
+| | 14:10 - 14:20 | Overview and Sprint Goals for participating OGC working groups and OGC Testbed 21 - Gobe Hobona (OGC) |
+| | 14:20 - 14:35 | Overview and Sprint Goals for the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) Standard activity - Joe Stufflebeam (Teknicare)  |
+| | 14:35 - 14:45 | Overview and Sprint Goals for the candidate GeoSciML JSON encoding Standard activity  - Mark Rattenbury (IUGS CGI) and Gobe Hobona (OGC) |
+| | 14:45 - 14:55 | Overview and Sprint Goals for the 3D Tiles community standard and glTF activity  - Sean Lilley (Bentley Systems) and Tam Belayney (Esri) |
 | | 14:55 - 15:00 | Q&A |
 
 
