@@ -32,9 +32,13 @@
     </td>
 </tr>
 <tr >
-    <td colspan="4" align="center">
+    <td colspan="3" align="center">
     <a href="https://www.khronos.org/">
     <img src="./images/Khronos_RGB_June18.svg" height="100"/></a>
+    </td>
+    <td colspan="1" align="center">
+    <a href="https://cgi-iugs.org/">
+    <img src="./images/IUGS.jpg" height="100"/></a>
     </td>
 </tr>
 </table>
