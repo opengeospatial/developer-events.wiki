@@ -5,7 +5,7 @@
 <table>
 <tr style="background-color:#FFFFFF">
   <tr>
-    <th colspan="2">Sponsored by</th>
+    <th colspan="5">Sponsored by</th>
     <th>Hosted by</th>
   </tr>
 </tr>
@@ -19,8 +19,22 @@
     <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.wallpapersafari.com%2F45%2F43%2FnWKNt3.png&f=1&nofb=1&ipt=63882708d1d28a08bec217506253e11403e4cb3ee2c55850287e2875dbec6c79" height="100"/></a>
     </td>
     <td align="center">
+    <a href="https://www.esri.com/en-us/home">
+    <img src="./images/cdnlogo.com_esri.png" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://cesium.com/">
+    <img src="https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2019/09/cesium-circle-1-200x200.png" height="100"/></a>
+    </td>
+    <td align="center">
     <a href="https://geovation.uk/"">
     <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="80"/></a><br>
+    </td>
+</tr>
+<tr >
+    <td colspan="4" align="center">
+    <a href="https://www.khronos.org/">
+    <img src="./images/Khronos_RGB_June18.svg" height="100"/></a>
     </td>
 </tr>
 </table>
