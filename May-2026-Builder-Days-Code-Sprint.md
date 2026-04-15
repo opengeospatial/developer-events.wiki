@@ -43,7 +43,13 @@
 
 OGC Builder Days offer collaborative and inclusive code sprints that provide an environment for rapid and innovative development of new applications and candidate standards. The May 2026 OGC Code Sprint will bring together software developers, architects, and standards editors to work collaboratively on emerging standards. 
 
-A key topic of the code sprint will be the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) standard. In addition to GIMI, participants will also work on selected OGC APIs and topics related to Integrity, Provenance, and Trust (IPT). 
+The sprint focuses on three key topics:
+
+* The GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) standard. 
+* The development of a JSON encoding for the Geoscience Markup Language (GeoSciML) standard.
+* The 3D Tiles community standard and glTF - the primary tile format of 3D Tiles.
+
+In addition to these key topics, participants will also work on selected OGC APIs and topics related to Integrity, Provenance, and Trust (IPT). 
 
 The goals of the event will be to: 
 
