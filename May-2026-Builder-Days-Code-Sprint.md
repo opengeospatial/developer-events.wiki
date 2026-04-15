@@ -5,7 +5,7 @@
 <table>
 <tr style="background-color:#FFFFFF">
   <tr>
-    <th colspan="5">Sponsored by</th>
+    <th colspan="4">Sponsored by</th>
     <th>Hosted by</th>
   </tr>
 </tr>
