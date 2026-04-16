@@ -150,7 +150,8 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 15:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:30 - 16:00 | Practical Work | The Role of Open Standards in Shaping Gaussian Splats, OpenUSD to Geo AI in Geospatial Workflows - Tamrat Belayneh (Esri) | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 16:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 16:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
