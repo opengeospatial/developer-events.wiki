@@ -155,14 +155,14 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 10:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:30 - 11:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 10:30 - 11:00 | Practical Work | A case study in vibe-coding OGC CSAPI - Sam Bolling (Riverside Research)| 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 11:00 - 11:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 11:30 - 12:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 11:30 - 12:00 | Practical Work | A tutorial and walkthrough implementing Binary Encodings with OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 13:30 - 14:00 | Practical Work | A tutorial and walkthrough implementing Pub/Sub MQTT with OGC CSAPI - TBC | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 14:30 - 15:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:30 - 15:00 | Practical Work | A tutorial on automated tipping and cuing between a satellite and drone using OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:00 - 16:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 16:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 
