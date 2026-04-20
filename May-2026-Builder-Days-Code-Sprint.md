@@ -160,7 +160,10 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 11:30 - 12:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 16:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 13:30 - 14:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:30 - 15:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 15:00 - 16:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 16:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
