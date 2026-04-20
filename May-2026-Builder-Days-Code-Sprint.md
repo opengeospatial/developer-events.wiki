@@ -162,7 +162,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 12:30 - 13:30 | Lunch | 🍜
 | | 13:30 - 14:00 | Practical Work | A tutorial and walkthrough implementing Pub/Sub MQTT with OGC CSAPI - TBC | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 14:30 - 15:00 | Practical Work | A tutorial on automated tipping and cuing between a satellite and drone using OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:30 - 15:00 | Practical Work | (14:30 to 14:45) A tutorial on automated tipping and cuing between a satellite and drone using OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:00 - 16:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 16:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 
