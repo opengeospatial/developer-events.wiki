@@ -12,7 +12,7 @@
 <tr>
     <td align="center">
     <a href="https://www.nga.mil">
-    <img src="https://raw.githubusercontent.com/wiki/opengeospatial/developer-events/images/nga-logo.png" height="100"/></a>
+    <img src="./images/nga.png" height="100"/></a>
     </td>
     <td align="center">
     <a href="https://www.nasa.gov/">
@@ -20,11 +20,11 @@
     </td>
     <td align="center">
     <a href="https://www.esri.com/en-us/home">
-    <img src="./images/cdnlogo.com_esri.png" height="100"/></a>
+    <img src="./images/esri_bw.png" height="100"/></a>
     </td>
     <td align="center">
-    <a href="https://cesium.com/">
-    <img src="https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2019/09/cesium-circle-1-200x200.png" height="100"/></a>
+    <a href="https://cgi-iugs.org/">
+    <img src="./images/IUGS.jpg" height="100"/></a>
     </td>
     <td align="center">
     <a href="https://geovation.uk/"">
@@ -32,14 +32,16 @@
     </td>
 </tr>
 <tr >
-    <td colspan="3" align="center">
+    <td colspan="2" align="center">
     <a href="https://www.khronos.org/">
     <img src="./images/Khronos_RGB_June18.svg" height="100"/></a>
     </td>
-    <td colspan="1" align="center">
-    <a href="https://cgi-iugs.org/">
-    <img src="./images/IUGS.jpg" height="100"/></a>
+    <td colspan="2" align="center">
+      <a href="https://cesium.com/">
+      <img src="./images/cesium.png" height="100"/></a>
     </td>
+
+
 </tr>
 </table>
 
