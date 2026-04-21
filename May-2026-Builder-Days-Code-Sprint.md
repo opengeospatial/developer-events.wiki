@@ -156,7 +156,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 09:30 - 10:00 | Practical Work | Overview of a Job Manager for OGC API - Processes - Ricardo Garcia (Geobeyond)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 09:30 - 10:00 | Practical Work | [Overview of a Job Manager for OGC API - Processes](https://geobeyond.github.io/pygeoapi-prefect/) - Ricardo Garcia (Geobeyond)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:30 - 11:00 | Practical Work | A case study in vibe-coding [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Sam Bolling (Riverside Research)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:00 - 11:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
