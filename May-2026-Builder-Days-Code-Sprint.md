@@ -127,7 +127,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  📣 [teams](#microsoft-teams-meeting-details) |
-| | 11:00 - 11:30 | Practical Work | 3D Tiles and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
+| | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
@@ -140,14 +140,14 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-12 || **Day #2**
-| | 09:00 - 09:30 | Practical Work | GeoSPARQL and the UK Information Exchange Standard (IES) - Paul Cripps (Dstl)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 09:00 - 09:30 | Practical Work | [GeoSPARQL](https://www.ogc.org/standards/geosparql/) and the UK Information Exchange Standard (IES) - Paul Cripps (Dstl)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 09:30 - 10:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:30 - 11:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 11:00 - 11:30 | Practical Work | GeoSPARQL and the Imagery Domain Ontology (IDO) - Devon Sookhoo (Teknicare) & Simon Cox | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 11:00 - 11:30 | Practical Work | [GeoSPARQL](https://www.ogc.org/standards/geosparql/) and the Imagery Domain Ontology (IDO) - Devon Sookhoo (Teknicare) & Simon Cox | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:30 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | Lunch 🍜 | | |
-| | 13:30 - 14:00 | Practical Work | Progress and Plans for the OGC API - EDR and Associated Standards – Chris Little (Met Office) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 13:30 - 14:00 | Practical Work | Progress and Plans for the [OGC API - EDR](https://ogcapi.ogc.org/edr/) and Associated Standards – Chris Little (Met Office) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 15:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
@@ -158,14 +158,14 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 09:00 - 09:30 | Practical Work | | 👾 
 | | 09:30 - 10:00 | Practical Work | Overview of a Job Manager for OGC API - Processes - Ricardo Garcia (Geobeyond)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:30 - 11:00 | Practical Work | A case study in vibe-coding OGC CSAPI - Sam Bolling (Riverside Research)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 10:30 - 11:00 | Practical Work | A case study in vibe-coding [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Sam Bolling (Riverside Research)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:00 - 11:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 11:30 - 12:00 | Practical Work | A tutorial and walkthrough implementing Binary Encodings with OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 11:30 - 12:00 | Practical Work | A tutorial and walkthrough implementing Binary Encodings with [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Robin White (GeoRobotix)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 12:00 - 12:30 | Practical Work | WebVMT: GIMI Video Metadata on the Web - Rob Smith (Away Team) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:30 - 13:30 | Lunch | 🍜
-| | 13:30 - 14:00 | Practical Work | A tutorial and walkthrough implementing Pub/Sub MQTT with OGC CSAPI - TBC |👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 13:30 - 14:00 | Practical Work | A tutorial and walkthrough implementing Pub/Sub MQTT with [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Ian Patterson (GeoRobotix) |👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 14:30 - 15:00 | Practical Work | (14:30 to 14:45) A tutorial on automated tipping and cuing between a satellite and drone using OGC CSAPI - TBC| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 14:30 - 15:00 | Practical Work | (14:30 to 14:45) A tutorial on automated tipping and cuing between a satellite and drone using [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Drew Botts (GeoRobotix)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 16:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 16:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 
