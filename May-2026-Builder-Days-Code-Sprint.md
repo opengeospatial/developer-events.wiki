@@ -127,7 +127,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 11:00 | Practical Work | (10:20 - 10:40) Onboarding – Joana Simoes (OGC) |  📣 [teams](#microsoft-teams-meeting-details) |
-| | 11:00 - 11:30 | Practical Work | 3D Tiles and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
+| | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
