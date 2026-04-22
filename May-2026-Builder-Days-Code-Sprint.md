@@ -338,7 +338,7 @@ Technologies: [pygeoapi](https://pygeoapi.io/), [Prefect](https://www.prefect.io
 
 Requirements: None
 
-Stream Leader: Ricardo Garcia Silva
+Stream Leader: Ricardo Garcia Silva (Geobeyond)
 
 **Proposed schedule:**
 
