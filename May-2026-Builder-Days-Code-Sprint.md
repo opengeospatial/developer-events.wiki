@@ -340,7 +340,7 @@ Requirements: None
 
 Stream Leader: Ricardo Garcia Silva (Geobeyond)
 
-**Proposed schedule:**
+**Proposed schedule:** [13<sup>th</sup> of May, 09:30 - 10:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ## Initiative Manager
 
