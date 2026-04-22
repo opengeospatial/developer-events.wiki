@@ -193,7 +193,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprint#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
-## Which OGC Standards Working Groups Are Going to Participate?
+## Which OGC Standards Working Groups are going to participate?
 
 * GeoHEIF
 * Geoscience Markup Language (GeoSciML)
@@ -202,6 +202,10 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 * OGC API - Maps
 * OGC API - Coverages
 * OGC API - Connected Systems
+
+## Which OGC Community Standards groups are going to participate?
+
+* 3D Tiles
 
 ## Mentor Streams
 
