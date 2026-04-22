@@ -367,8 +367,8 @@ Stream leader: Rob Smith
 
 ## Initiative Manager
 
-Rosie Chen, [✉️](mailto:Membership@ogc.org)
+Nigel Edmead [✉️](mailto:Membership@ogc.org)
 
 ## Organising Committee
 
-OGC: Rosie Chen (Lead), Joana Simoes (Program), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
+OGC: Nigel Edmead (Lead), Rosie Chen (Lead), Joana Simoes (Program), Gobe Hobona (Program), Scott Simmons (Program), McKenna Klapperich (Logistics), Christoper Keefe (Marketing & Communication), Richard Estephan (Sponsorship).
