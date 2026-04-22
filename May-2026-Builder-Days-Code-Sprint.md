@@ -342,6 +342,22 @@ Stream Leader: Ricardo Garcia Silva (Geobeyond)
 
 **Proposed schedule:** [13<sup>th</sup> of May, 09:30 - 10:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+
+### WebVMT: GIMI Video Metadata on the Web
+
+Description:
+
+Web Video Map Tracks (WebVMT) is a text-based format designed to synchronise location with video for the web - which was published by Spatial Data on the Web as a W3C Group Note in September 2023. Parallel activity in WICG DataCue community group has enhanced timed video metadata integration with HTML and improved its support in web browsers. This presentation will include guidance on how to synchronise GIMI metadata with video in HTML and a demonstration of the dash cam collision monitoring use case studied in OGC Testbed-21.
+
+Technologies: GIMI, HEIF, MPEG, WebVMT, HTML
+
+Requirements: None
+
+Stream leader: Rob Smith
+
+**Proposed schedule:** [13<sup>th</sup> of May, 12:00 - 12:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+
 ## Initiative Manager
 
 Rosie Chen, [✉️](mailto:Membership@ogc.org)
