@@ -156,7 +156,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 09:30 - 10:00 | Practical Work | [Overview of a Job Manager for OGC API - Processes](https://geobeyond.github.io/pygeoapi-prefect/) - Ricardo Garcia (Geobeyond)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 09:30 - 10:00 | Practical Work | [Serving OGC API - Processes with pygeoapi and Prefect](https://geobeyond.github.io/pygeoapi-prefect/) - Ricardo Garcia Silva (Geobeyond)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:30 - 11:00 | Practical Work | A case study in vibe-coding [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Sam Bolling (Riverside Research)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 11:00 - 11:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
@@ -323,6 +323,24 @@ Requirements: None
 Stream leader: Sina Taghavikish
 
 **Proposed schedule:** [12<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### Serving OGC API - Processes with pygeoapi and Prefect
+
+Description:
+
+In this stream we'll explore the OGC API - Processes standard, which allows a server to advertise a set of predefined processes as being available for on-demand computation.
+
+We'll use pygeoapi with a custom job manager that defers execution and monitoring of work to Prefect. Along the way we'll look at some of the capabilities this unlocks, such as controlling server load, persisting results, and using Docker to run processes in isolated environments.
+
+We'll walk through defining a new processor, setting it up for async execution, and then kick its tires by serving it via pygeoapi — monitoring the execution through Prefect's UI as we go.
+
+Technologies: [pygeoapi](https://pygeoapi.io/), [Prefect](https://www.prefect.io/)
+
+Requirements: None
+
+Stream Leader: Ricardo Garcia Silva
+
+**Proposed schedule:**
 
 ## Initiative Manager
 
