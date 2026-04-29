@@ -89,7 +89,7 @@ Discord app download: https://discord.com/download
 
 Most text channels are also bridged on Matrix: https://matrix.to/#/%23ogc:matrix.org
 
-At this sprint, all the online meetings will take place on Teams (TBD). See the details [here](#microsoft-teams-meeting-details). The discussions will still take place on the [Discord text channels](https://discord.com/channels/874597684873400331/874597685506760737).
+At this sprint, all the online meetings will take place on Teams. See the details [here](#microsoft-teams-meeting-details). The discussions will still take place on the [Discord text channels](https://discord.com/channels/874597684873400331/874597685506760737).
 
 ## Travel Info
 
