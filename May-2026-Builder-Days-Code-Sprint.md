@@ -63,8 +63,6 @@ The goals of the event will be to:
 * Test the prototype implementations 
 * Identify opportunities for further innovation 
 * Provide feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not 
- 
-The Code Sprint is sponsored by NASA and the National Geospatial-Intelligence Agency (NGA) and is part of [OGC Testbed-21](https://www.ogc.org/initiatives/ogc-testbed-21/) reflecting strong engagement from government, industry, and the broader geospatial community. If you'd like to learn more about sponsorship opportunities, please contact [membership@ogc.org](mailto:membership@ogc.org)
 
 ## Period and Location
 
