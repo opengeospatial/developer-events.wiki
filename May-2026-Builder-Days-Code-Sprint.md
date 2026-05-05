@@ -66,7 +66,7 @@ The goals of the event will be to:
 
 ## Period and Location
 
-The code sprint will take place from the 11<sup>th</sup> to the 13<sup>th</sup> of May 2026. A [pre-event webinar](#schedule) was held on April 22 from 14:00 to 15:00 UTC+1 to introduce the code sprint, outline planned activities, and help participants prepare. Those planning to participate are encouraged to attend in person. Watch the recording [here](https://www.youtube.com/watch?v=n8Oh7v4c1co&t=1s).
+The code sprint will take place from the 11<sup>th</sup> to the 13<sup>th</sup> of May 2026. A [pre-event webinar](#schedule) was held on April 22 from 14:00 to 15:00 UTC+1 to introduce the code sprint, outline planned activities, and help participants prepare. Watch the pre-event webinar recording [here](https://www.youtube.com/watch?v=n8Oh7v4c1co&t=1s).
 
 Other than the pre-event webinar, the meeting will be **hybrid** and will take place at [Geovation, London, United Kingdom](https://maps.app.goo.gl/rrmpyfpp8fa6Wnab9) and on the **OGC events discord server**. If you are attending in person, please check the [travel info section](#travel-info).
 
