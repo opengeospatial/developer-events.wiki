@@ -64,6 +64,9 @@ The goals of the event will be to:
 * Identify opportunities for further innovation 
 * Provide feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not 
 
+## Pre-event Webinar Recording
+A pre-event webinar [watch recording here](https://www.youtube.com/watch?v=n8Oh7v4c1co&t=1s) was held on Wednesday, April 22 to introduce the sprint, outline planned activities, and help participants get oriented.
+
 ## Period and Location
 
 The code sprint will take place from the 11<sup>th</sup> to the 13<sup>th</sup> of May 2026. A [pre-event webinar](#schedule) will be held on April 22 from 14:00 to 15:00 UTC+1 to introduce the code sprint, outline planned activities, and help participants prepare. Those planning to participate are encouraged to attend in person.
