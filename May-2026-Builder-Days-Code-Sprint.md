@@ -65,7 +65,7 @@ The goals of the event will be to:
 * Provide feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not 
 
 ## Pre-event Webinar Recording
-A pre-event webinar [watch recording here](https://www.youtube.com/watch?v=n8Oh7v4c1co&t=1s) was held on Wednesday, April 22 to introduce the sprint, outline planned activities, and help participants get oriented.
+A pre-event webinar was held on Wednesday, April 22 to introduce the sprint, outline planned activities, and help participants get oriented. Watch the recording [here](https://www.youtube.com/watch?v=n8Oh7v4c1co&t=1s)]
 
 ## Period and Location
 
