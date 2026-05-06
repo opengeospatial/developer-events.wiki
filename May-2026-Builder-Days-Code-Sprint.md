@@ -219,9 +219,9 @@ If you would like to present a hands-on, entry-level tutorial, just add an entry
 
 ### 3D Tiles and glTF
 
-Description: 
+Description: 3D Tiles is OGC Community Standard for streaming massive 3D geospatial datasets. In this tutorial we'll walk through the core concepts of 3D Tiles like hierarchical level of detail, spatial data structures, and geometry and texture compression. We'll also cover the relationship between 3D Tiles and glTF and how 3D Tiles 2.0 is becoming more closely integrated with glTF.
 
-Requirements: 
+Requirements: None
 
 Stream leader: Sean Lilley
 
