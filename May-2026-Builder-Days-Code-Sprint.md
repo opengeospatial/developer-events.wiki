@@ -378,10 +378,9 @@ Stream Leader: Ricardo Garcia Silva (Geobeyond)
 
 Description:
 
+AI-assisted software development has emerged in the mainstream and public domain and is trending in a way that can alter the landscape of software development. As an early adoption of the practice, Mr. Sam Bolling, with no coding skills, used practices from agile, scrum, extreme programming, and predictive waterfall to use AI tools to complete an open-source code contribution that implements a typescript client library for the OGC API Connected Systems standard. this session walks through the lifecycle of that activity from beginning to present.
 
-Technologies: 
-
-Requirements: 
+Requirements: None
 
 Stream Leader: Sam Bolling
 
@@ -391,10 +390,9 @@ Stream Leader: Sam Bolling
 
 Description:
 
+Efficient exchange of sensor data becomes increasingly important as systems scale in volume, velocity, and operational demand. While OGC CSAPI provides a modern and standardized API approach for connected systems interoperability, binary encodings can help improve performance, reduce bandwidth burden, and support more practical handling of high-rate or data-intensive exchanges. This session walks through an implementation approach for applying binary encodings with OGC CSAPI, illustrating how they can complement the standard’s API and data model foundations while preserving interoperability benefits.
 
-Technologies: 
-
-Requirements: 
+Requirements: None
 
 Stream Leader: Robin White
 
@@ -431,10 +429,9 @@ Stream leader: Rob Smith
 
 Description:
 
+Many connected-system use cases require timely dissemination of events and updates without relying solely on repeated polling or strictly request-response interaction patterns. Publish/subscribe approaches can complement OGC CSAPI by supporting more responsive, event-driven exchange of sensor-related information across distributed systems. This session walks through an implementation approach using MQTT with OGC CSAPI to illustrate how pub/sub patterns can support interoperable connected-system workflows and highlight the practical benefits for real-world operational use.
 
-Technologies: 
-
-Requirements: 
+Requirements: None
 
 Stream Leader: Ian Patterson
 
@@ -444,10 +441,9 @@ Stream Leader: Ian Patterson
 
 Description:
 
+Many connected-system use cases require timely dissemination of events and updates without relying solely on repeated polling or strictly request-response interaction patterns. Publish/subscribe approaches can complement OGC CSAPI by supporting more responsive, event-driven exchange of sensor-related information across distributed systems. This session walks through an implementation approach using MQTT with OGC CSAPI to illustrate how pub/sub patterns can support interoperable connected-system workflows and highlight the practical benefits for real-world operational use.
 
-Technologies: 
-
-Requirements: 
+Requirements: None
 
 Stream Leader: Drew Botts
 
