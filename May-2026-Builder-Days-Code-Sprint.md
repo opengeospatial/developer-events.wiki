@@ -398,18 +398,6 @@ Stream Leader: Robin White
 
 **Proposed schedule:** [13<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
-### A tutorial and walkthrough implementing Binary Encodings with OGC API - Connected Systems
-
-Description:
-
-
-Technologies: 
-
-Requirements: 
-
-Stream Leader: Robin White
-
-**Proposed schedule:** [13<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### WebVMT: GIMI Video Metadata on the Web
 
