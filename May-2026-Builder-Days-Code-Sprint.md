@@ -341,6 +341,21 @@ Stream leader: Sina Taghavikish
 
 **Proposed schedule:** [12<sup>th</sup> of May, 14:30 - 15:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+### The Role of Open Standards in Shaping Gaussian Splats, OpenUSD to Geo AI in Geospatial Workflows
+
+Description: 
+
+
+
+Technologies: 
+
+Requirements: 
+
+Stream leader: Tamrat Belayneh
+
+**Proposed schedule:** [12<sup>th</sup> of May, 15:30 - 16:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+
 ### Serving OGC API - Processes with pygeoapi and Prefect
 
 Description:
@@ -359,6 +374,44 @@ Stream Leader: Ricardo Garcia Silva (Geobeyond)
 
 **Proposed schedule:** [13<sup>th</sup> of May, 09:30 - 10:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+### A case study in vibe-coding
+
+Description:
+
+
+Technologies: 
+
+Requirements: 
+
+Stream Leader: Sam Bolling
+
+**Proposed schedule:** [13<sup>th</sup> of May, 10:30 - 11:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### A tutorial and walkthrough implementing Binary Encodings with OGC API - Connected Systems
+
+Description:
+
+
+Technologies: 
+
+Requirements: 
+
+Stream Leader: Robin White
+
+**Proposed schedule:** [13<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### A tutorial and walkthrough implementing Binary Encodings with OGC API - Connected Systems
+
+Description:
+
+
+Technologies: 
+
+Requirements: 
+
+Stream Leader: Robin White
+
+**Proposed schedule:** [13<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### WebVMT: GIMI Video Metadata on the Web
 
@@ -374,6 +427,31 @@ Stream leader: Rob Smith
 
 **Proposed schedule:** [13<sup>th</sup> of May, 12:00 - 12:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
+### A tutorial and walkthrough implementing Pub/Sub MQTT with OGC API - Connected Systems
+
+Description:
+
+
+Technologies: 
+
+Requirements: 
+
+Stream Leader: Ian Patterson
+
+**Proposed schedule:** [13<sup>th</sup> of May, 13:30 - 14:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+### A tutorial on automated tipping and cuing between a satellite and drone using OGC API - Connected Systems
+
+Description:
+
+
+Technologies: 
+
+Requirements: 
+
+Stream Leader: Drew Botts
+
+**Proposed schedule:** [13<sup>th</sup> of May, 14:30 - 14:45 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260513&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ## Initiative Manager
 
