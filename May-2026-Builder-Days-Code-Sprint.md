@@ -217,6 +217,16 @@ On the first day of the code sprint, there will be a mentor stream onboarding se
 
 If you would like to present a hands-on, entry-level tutorial, just add an entry below, following the same format of the Sample Tutorial (you can see [here](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint#mentor-streams) examples from a previous sprint). Please choose a time slot on day 1 (the 11th), that does not conflict with any of the [scheduled events](#schedule).
 
+### 3D Tiles and glTF
+
+Description: 
+
+Requirements: 
+
+Stream leader: Sean Lilley
+
+**Proposed schedule:** [11<sup>th</sup> of May, 11:00 - 11:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
 ### Tutorial Introducing GIMI
 
 Description: This tutorial will introduce the GEOINT Imagery Media for Intelligence, Surveillance, and Reconnaissance (GIMI) family of standards, pronounced "gimmie." The GIMI family of standards integrates advanced media standards such as the ISO/IEC 14496-12 ISO Base Media File Format (ISOBMFF) and the ISO/IEC 23008-12 High Efficiency Image File Format (HEIF). Some of the media that GIMI is designed to support are still images, motion imagery, tiled imagery, audio, timing information, and content identification (id) information.  
