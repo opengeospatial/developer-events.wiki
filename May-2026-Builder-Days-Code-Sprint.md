@@ -129,7 +129,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 10:40 - 11:00 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work | Towards a JSON encoding for GeoSciML - Gobe Hobona (OGC), Edd Lewis (BGS), Johannes Echterhoff (interactive instruments GmbH)  | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 12:00 - 12:30 | Practical Work | GeoSciML JSON and Vocabularies - Gobe Hobona (OGC), Alejandro Villar (OGC), Johannes Echterhoff (interactive instruments GmbH), Edd Lewis (BGS)  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
@@ -236,6 +236,19 @@ Requirements: None
 Stream leader: Joe Stufflebeam & Devon Sookhoo
 
 **Proposed schedule:** [11<sup>th</sup> of May, 11:30 - 12:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+
+
+### GeoSciML JSON and Vocabularies
+
+Description: This will be a lightning talk and discussion about the activity to develop a JSON encoding for GeoSciML, and to register the GeoSciML Vocabularies on the OGC Definitions Server. GeoSciML describes a logical model and encoding rules for the exchange of geological map data, geological time scales, boreholes, and metadata for laboratory analyses. 
+
+Technologies: JSON Schema, RDF Turtle, OGC Definitions Server
+
+Requirements: None
+
+Stream leader: Gobe Hobona, Alejandro Villar, Johannes Echterhoff, Edd Lewis
+
+**Proposed schedule:** [11<sup>th</sup> of May, 12:00 - 12:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260511&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 ### Tutorial on Using the GIMI Conformance Testing Tool
 
