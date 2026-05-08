@@ -129,7 +129,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 10:40 - 11:00 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
 | | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 12:00 - 12:30 | Practical Work | Towards a JSON encoding for GeoSciML - Gobe Hobona (OGC), Edd Lewis (BGS), Johannes Echterhoff (interactive instruments GmbH)  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
