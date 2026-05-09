@@ -152,7 +152,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 15:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:30 - 16:00 | Practical Work | The Role of Open Standards in Shaping Gaussian Splats, OpenUSD to Geo AI in Geospatial Workflows - Tamrat Belayneh (Esri) | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 16:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 16:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
@@ -166,8 +166,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 13:30 - 14:00 | Practical Work | A tutorial and walkthrough implementing Pub/Sub MQTT with [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Ian Patterson (GeoRobotix) |👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | (14:30 to 14:45) A tutorial on automated tipping and cuing between a satellite and drone using [OGC API - Connected Systems](https://ogcapi.ogc.org/connectedsystems/) - Drew Botts (GeoRobotix)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
-| | 15:00 - 16:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 16:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 15:00 - 18:00 | Demos & Wrap-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
