@@ -365,7 +365,7 @@ Requirements:
 
 Stream leader: Tamrat Belayneh
 
-**Proposed schedule:** [12<sup>th</sup> of May, 15:30 - 16:00 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
+**Proposed schedule:** [11<sup>th</sup> of May, 14:00 - 14:30 UTC+1](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20260512&p1=224&p2=179&p3=16&p4=75&p5=240&p6=136&p7=133)
 
 
 ### Serving OGC API - Processes with pygeoapi and Prefect
