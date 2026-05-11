@@ -125,19 +125,19 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 2026-05-11 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 10:20 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 10:20 - 10:40 | Practical Work | Mentor Stream Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 10:20 - 10:40 | Practical Work | Mentor Stream Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) JS |
 | | 10:40 - 11:00 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details)  |
-| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) |
-| | 12:00 - 12:30 | Practical Work | GeoSciML JSON and Vocabularies - Gobe Hobona (OGC), Alejandro Villar (OGC), Johannes Echterhoff (interactive instruments GmbH), Edd Lewis (BGS)  | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 11:00 - 11:30 | Practical Work | [3D Tiles](https://www.ogc.org/standards/3dtiles/) and glTF - Sean Lilley (Bentley Systems)| 📣 [teams](#microsoft-teams-meeting-details) JS |
+| | 11:30 - 12:00 | Practical Work | Tutorial Introducing GIMI – Joe Stufflebeam (Teknicare) & Devon Sookhoo (Teknicare)|  📣 [teams](#microsoft-teams-meeting-details) GH |
+| | 12:00 - 12:30 | Practical Work | GeoSciML JSON and Vocabularies - Gobe Hobona (OGC), Alejandro Villar (OGC), Johannes Echterhoff (interactive instruments GmbH), Edd Lewis (BGS)  | 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
-| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 15:00 - 15:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 16:00 - 16:15 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) ST |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-12 || **Day #2**
 | | 09:00 - 09:30 | Practical Work | [GeoSPARQL](https://www.ogc.org/standards/geosparql/) and the UK Information Exchange Standard (IES) - Paul Cripps (Dstl)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
