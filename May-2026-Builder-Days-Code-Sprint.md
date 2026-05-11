@@ -132,7 +132,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 12:00 - 12:30 | Practical Work | GeoSciML JSON and Vocabularies - Gobe Hobona (OGC), Alejandro Villar (OGC), Johannes Echterhoff (interactive instruments GmbH), Edd Lewis (BGS)  | 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 14:00 | Practical Work | Tutorial on Using the GIMI Conformance Testing Tool – Samantha Lavender (Pixalytics) & Chuck Heazel (Heazel Technologies) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
-| | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 14:00 - 14:30 | Practical Work | The Role of Open Standards in Shaping Gaussian Splats, OpenUSD to Geo AI in Geospatial Workflows - Tamrat Belayneh (Esri) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details)  |
 | | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 15:00 - 15:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) ST |
@@ -151,8 +151,8 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | AI-DGGS presented by Sina Taghavikish (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 15:00 - 15:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 15:30 - 16:00 | Practical Work | The Role of Open Standards in Shaping Gaussian Splats, OpenUSD to Geo AI in Geospatial Workflows - Tamrat Belayneh (Esri) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details)  |
-| | 16:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
+| | 15:30 - 16:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 16:00 - 17:00 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3)|
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 2026-05-13 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
