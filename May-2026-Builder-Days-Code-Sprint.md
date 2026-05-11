@@ -135,7 +135,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 14:00 - 14:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 14:30 - 15:00 | Practical Work | Data Quality for Integrity, Provenance, Trust – Andreas Matheus (Secure Dimensions), Lucio Colaiacomo (4113 Engineering), & Joan Masó (UAB - CREAF) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
 | | 15:00 - 15:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) GH |
+| | 15:30 - 16:00 | Practical Work | Adding Location to GIMI and HEIF with GeoHEIF – Joan Masó (UAB - CREAF) & Núria Julià Selvas (UAB - CREAF)| 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) ST |
 | | 16:00 - 16:15 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 16:15 - 17:00 | Practical Work | (16:15 to 16:45) The Federated Marine Spatial Data Infrastructure (FMSDI) - Sina Taghavikish (OGC), Glenn Laughlin (Pelagis Data Solutions), Caroline Levey (OceanWise) & Stelios Contarinis (HARTIS Integrated Nautical Services) | 👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) ST |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
