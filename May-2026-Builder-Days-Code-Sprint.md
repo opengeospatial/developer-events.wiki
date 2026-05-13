@@ -380,6 +380,8 @@ We'll walk through defining a new processor, setting it up for async execution, 
 
 Technologies: [pygeoapi](https://pygeoapi.io/), [Prefect](https://www.prefect.io/)
 
+Session materials: https://geobeyond.github.io/pygeoapi-prefect/presentations/ogc-code-sprint-20260513/
+
 Requirements: None
 
 Stream Leader: Ricardo Garcia Silva (Geobeyond)
