@@ -1,6 +1,49 @@
 ## Organized by
 
-<img src="https://raw.githubusercontent.com/opengeospatial/developer-events/refs/heads/master/2026/May-2026-OGC-Code-Sprint/ogc_logo.png" width="200" />
+[[/images/ogc_plann4all.png|width=400px|logos]]
+
+<table>
+<tr style="background-color:#FFFFFF">
+  <tr>
+    <th colspan="4">Sponsored by</th>
+    <th>Hosted by</th>
+  </tr>
+</tr>
+<tr>
+    <td align="center">
+    <a href="https://www.nga.mil">
+    <img src="./images/nga.png" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://www.nasa.gov/">
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.wallpapersafari.com%2F45%2F43%2FnWKNt3.png&f=1&nofb=1&ipt=63882708d1d28a08bec217506253e11403e4cb3ee2c55850287e2875dbec6c79" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://www.esri.com/en-us/home">
+    <img src="./images/esri_bw.png" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://cgi-iugs.org/">
+    <img src="./images/IUGS.jpg" height="100"/></a>
+    </td>
+    <td align="center">
+    <a href="https://geovation.uk/"">
+    <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="80"/></a><br>
+    </td>
+</tr>
+<tr >
+    <td colspan="2" align="center">
+    <a href="https://www.khronos.org/">
+    <img src="./images/Khronos_RGB_June18.svg" height="100"/></a>
+    </td>
+    <td colspan="2" align="center">
+      <a href="https://cesium.com/">
+      <img src="./images/cesium.png" height="100"/></a>
+    </td>
+
+
+</tr>
+</table>
 
 ## About Open Standards Code Sprint
 
