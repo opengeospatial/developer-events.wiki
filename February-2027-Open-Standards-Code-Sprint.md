@@ -166,28 +166,23 @@ The schedule for the main event is below. During the Practical Work sessions, pa
       <td></td>
       <td>13:30 - 17:00</td>
       <td colspan="2">Practical Work</td>
-      <td></td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>17:00 - 18:00</td>
-      <td>Daily Brief Back</td>
-      <td></td>
+      <td colspan="2">Daily Brief Back</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
       <td></td>
       <td>18:00 - 19:00</td>
-      <td>Early dinner 🍜</td>
-      <td></td>
-      <td></td>
+      <td colspan="4">Early dinner 🍜</td>
     </tr>
     <tr>
       <td></td>
       <td>19:00 - 21:00</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
