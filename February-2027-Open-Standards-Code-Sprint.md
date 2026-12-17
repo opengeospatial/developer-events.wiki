@@ -123,7 +123,7 @@ Date |Time | Standards Track | Builders Track | Virtual Location
 | | 10:00 - 10:20 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:20 - 10:40 | Practical Work | Builders Track Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:40 - 12:30 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 12:30 - 13:30 | 🍜 Lunch | | | 
+| | 12:30 - 13:30 | Lunch 🍜 | | | 
 | | 13:30 - 17:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 18:00 - 19:00 | Early dinner 🍜 | | |
@@ -144,7 +144,7 @@ Date |Time | Standards Track | Builders Track | Virtual Location
 | | 12:30 - 13:30 | Lunch 🍜 | | |
 | | 13:30 - 15:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 15:00 - 17:00 | Demos & Wrap-up| | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 17:30 - 18:00 |  | Awards | 📣 [teams](#microsoft-teams-meeting-details) |
+| | 17:30 - 18:00 |  | Awards 🏆| 📣 [teams](#microsoft-teams-meeting-details) |
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
