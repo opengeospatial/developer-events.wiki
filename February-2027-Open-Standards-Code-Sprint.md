@@ -59,7 +59,7 @@ If you'd like to learn about sponsorship opportunities, please contact  [✉️]
 OGC Code Sprints provide a practical environment to explore emerging ideas, improve interoperability across existing standards, and test extensions or profiles in real-world contexts. 
 
 This code sprint will feature two parallel tracks, that run across the three days:
--	The `Standards Track`, previously known as “Main Track”, reunites the standards contributors and implementers, the Code Sprint regulars and standards experts; they will continue to work in standards development, in a mostly self-organised way.
+-	The [`Standards Track`](#standards-track), previously known as “Main Track”, reunites the standards contributors and implementers, the Code Sprint regulars and standards experts; they will continue to work in standards development, in a mostly self-organised way.
 -	The [`Builders Track`](#builders-track) is an extension of the [mentor stream](#mentor-stream), providing a three-day programme in a “Hackathon” format; this track will be largely “guided”, with clear expectations regarding the results.
 
 ## Period and Location
@@ -190,11 +190,19 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprint#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
-## Which OGC Standards Working Groups are going to participate?
+## Standards Track
+
+The “Standards Track” will continue to be open to all OGC Standards and candidate Standards, as well as implementations. Activities in this track may include:
+-	Developing prototype implementations 
+-	Testing the prototype implementations 
+-	Identifying opportunities for further innovation 
+-	Providing feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not
+
+### Which OGC Standards Working Groups are going to participate?
 
 * TBD
 
-## Which OGC Community Standards groups are going to participate?
+### Which OGC Community Standards groups are going to participate?
 
 * TBD
 
