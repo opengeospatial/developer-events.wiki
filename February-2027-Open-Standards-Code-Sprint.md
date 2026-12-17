@@ -134,8 +134,7 @@ The schedule for the main event is below. During the Practical Work sessions, pa
     <tr>
       <td></td>
       <td>09:00 - 10:00</td>
-      <td>Welcome &amp; Opening Remarks</td>
-      <td></td>
+      <td colspan="2">Welcome &amp; Opening Remarks</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
