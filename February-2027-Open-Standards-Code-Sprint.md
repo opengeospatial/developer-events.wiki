@@ -242,43 +242,36 @@ The schedule for the main event is below. During the Practical Work sessions, pa
     <tr>
       <td></td>
       <td>09:00 - 09:30</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>10:00 - 10:30</td>
-      <td>Stand-up</td>
-      <td></td>
+      <td colspan="2">Stand-up</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
       <td></td>
       <td>10:00 - 12:30</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>12:30 - 13:30</td>
-      <td>Lunch 🍜</td>
-      <td></td>
-      <td></td>
+      <td colspan="4">Lunch 🍜</td>
     </tr>
     <tr>
       <td></td>
       <td>13:30 - 15:00</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>15:00 - 17:00</td>
-      <td>Demos &amp; Wrap-up</td>
-      <td></td>
+      <td colspan="2">Demos &amp; Wrap-up</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
