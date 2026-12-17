@@ -325,7 +325,7 @@ If you would like to add any items to the schedule, just edit the agenda above a
 
 ## Register
 
-Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprint#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
+Registration is free for everyone. You may register [here](https://events.ogc.org/OGCBuilderDaysCodeSprintPrague#/?lang=en). At the time of the event, only registered participants will have access to the relevant Discord channels.
 
 ## Standards Track
 
