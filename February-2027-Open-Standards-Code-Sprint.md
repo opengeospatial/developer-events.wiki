@@ -192,57 +192,47 @@ The schedule for the main event is below. During the Practical Work sessions, pa
     <tr>
       <td></td>
       <td>09:00 - 10:00</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>10:00 - 10:30</td>
-      <td>Stand-up</td>
-      <td></td>
+      <td colspan="2">Stand-up</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
       <td></td>
       <td>10:30 - 12:30</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>12:30 - 13:30</td>
-      <td>Lunch 🍜</td>
-      <td></td>
-      <td></td>
+      <td colspan="4">Lunch 🍜</td>
     </tr>
     <tr>
       <td></td>
       <td>14:00 - 14:30</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
       <td></td>
       <td>17:00 - 18:00</td>
-      <td>Daily Brief Back</td>
-      <td></td>
+      <td colspan="2">Daily Brief Back</td>
       <td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td>
     </tr>
     <tr>
       <td></td>
       <td>18:00 - 19:00</td>
-      <td>Early dinner 🍜</td>
-      <td></td>
-      <td></td>
+      <td colspan="4">Early dinner 🍜</td>
     </tr>
     <tr>
       <td></td>
       <td>19:00 - 21:00</td>
-      <td>Practical Work</td>
-      <td></td>
+      <td colspan="2">Practical Work</td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
     <tr>
