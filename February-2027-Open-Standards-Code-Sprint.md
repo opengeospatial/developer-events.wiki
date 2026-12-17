@@ -116,35 +116,43 @@ Date |Time | Day/ Activity | Virtual Location
 The schedule for the main event is below. During the Practical Work sessions, participants work on self-directed tasks such as coding, review of source code, or writing of technical documentation. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 -->
 
-Date |Time | Standards Track | Builders Track | Virtual Location
-------|------|------|---------------------------| ---------------
-2027-02-08 || **Day #1: Kick-Off**
-| | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:00 - 10:20 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 10:20 - 10:40 | Practical Work | Builders Track Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:40 - 12:30 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 12:30 - 13:30 | Lunch 🍜 | | | 
-| | 13:30 - 17:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 18:00 - 19:00 | Early dinner 🍜 | | |
-| | 19:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-2027-02-09 || **Day #2**
-| | 09:00 - 10:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:30 - 12:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 12:30 - 13:30 | Lunch 🍜 | | |
-| | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 18:00 - 19:00 | Early dinner 🍜 | | |
-| | 19:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-2027-02-10 || **Day #3: Final Day**
-| | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 10:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 12:30 - 13:30 | Lunch 🍜 | | |
-| | 13:30 - 15:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 15:00 - 17:00 | Demos & Wrap-up| | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 17:30 - 18:00 |  | Awards 🏆| 📣 [teams](#microsoft-teams-meeting-details) |
+<table>
+  <thead>
+    <tr><th>Date</th><th>Time</th><th>Standards Track</th><th>Builders Track</th><th>Virtual Location</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2027-02-08</td><th colspan="4"><strong>Day #1: Kick-Off</strong></th></tr>
+    <tr><td></td><td>09:00 - 10:00</td><td>Welcome &amp; Opening Remarks</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>10:00 - 10:20</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>10:20 - 10:40</td><td>Practical Work</td><td>Builders Track Onboarding – Joana Simoes (OGC)</td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a> / 📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>10:40 - 12:30</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>12:30 - 13:30</td><td>Lunch 🍜</td><td></td><td></td></tr>
+    <tr><td></td><td>13:30 - 17:00</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>17:00 - 18:00</td><td>Daily Brief Back</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>18:00 - 19:00</td><td>Early dinner 🍜</td><td></td><td></td></tr>
+    <tr><td></td><td>19:00 - 21:00</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+
+    <tr><td>2027-02-09</td><th colspan="4"><strong>Day #2</strong></th></tr>
+    <tr><td></td><td>09:00 - 10:00</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>10:00 - 10:30</td><td>Stand-up</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>10:30 - 12:30</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>12:30 - 13:30</td><td>Lunch 🍜</td><td></td><td></td></tr>
+    <tr><td></td><td>14:00 - 14:30</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>17:00 - 18:00</td><td>Daily Brief Back</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>18:00 - 19:00</td><td>Early dinner 🍜</td><td></td><td></td></tr>
+    <tr><td></td><td>19:00 - 21:00</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+
+    <tr><td>2027-02-10</td><th colspan="4"><strong>Day #3: Final Day</strong></th></tr>
+    <tr><td></td><td>09:00 - 09:30</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>10:00 - 10:30</td><td>Stand-up</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>10:00 - 12:30</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>12:30 - 13:30</td><td>Lunch 🍜</td><td></td><td></td></tr>
+    <tr><td></td><td>13:30 - 15:00</td><td>Practical Work</td><td></td><td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td></tr>
+    <tr><td></td><td>15:00 - 17:00</td><td>Demos &amp; Wrap-up</td><td></td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+    <tr><td></td><td>17:30 - 18:00</td><td></td><td>Awards 🏆</td><td>📣 <a href="#microsoft-teams-meeting-details">teams</a></td></tr>
+  </tbody>
+</table>
+
 
 If you would like to add any items to the schedule, just edit the agenda above and add another row on the relevant section. Example:
 
