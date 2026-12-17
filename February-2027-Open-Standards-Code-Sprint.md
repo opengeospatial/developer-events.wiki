@@ -10,17 +10,17 @@
 </tr>
 <tr>
     <td align="center">
-    <a href="">
+    <a href="https://www.plan4all.eu/">
     <img src="./images/plan4all_logo_4white_bg.png" height="100"/></a>
     </td>
     <td align="center">
-    <a href="">
+    <a href="https://www.dia.gov.cz/">
     <img src="./images/logo_dia-en_barevne-pozitivni_rgb.png" height="100"/></a>
     </td>
 </tr>
 <tr>
     <td align="center">
-    <a href="">
+    <a href="https://www.edihctu.eu/">
     <img src="./images/2EDIH_CTU@4x.png" height="100"/></a>
     </td>
     <td align="center">
@@ -38,15 +38,15 @@
 </tr>
 <tr>
     <td align="center">
-        <a href="">
+        <a href="https://www.zcu.cz/en/index.html">
         <img src="./images/ZCU_cmyk.png" height="100"/></a>
     </td>
     <td align="center">
-        <a href="">
+        <a href="https://www.focal-euproject.eu/">
         <img src="./images/FOCAL_logo.png" height="100"/></a>
     </td>
     <td align="center">
-        <a href="">
+        <a href="https://bioclima.net/">
         <img src="./images/bioclima_logo.original.png" height="100"/></a>
     </td>
 </tr>
