@@ -123,7 +123,6 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 10:00 - 10:20 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:20 - 10:40 | Practical Work | Builders Track Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) JS |
 | | 10:40 - 12:30 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-(#microsoft-teams-meeting-details) JS |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 17:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
@@ -136,7 +135,7 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 18:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-2026-05-13 || **Day #3: Final Day**
+2027-02-10 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 12:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
