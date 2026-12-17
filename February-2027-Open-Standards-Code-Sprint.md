@@ -161,9 +161,7 @@ The schedule for the main event is below. During the Practical Work sessions, pa
     <tr>
       <td></td>
       <td>12:30 - 13:30</td>
-      <td>Lunch 🍜</td>
-      <td></td>
-      <td></td>
+      <td colspan="4">Lunch 🍜</td>
     </tr>
     <tr>
       <td></td>
