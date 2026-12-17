@@ -192,7 +192,7 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 ## Standards Track
 
-The “Standards Track” will continue to be open to all OGC Standards and candidate Standards, as well as implementations. Activities in this track may include:
+The `Standards Track` will continue to be open to all OGC Standards and candidate Standards, as well as implementations. Activities in this track may include:
 -	Developing prototype implementations 
 -	Testing the prototype implementations 
 -	Identifying opportunities for further innovation 
