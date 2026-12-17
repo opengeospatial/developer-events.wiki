@@ -5,43 +5,28 @@
 <table>
 <tr style="background-color:#FFFFFF">
   <tr>
-    <th colspan="4">Sponsored by</th>
-    <th>Hosted by</th>
+    <th colspan="2">Sponsored by</th>
   </tr>
 </tr>
 <tr>
     <td align="center">
-    <a href="https://www.nga.mil">
-    <img src="./images/nga.png" height="100"/></a>
+    <a href="">
+    <img src="./images/plan4all_logo_4white_bg.png" height="100"/></a>
     </td>
     <td align="center">
-    <a href="https://www.nasa.gov/">
-    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.wallpapersafari.com%2F45%2F43%2FnWKNt3.png&f=1&nofb=1&ipt=63882708d1d28a08bec217506253e11403e4cb3ee2c55850287e2875dbec6c79" height="100"/></a>
+    <a href="">
+    <img src="./images/logo_dia-en_barevne-pozitivni_rgb.png" height="100"/></a>
+    </td>
+<tr>
+<tr>
+    <td align="center">
+    <a href="">
+    <img src="./images/2EDIH_CTU@4x.png" height="100"/></a>
     </td>
     <td align="center">
-    <a href="https://www.esri.com/en-us/home">
-    <img src="./images/esri_bw.png" height="100"/></a>
+    <a href="">
+    <img src="./images/EU-MPO_barevne.png" height="100"/></a>
     </td>
-    <td align="center">
-    <a href="https://cgi-iugs.org/">
-    <img src="./images/IUGS.jpg" height="100"/></a>
-    </td>
-    <td align="center">
-    <a href="https://geovation.uk/"">
-    <img src="https://geovation.uk/wp-content/uploads/2023/11/geovationfromos-colour-5.png" height="80"/></a><br>
-    </td>
-</tr>
-<tr >
-    <td colspan="2" align="center">
-    <a href="https://www.khronos.org/">
-    <img src="./images/Khronos_RGB_June18.svg" height="100"/></a>
-    </td>
-    <td colspan="2" align="center">
-      <a href="https://cesium.com/">
-      <img src="./images/cesium.png" height="100"/></a>
-    </td>
-
-
 </tr>
 </table>
 
