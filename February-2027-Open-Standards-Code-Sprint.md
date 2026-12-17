@@ -59,18 +59,8 @@ If you'd like to learn about sponsorship opportunities, please contact  [✉️]
 OGC Code Sprints provide a practical environment to explore emerging ideas, improve interoperability across existing standards, and test extensions or profiles in real-world contexts. 
 
 This code sprint will feature two parallel tracks, that run across the three days:
--	The “Standards Track”, previously known as “Main Track”, reunites the standards contributors and implementers, the Code Sprint regulars and standards experts; they will continue to work in standards development, in a mostly self-organised way.
--	The “Builders Track” is an extension of the mentor stream, providing a three-day programme in a “Hackathon” format; this track will be largely “guided”, with clear expectations regarding the results.
-
-The “Standards Track” will continue to be open to all OGC Standards and candidate Standards, as well as implementations. Activities in this track may include:
--	Developing prototype implementations 
--	Testing the prototype implementations 
--	Identifying opportunities for further innovation 
--	Providing feedback to the Editors, Working Groups, and OGC Testbed participants about what worked and what did not
-
-The “Builders track” will focus on testing standards that can support the Czech GeoInfoStrategy, through five data challenges that cover scenarios such as the built environment, forestry, climate, water and biotopes. Standards featured in these challenges include: OGC APIs, STAC, and other non OGC Standards/profiles. 
-
-A locally hosted Large Language Model (LLM) and agents using the Model Context Protocol (MCP) will be made available, as an option to use in addressing any of the challenges.
+-	The `Standards Track`, previously known as “Main Track”, reunites the standards contributors and implementers, the Code Sprint regulars and standards experts; they will continue to work in standards development, in a mostly self-organised way.
+-	The [`Builders Track`](#builders-track) is an extension of the [mentor stream](#mentor-stream), providing a three-day programme in a “Hackathon” format; this track will be largely “guided”, with clear expectations regarding the results.
 
 ## Period and Location
 
@@ -208,11 +198,16 @@ Registration is free for everyone. You may register [here](https://events.ogc.or
 
 * TBD
 
-## Mentor Streams
+## Mentor Stream
 
 This sprint won't feature a mentor stream; instead, it will have a ["Builders Track"](#builders-track).
 
 ## Builders Track
+
+The `Builders track` will focus on testing standards that can support the Czech GeoInfoStrategy, through five data challenges that cover scenarios such as the built environment, forestry, climate, water and biotopes. Standards featured in these challenges include: OGC APIs, STAC, and other non OGC Standards/profiles. 
+
+A locally hosted Large Language Model (LLM) and agents using the Model Context Protocol (MCP) will be made available, as an option to use in addressing any of the challenges.
+
 
 ## Initiative Manager
 
