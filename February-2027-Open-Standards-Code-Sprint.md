@@ -33,11 +33,11 @@
 <table>
 <tr style="background-color:#FFFFFF">
   <tr>
-    <th colspan="2">Supported by</th>
+    <th colspan="3">Supported by</th>
   </tr>
 </tr>
 <tr>
-    <td colspan="3" align="center">
+    <td align="center">
         <a href="">
         <img src="./images/ZCU_cmyk.png" height="100"/></a>
     </td>
