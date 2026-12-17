@@ -17,7 +17,7 @@
     <a href="">
     <img src="./images/logo_dia-en_barevne-pozitivni_rgb.png" height="100"/></a>
     </td>
-<tr>
+</tr>
 <tr>
     <td align="center">
     <a href="">
@@ -29,6 +29,30 @@
     </td>
 </tr>
 </table>
+
+<table>
+<tr style="background-color:#FFFFFF">
+  <tr>
+    <th colspan="2">Supported by</th>
+  </tr>
+</tr>
+<tr>
+    <td colspan="2" align="center">
+    <a href="">
+    <img src="./images/ZCU_cmyk.png" height="100"/></a>
+    </td>
+</tr>
+<tr>
+    <td align="center">
+    <a href="">
+    <img src="./images/FOCAL_logo.png" height="100"/></a>
+    </td>
+    <a href="">
+    <img src="./images/bioclima_logo.original.png" height="100"/></a>
+    </td>
+</tr>
+</table>
+
 
 ## About Open Standards Code Sprint
 
