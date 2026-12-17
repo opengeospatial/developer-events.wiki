@@ -126,7 +126,8 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 17:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 18:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 2027-02-09 || **Day #2**
 | | 09:00 - 10:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
@@ -134,7 +135,8 @@ Date |Time | Main Activity | Breakout Activity | Virtual Location
 | | 12:30 - 13:30 | Lunch 🍜 | | |
 | | 14:00 - 14:30 | Practical Work |  | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 17:00 - 18:00 | Daily Brief Back | | 📣 [teams](#microsoft-teams-meeting-details) |
-| | 18:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
+| | 18:00 - 19:00 | Early dinner | 🍜
+| | 19:00 - 21:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 2027-02-10 || **Day #3: Final Day**
 | | 09:00 - 09:30 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 10:00 - 10:30 | Stand-up | | 📣 [teams](#microsoft-teams-meeting-details) |
