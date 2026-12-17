@@ -154,7 +154,7 @@ The schedule for the main event is below. During the Practical Work sessions, pa
     <tr>
       <td></td>
       <td>10:40 - 12:30</td>
-      <td>Practical Work</td>
+      <td colspan="2">Practical Work</td>
       <td></td>
       <td>👾 <a href="https://discord.gg/3uyaZZuXr3">Discord</a></td>
     </tr>
