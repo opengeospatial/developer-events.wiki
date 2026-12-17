@@ -216,6 +216,20 @@ The `Builders track` will focus on testing standards that can support the Czech 
 
 A locally hosted Large Language Model (LLM) and agents using the Model Context Protocol (MCP) will be made available, as an option to use in addressing any of the challenges.
 
+## Call for Experts 📣
+
+We are looking for experts (e.g.: SWG members, standards implementers) that can support the “Builders Track”, by providing mentoring to the participants who will work in the challenges. Specifically, we are looking for these traits:
+
+-	knowledge of any of these: OGC API - Features, OGC API - EDR, OGC API – Records, Sensor Things API, STAC, DCAT (and its profiles).
+-	Experience of applying standards to real life use cases, particularly in the environmental domain.
+-	Good 1:1 communication or mentoring skills.
+Optionally, these would be nice to have:
+-	knowledge of any of these: CityGML, GeoPackage, COG, 3D Tiles, OGC API – Processes.
+-	Experience using the semantic web and ontologies.
+-	Experience interfacing with LLMs through MCP.
+-	Teaching experience.
+
+Feel free to apply, even if you do not meet all these criteria. We know that unicorns do not exist! 🦄
 
 ## Initiative Manager
 
