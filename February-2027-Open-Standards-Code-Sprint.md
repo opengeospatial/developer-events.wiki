@@ -1,6 +1,6 @@
 ## Organized by
 
-[[/images/ogc_plan4all.png|width=400px|logos]]
+[[/images/ogc_plan4all.jpg|width=400px|logos]]
 
 <table>
 <tr style="background-color:#FFFFFF">
