@@ -116,12 +116,12 @@ Date |Time | Day/ Activity | Virtual Location
 The schedule for the main event is below. During the Practical Work sessions, participants work on self-directed tasks such as coding, review of source code, or writing of technical documentation. For the mentor streams, and other breakout activities, please check the detailed schedule [here](#mentor-streams).
 -->
 
-Date |Time | Main Activity | Breakout Activity | Virtual Location
+Date |Time | Standards Track | Builders Track | Virtual Location
 ------|------|------|---------------------------| ---------------
 2027-02-08 || **Day #1: Kick-Off**
 | | 09:00 - 10:00 | Welcome & Opening Remarks |  | 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:00 - 10:20 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
-| | 10:20 - 10:40 | Practical Work | Builders Track Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) JS |
+| | 10:20 - 10:40 | Practical Work | Builders Track Onboarding – Joana Simoes (OGC) |  👾 [Discord](https://discord.gg/3uyaZZuXr3)/ 📣 [teams](#microsoft-teams-meeting-details) |
 | | 10:40 - 12:30 | Practical Work |  |  👾 [Discord](https://discord.gg/3uyaZZuXr3) |
 | | 12:30 - 13:30 | 🍜 Lunch | | | 
 | | 13:30 - 17:00 | Practical Work | | 👾 [Discord](https://discord.gg/3uyaZZuXr3) |
