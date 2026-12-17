@@ -38,17 +38,18 @@
 </tr>
 <tr>
     <td colspan="2" align="center">
-    <a href="">
-    <img src="./images/ZCU_cmyk.png" height="100"/></a>
+        <a href="">
+        <img src="./images/ZCU_cmyk.png" height="100"/></a>
     </td>
 </tr>
 <tr>
     <td align="center">
-    <a href="">
-    <img src="./images/FOCAL_logo.png" height="100"/></a>
+        <a href="">
+        <img src="./images/FOCAL_logo.png" height="100"/></a>
     </td>
-    <a href="">
-    <img src="./images/bioclima_logo.original.png" height="100"/></a>
+    <td align="center">
+        <a href="">
+        <img src="./images/bioclima_logo.original.png" height="100"/></a>
     </td>
 </tr>
 </table>
